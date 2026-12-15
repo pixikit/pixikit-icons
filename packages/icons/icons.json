@@ -20,12 +20,42 @@
     "aliases": []
   },
   {
+    "name": "anchor",
+    "category": "maps",
+    "tags": [
+      "port",
+      "harbor",
+      "marine"
+    ],
+    "aliases": []
+  },
+  {
     "name": "archive",
     "category": "files",
     "tags": [
       "box",
       "storage",
       "backup"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-down-left",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction",
+      "corner"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-down-right",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction",
+      "corner"
     ],
     "aliases": []
   },
@@ -60,6 +90,26 @@
     "aliases": []
   },
   {
+    "name": "arrow-up-left",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction",
+      "corner"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-up-right",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction",
+      "open"
+    ],
+    "aliases": []
+  },
+  {
     "name": "arrow-up",
     "category": "arrows",
     "tags": [
@@ -90,6 +140,26 @@
     "aliases": []
   },
   {
+    "name": "bank",
+    "category": "buildings",
+    "tags": [
+      "finance",
+      "institution",
+      "columns"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "barcode",
+    "category": "commerce",
+    "tags": [
+      "scan",
+      "product",
+      "code"
+    ],
+    "aliases": []
+  },
+  {
     "name": "battery",
     "category": "devices",
     "tags": [
@@ -100,12 +170,32 @@
     "aliases": []
   },
   {
+    "name": "bell-off",
+    "category": "interface",
+    "tags": [
+      "mute",
+      "silent",
+      "notifications off"
+    ],
+    "aliases": []
+  },
+  {
     "name": "bell",
     "category": "interface",
     "tags": [
       "notification",
       "alert",
       "alarm"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "bluetooth",
+    "category": "devices",
+    "tags": [
+      "wireless",
+      "pair",
+      "connect"
     ],
     "aliases": []
   },
@@ -136,6 +226,46 @@
       "save",
       "favorite",
       "read later"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "braces",
+    "category": "development",
+    "tags": [
+      "json",
+      "object",
+      "curly"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "bug",
+    "category": "development",
+    "tags": [
+      "issue",
+      "debug",
+      "error"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "building",
+    "category": "buildings",
+    "tags": [
+      "office",
+      "company",
+      "tower"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "calendar-check",
+    "category": "time",
+    "tags": [
+      "scheduled",
+      "booked",
+      "confirmed"
     ],
     "aliases": []
   },
@@ -290,6 +420,18 @@
     "aliases": []
   },
   {
+    "name": "close-circle",
+    "category": "interface",
+    "tags": [
+      "cancel",
+      "dismiss",
+      "error"
+    ],
+    "aliases": [
+      "x-circle"
+    ]
+  },
+  {
     "name": "close",
     "category": "interface",
     "tags": [
@@ -330,6 +472,26 @@
     "aliases": []
   },
   {
+    "name": "coffee",
+    "category": "objects",
+    "tags": [
+      "cup",
+      "drink",
+      "break"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "coins",
+    "category": "commerce",
+    "tags": [
+      "money",
+      "cash",
+      "payment"
+    ],
+    "aliases": []
+  },
+  {
     "name": "compass",
     "category": "maps",
     "tags": [
@@ -346,6 +508,26 @@
       "duplicate",
       "clipboard",
       "clone"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "corner-down-right",
+    "category": "arrows",
+    "tags": [
+      "reply",
+      "indent",
+      "enter"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "cpu",
+    "category": "devices",
+    "tags": [
+      "chip",
+      "processor",
+      "hardware"
     ],
     "aliases": []
   },
@@ -440,12 +622,32 @@
     "aliases": []
   },
   {
+    "name": "file-text",
+    "category": "files",
+    "tags": [
+      "document",
+      "article",
+      "writing"
+    ],
+    "aliases": []
+  },
+  {
     "name": "file",
     "category": "files",
     "tags": [
       "document",
       "page",
       "paper"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "film",
+    "category": "media",
+    "tags": [
+      "movie",
+      "cinema",
+      "reel"
     ],
     "aliases": []
   },
@@ -466,6 +668,26 @@
       "report",
       "mark",
       "country"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "folder-open",
+    "category": "files",
+    "tags": [
+      "directory",
+      "browse",
+      "opened"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "folder-plus",
+    "category": "files",
+    "tags": [
+      "new folder",
+      "add",
+      "create"
     ],
     "aliases": []
   },
@@ -500,6 +722,16 @@
     "aliases": []
   },
   {
+    "name": "git-commit",
+    "category": "development",
+    "tags": [
+      "version",
+      "change",
+      "save point"
+    ],
+    "aliases": []
+  },
+  {
     "name": "globe",
     "category": "maps",
     "tags": [
@@ -520,6 +752,16 @@
     "aliases": []
   },
   {
+    "name": "headphones",
+    "category": "media",
+    "tags": [
+      "audio",
+      "listen",
+      "music"
+    ],
+    "aliases": []
+  },
+  {
     "name": "heart",
     "category": "interface",
     "tags": [
@@ -536,6 +778,16 @@
       "question",
       "support",
       "faq"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "history",
+    "category": "time",
+    "tags": [
+      "recent",
+      "past",
+      "restore"
     ],
     "aliases": []
   },
@@ -600,6 +852,16 @@
     "aliases": []
   },
   {
+    "name": "keyboard",
+    "category": "devices",
+    "tags": [
+      "type",
+      "keys",
+      "input"
+    ],
+    "aliases": []
+  },
+  {
     "name": "laptop",
     "category": "devices",
     "tags": [
@@ -620,6 +882,16 @@
     "aliases": []
   },
   {
+    "name": "layout",
+    "category": "interface",
+    "tags": [
+      "template",
+      "grid",
+      "page"
+    ],
+    "aliases": []
+  },
+  {
     "name": "lightbulb",
     "category": "objects",
     "tags": [
@@ -636,6 +908,26 @@
       "url",
       "chain",
       "connect"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "list",
+    "category": "interface",
+    "tags": [
+      "items",
+      "rows",
+      "bullets"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "loader",
+    "category": "interface",
+    "tags": [
+      "loading",
+      "spinner",
+      "progress"
     ],
     "aliases": []
   },
@@ -670,6 +962,16 @@
     "aliases": []
   },
   {
+    "name": "mail-open",
+    "category": "communication",
+    "tags": [
+      "read",
+      "envelope",
+      "opened"
+    ],
+    "aliases": []
+  },
+  {
     "name": "mail",
     "category": "communication",
     "tags": [
@@ -700,6 +1002,26 @@
     "aliases": []
   },
   {
+    "name": "maximize",
+    "category": "arrows",
+    "tags": [
+      "fullscreen",
+      "expand",
+      "enlarge"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "megaphone",
+    "category": "communication",
+    "tags": [
+      "announce",
+      "broadcast",
+      "promote"
+    ],
+    "aliases": []
+  },
+  {
     "name": "menu",
     "category": "interface",
     "tags": [
@@ -710,12 +1032,42 @@
     "aliases": []
   },
   {
+    "name": "message",
+    "category": "communication",
+    "tags": [
+      "comment",
+      "speech",
+      "bubble"
+    ],
+    "aliases": []
+  },
+  {
     "name": "mic",
     "category": "media",
     "tags": [
       "microphone",
       "record",
       "voice"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "minimize",
+    "category": "arrows",
+    "tags": [
+      "exit fullscreen",
+      "collapse",
+      "shrink"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "minus-circle",
+    "category": "interface",
+    "tags": [
+      "remove",
+      "subtract",
+      "less"
     ],
     "aliases": []
   },
@@ -760,6 +1112,36 @@
     "aliases": []
   },
   {
+    "name": "more-vertical",
+    "category": "interface",
+    "tags": [
+      "dots",
+      "options",
+      "menu"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "mouse",
+    "category": "devices",
+    "tags": [
+      "pointer",
+      "click",
+      "scroll"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "move",
+    "category": "arrows",
+    "tags": [
+      "drag",
+      "pan",
+      "position"
+    ],
+    "aliases": []
+  },
+  {
     "name": "music",
     "category": "media",
     "tags": [
@@ -780,12 +1162,52 @@
     "aliases": []
   },
   {
+    "name": "package",
+    "category": "commerce",
+    "tags": [
+      "box",
+      "parcel",
+      "delivery"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "paperclip",
+    "category": "files",
+    "tags": [
+      "attach",
+      "attachment",
+      "clip"
+    ],
+    "aliases": []
+  },
+  {
     "name": "pause",
     "category": "media",
     "tags": [
       "stop",
       "hold",
       "video"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "percent",
+    "category": "commerce",
+    "tags": [
+      "discount",
+      "sale",
+      "rate"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "phone-call",
+    "category": "communication",
+    "tags": [
+      "ringing",
+      "dial",
+      "incoming"
     ],
     "aliases": []
   },
@@ -800,12 +1222,42 @@
     "aliases": []
   },
   {
+    "name": "pin",
+    "category": "interface",
+    "tags": [
+      "pushpin",
+      "stick",
+      "keep"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "play-circle",
+    "category": "media",
+    "tags": [
+      "start",
+      "video",
+      "watch"
+    ],
+    "aliases": []
+  },
+  {
     "name": "play",
     "category": "media",
     "tags": [
       "start",
       "video",
       "run"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "plus-circle",
+    "category": "interface",
+    "tags": [
+      "add",
+      "new",
+      "create"
     ],
     "aliases": []
   },
@@ -820,12 +1272,62 @@
     "aliases": []
   },
   {
+    "name": "power",
+    "category": "interface",
+    "tags": [
+      "on",
+      "off",
+      "shutdown"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "printer",
+    "category": "devices",
+    "tags": [
+      "print",
+      "paper",
+      "output"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "receipt",
+    "category": "commerce",
+    "tags": [
+      "bill",
+      "invoice",
+      "purchase"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "redo",
+    "category": "arrows",
+    "tags": [
+      "forward",
+      "again",
+      "history"
+    ],
+    "aliases": []
+  },
+  {
     "name": "refresh",
     "category": "arrows",
     "tags": [
       "reload",
       "sync",
       "update"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "repeat",
+    "category": "arrows",
+    "tags": [
+      "loop",
+      "replay",
+      "cycle"
     ],
     "aliases": []
   },
@@ -840,12 +1342,52 @@
     "aliases": []
   },
   {
+    "name": "route",
+    "category": "maps",
+    "tags": [
+      "path",
+      "directions",
+      "journey"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "rss",
+    "category": "communication",
+    "tags": [
+      "feed",
+      "subscribe",
+      "news"
+    ],
+    "aliases": []
+  },
+  {
     "name": "save",
     "category": "files",
     "tags": [
       "floppy",
       "disk",
       "store"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "scan",
+    "category": "security",
+    "tags": [
+      "frame",
+      "capture",
+      "detect"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "scissors",
+    "category": "objects",
+    "tags": [
+      "cut",
+      "trim",
+      "clip"
     ],
     "aliases": []
   },
@@ -870,6 +1412,16 @@
     "aliases": []
   },
   {
+    "name": "server",
+    "category": "devices",
+    "tags": [
+      "host",
+      "rack",
+      "backend"
+    ],
+    "aliases": []
+  },
+  {
     "name": "settings",
     "category": "interface",
     "tags": [
@@ -886,6 +1438,16 @@
       "social",
       "send",
       "network"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "shield-alert",
+    "category": "security",
+    "tags": [
+      "warning",
+      "risk",
+      "threat"
     ],
     "aliases": []
   },
@@ -910,6 +1472,36 @@
     "aliases": []
   },
   {
+    "name": "sidebar",
+    "category": "interface",
+    "tags": [
+      "panel",
+      "layout",
+      "navigation"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "skip-back",
+    "category": "media",
+    "tags": [
+      "previous",
+      "track",
+      "rewind"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "skip-forward",
+    "category": "media",
+    "tags": [
+      "next",
+      "track",
+      "advance"
+    ],
+    "aliases": []
+  },
+  {
     "name": "sliders",
     "category": "interface",
     "tags": [
@@ -930,6 +1522,26 @@
     "aliases": []
   },
   {
+    "name": "snowflake",
+    "category": "weather",
+    "tags": [
+      "snow",
+      "cold",
+      "winter"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "sort",
+    "category": "interface",
+    "tags": [
+      "order",
+      "arrange",
+      "filter lines"
+    ],
+    "aliases": []
+  },
+  {
     "name": "star",
     "category": "interface",
     "tags": [
@@ -940,12 +1552,62 @@
     "aliases": []
   },
   {
+    "name": "stop",
+    "category": "media",
+    "tags": [
+      "end",
+      "halt",
+      "square"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "store",
+    "category": "buildings",
+    "tags": [
+      "shop",
+      "market",
+      "retail"
+    ],
+    "aliases": []
+  },
+  {
     "name": "sun",
     "category": "weather",
     "tags": [
       "light",
       "day",
       "brightness"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "swap",
+    "category": "arrows",
+    "tags": [
+      "exchange",
+      "switch",
+      "transfer"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "table",
+    "category": "data",
+    "tags": [
+      "rows",
+      "columns",
+      "spreadsheet"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "tablet",
+    "category": "devices",
+    "tags": [
+      "ipad",
+      "slate",
+      "screen"
     ],
     "aliases": []
   },
@@ -966,6 +1628,36 @@
       "console",
       "command",
       "shell"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "thermometer",
+    "category": "weather",
+    "tags": [
+      "temperature",
+      "heat",
+      "degrees"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "thumbs-down",
+    "category": "interface",
+    "tags": [
+      "dislike",
+      "reject",
+      "disagree"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "thumbs-up",
+    "category": "interface",
+    "tags": [
+      "like",
+      "approve",
+      "agree"
     ],
     "aliases": []
   },
@@ -1000,12 +1692,62 @@
     "aliases": []
   },
   {
+    "name": "trending-down",
+    "category": "data",
+    "tags": [
+      "decline",
+      "decrease",
+      "fall"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "trending-up",
+    "category": "data",
+    "tags": [
+      "growth",
+      "increase",
+      "rise"
+    ],
+    "aliases": []
+  },
+  {
     "name": "trophy",
     "category": "objects",
     "tags": [
       "award",
       "winner",
       "prize"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "truck",
+    "category": "maps",
+    "tags": [
+      "delivery",
+      "shipping",
+      "transport"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "umbrella",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "cover",
+      "protection"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "undo",
+    "category": "arrows",
+    "tags": [
+      "back",
+      "revert",
+      "history"
     ],
     "aliases": []
   },
@@ -1026,6 +1768,26 @@
       "import",
       "send",
       "share"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "user-check",
+    "category": "user",
+    "tags": [
+      "verified",
+      "approved",
+      "member"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "user-minus",
+    "category": "user",
+    "tags": [
+      "remove",
+      "unfollow",
+      "delete"
     ],
     "aliases": []
   },
@@ -1070,6 +1832,18 @@
     "aliases": []
   },
   {
+    "name": "volume-off",
+    "category": "media",
+    "tags": [
+      "mute",
+      "silent",
+      "no sound"
+    ],
+    "aliases": [
+      "mute"
+    ]
+  },
+  {
     "name": "volume",
     "category": "media",
     "tags": [
@@ -1100,12 +1874,32 @@
     "aliases": []
   },
   {
+    "name": "wind",
+    "category": "weather",
+    "tags": [
+      "air",
+      "breeze",
+      "gust"
+    ],
+    "aliases": []
+  },
+  {
     "name": "zoom-in",
     "category": "interface",
     "tags": [
       "magnify",
       "enlarge",
       "plus"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "zoom-out",
+    "category": "interface",
+    "tags": [
+      "magnify",
+      "reduce",
+      "minus"
     ],
     "aliases": []
   }
