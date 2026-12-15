@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const MoonWaxingGibbous = /*#__PURE__*/ createIcon({"name":"moon-waxing-gibbous","parts":[{"circle":[12,12,9]},{"d":"M12 3 A9 9 0 0 1 12 21 A5 9 0 0 1 12 3 Z"}]})
