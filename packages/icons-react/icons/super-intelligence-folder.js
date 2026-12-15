@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const SuperIntelligenceFolder = /*#__PURE__*/ createIcon({"name":"super-intelligence-folder","parts":[{"d":"M 3.3 9.9 V 5 r1.75 H 7.5 r0.7 L 8.9 6.75 r0.7 H 15.9 r1.75 V 15.15 r1.75 H 3.3 r1.75 Z"},{"circle":[16.6,16.6,5.3]},{"d":"M16.6 13.200000000000001 L17.5 15.700000000000001 L20.0 16.6 L17.5 17.5 L16.6 20.0 L15.700000000000001 17.5 L13.200000000000001 16.6 L15.700000000000001 15.700000000000001 Z"}]})

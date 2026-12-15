@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const SuperIntelligenceVideo = /*#__PURE__*/ createIcon({"name":"super-intelligence-video","parts":[{"rect":[2.95,5.35,9.1,9.1,2.1]},{"d":"M 12.05 8.5 L 15.55 6.4 r0.56 V 13.4 r0.56 L 12.05 11.3 Z"},{"circle":[16.6,16.6,5.3]},{"d":"M16.6 13.200000000000001 L17.5 15.700000000000001 L20.0 16.6 L17.5 17.5 L16.6 20.0 L15.700000000000001 17.5 L13.200000000000001 16.6 L15.700000000000001 15.700000000000001 Z"}]})
