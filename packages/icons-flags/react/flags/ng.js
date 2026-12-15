@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagNG = /*#__PURE__*/ createFlag({"name":"ng","title":"Nigeria","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<g fill-rule=\"evenodd\" stroke-width=\"1pt\"><path fill=\"#fff\" d=\"M0 0h640v480H0z\"/><path fill=\"#008753\" d=\"M426.6 0H640v480H426.6zM0 0h213.3v480H0z\"/></g>","square":{"viewBox":[0,0,512,512],"body":"<g fill-rule=\"evenodd\" stroke-width=\"1pt\"><path fill=\"#fff\" d=\"M0 0h512v512H0z\"/><path fill=\"#008753\" d=\"M341.3 0H512v512H341.3zM0 0h170.7v512H0z\"/></g>"}}]})

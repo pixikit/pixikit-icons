@@ -1,0 +1,46 @@
+{
+  "name": "@pixikit/icons-brands",
+  "version": "0.1.0",
+  "description": "PixiKit brand marks as SVG files and React components",
+  "license": "MIT",
+  "homepage": "https://pixikit.com/icons",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixikit/pixikit-icons.git",
+    "directory": "packages/icons-brands"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "icons",
+    "brands",
+    "svg",
+    "react",
+    "pixikit"
+  ],
+  "exports": {
+    "./brands.json": "./brands.json",
+    "./svg/*": "./svg/*",
+    "./react": {
+      "types": "./react/index.d.ts",
+      "default": "./react/index.js"
+    }
+  },
+  "files": [
+    "svg",
+    "react",
+    "brands.json",
+    "SOURCES.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandStripe = /*#__PURE__*/ createMark({"name":"stripe","title":"Stripe","category":"finance","color":"#533AFD","viewBox":[0,0,512,512],"body":"<g fill=\"none\"><g clip-path=\"url(#pk-brands-stripe-0)\"><rect width=\"512\" height=\"512\" fill=\"#533AFD\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M120 392L392 334.317V120L120 178.357V392Z\" fill=\"white\"/></g><defs><clipPath id=\"pk-brands-stripe-0\"><rect width=\"512\" height=\"512\" rx=\"64\" fill=\"white\"/></clipPath></defs></g>"})

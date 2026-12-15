@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagID = /*#__PURE__*/ createFlag({"name":"id","title":"Indonesia","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<path fill=\"#e70011\" d=\"M0 0h640v240H0Z\"/><path fill=\"#fff\" d=\"M0 240h640v240H0Z\"/>","square":{"viewBox":[0,0,512,512],"body":"<path fill=\"#e70011\" d=\"M0 0h512v256H0Z\"/><path fill=\"#fff\" d=\"M0 256h512v256H0Z\"/>"}}]})

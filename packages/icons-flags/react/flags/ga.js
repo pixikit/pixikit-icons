@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagGA = /*#__PURE__*/ createFlag({"name":"ga","title":"Gabon","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<g fill-rule=\"evenodd\"><path fill=\"#ffe700\" d=\"M640 480H0V0h640z\"/><path fill=\"#36a100\" d=\"M640 160H0V0h640z\"/><path fill=\"#006dbc\" d=\"M640 480H0V320h640z\"/></g>","square":{"viewBox":[0,0,512,512],"body":"<g fill-rule=\"evenodd\"><path fill=\"#ffe700\" d=\"M512 512H0V0h512z\"/><path fill=\"#36a100\" d=\"M512 170.7H0V0h512z\"/><path fill=\"#006dbc\" d=\"M512 512H0V341.3h512z\"/></g>"}}]})

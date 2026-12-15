@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandWarpcast = /*#__PURE__*/ createMark({"name":"warpcast","title":"Warpcast","category":"social","color":"#472A91","viewBox":[0,0,33,32],"body":"<g fill=\"none\"><rect x=\"0.36377\" width=\"31.9969\" height=\"31.9969\" rx=\"6\" fill=\"#472A91\"/><path d=\"M21.1397 10L19.5623 15.924L17.9798 10H14.338L12.7403 15.9676L11.1479 10H7L10.8543 23.0978H14.4328L16.1439 17.0157L17.855 23.0978H21.4412L25.2871 10H21.1397Z\" fill=\"white\"/></g>"})

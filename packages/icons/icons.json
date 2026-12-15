@@ -1,0 +1,1112 @@
+[
+  {
+    "name": "alarm",
+    "category": "time",
+    "tags": [
+      "clock",
+      "wake",
+      "reminder"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "alert-triangle",
+    "category": "interface",
+    "tags": [
+      "warning",
+      "danger",
+      "caution"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "archive",
+    "category": "files",
+    "tags": [
+      "box",
+      "storage",
+      "backup"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-down",
+    "category": "arrows",
+    "tags": [
+      "bottom",
+      "direction",
+      "fall"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-left",
+    "category": "arrows",
+    "tags": [
+      "back",
+      "previous",
+      "direction"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-right",
+    "category": "arrows",
+    "tags": [
+      "next",
+      "forward",
+      "direction"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "arrow-up",
+    "category": "arrows",
+    "tags": [
+      "top",
+      "direction",
+      "rise"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "at-sign",
+    "category": "communication",
+    "tags": [
+      "email",
+      "mention",
+      "address"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "bag",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "cart",
+      "store"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "battery",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "energy"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "bell",
+    "category": "interface",
+    "tags": [
+      "notification",
+      "alert",
+      "alarm"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "bolt",
+    "category": "weather",
+    "tags": [
+      "lightning",
+      "flash",
+      "energy"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "book",
+    "category": "objects",
+    "tags": [
+      "read",
+      "library",
+      "docs"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "bookmark",
+    "category": "interface",
+    "tags": [
+      "save",
+      "favorite",
+      "read later"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "calendar",
+    "category": "time",
+    "tags": [
+      "date",
+      "schedule",
+      "event"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "camera",
+    "category": "media",
+    "tags": [
+      "photo",
+      "capture",
+      "picture"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "cart",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "basket",
+      "checkout"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chart-bar",
+    "category": "data",
+    "tags": [
+      "analytics",
+      "statistics",
+      "graph"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chart-line",
+    "category": "data",
+    "tags": [
+      "graph",
+      "trend",
+      "analytics"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chart-pie",
+    "category": "data",
+    "tags": [
+      "graph",
+      "share",
+      "analytics"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chat",
+    "category": "communication",
+    "tags": [
+      "message",
+      "comment",
+      "bubble"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "check-circle",
+    "category": "interface",
+    "tags": [
+      "done",
+      "success",
+      "confirm"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "check",
+    "category": "interface",
+    "tags": [
+      "done",
+      "tick",
+      "yes"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chevron-down",
+    "category": "arrows",
+    "tags": [
+      "expand",
+      "dropdown",
+      "caret"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chevron-left",
+    "category": "arrows",
+    "tags": [
+      "back",
+      "caret",
+      "previous"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chevron-right",
+    "category": "arrows",
+    "tags": [
+      "next",
+      "caret",
+      "forward"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "chevron-up",
+    "category": "arrows",
+    "tags": [
+      "collapse",
+      "caret",
+      "top"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "clipboard",
+    "category": "files",
+    "tags": [
+      "paste",
+      "tasks",
+      "list"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "clock",
+    "category": "time",
+    "tags": [
+      "time",
+      "watch",
+      "hour"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "close",
+    "category": "interface",
+    "tags": [
+      "x",
+      "cancel",
+      "dismiss"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "cloud-rain",
+    "category": "weather",
+    "tags": [
+      "rain",
+      "storm",
+      "shower"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "cloud",
+    "category": "weather",
+    "tags": [
+      "sky",
+      "storage",
+      "overcast"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "code",
+    "category": "development",
+    "tags": [
+      "brackets",
+      "programming",
+      "html"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "compass",
+    "category": "maps",
+    "tags": [
+      "direction",
+      "navigate",
+      "explore"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "copy",
+    "category": "interface",
+    "tags": [
+      "duplicate",
+      "clipboard",
+      "clone"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "credit-card",
+    "category": "commerce",
+    "tags": [
+      "payment",
+      "card",
+      "bank"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "crown",
+    "category": "objects",
+    "tags": [
+      "king",
+      "premium",
+      "royal"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "database",
+    "category": "data",
+    "tags": [
+      "storage",
+      "server",
+      "sql"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "download",
+    "category": "arrows",
+    "tags": [
+      "save",
+      "export",
+      "get"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "droplet",
+    "category": "weather",
+    "tags": [
+      "water",
+      "drop",
+      "liquid"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "edit",
+    "category": "interface",
+    "tags": [
+      "pencil",
+      "write",
+      "pen"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "external-link",
+    "category": "arrows",
+    "tags": [
+      "open",
+      "new tab",
+      "outbound"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "eye-off",
+    "category": "security",
+    "tags": [
+      "hide",
+      "invisible",
+      "private"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "eye",
+    "category": "interface",
+    "tags": [
+      "view",
+      "show",
+      "visible"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "file",
+    "category": "files",
+    "tags": [
+      "document",
+      "page",
+      "paper"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "filter",
+    "category": "interface",
+    "tags": [
+      "funnel",
+      "sort",
+      "refine"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "flag",
+    "category": "objects",
+    "tags": [
+      "report",
+      "mark",
+      "country"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "folder",
+    "category": "files",
+    "tags": [
+      "directory",
+      "files",
+      "storage"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "gift",
+    "category": "commerce",
+    "tags": [
+      "present",
+      "reward",
+      "surprise"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "git-branch",
+    "category": "development",
+    "tags": [
+      "version",
+      "fork",
+      "merge"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "globe",
+    "category": "maps",
+    "tags": [
+      "world",
+      "web",
+      "language"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "grid",
+    "category": "interface",
+    "tags": [
+      "apps",
+      "dashboard",
+      "layout"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "heart",
+    "category": "interface",
+    "tags": [
+      "like",
+      "love",
+      "favorite"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "help-circle",
+    "category": "interface",
+    "tags": [
+      "question",
+      "support",
+      "faq"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "home",
+    "category": "buildings",
+    "tags": [
+      "house",
+      "main",
+      "start"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "hourglass",
+    "category": "time",
+    "tags": [
+      "wait",
+      "loading",
+      "sand"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "image",
+    "category": "media",
+    "tags": [
+      "photo",
+      "picture",
+      "gallery"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "inbox",
+    "category": "communication",
+    "tags": [
+      "tray",
+      "messages",
+      "received"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "info-circle",
+    "category": "interface",
+    "tags": [
+      "about",
+      "details",
+      "help"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "key",
+    "category": "security",
+    "tags": [
+      "password",
+      "access",
+      "unlock"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "laptop",
+    "category": "devices",
+    "tags": [
+      "computer",
+      "notebook",
+      "device"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "layers",
+    "category": "development",
+    "tags": [
+      "stack",
+      "levels",
+      "design"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "lightbulb",
+    "category": "objects",
+    "tags": [
+      "idea",
+      "light",
+      "tip"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "link",
+    "category": "interface",
+    "tags": [
+      "url",
+      "chain",
+      "connect"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "lock",
+    "category": "security",
+    "tags": [
+      "password",
+      "secure",
+      "private"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "log-in",
+    "category": "interface",
+    "tags": [
+      "sign in",
+      "enter",
+      "access"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "log-out",
+    "category": "interface",
+    "tags": [
+      "sign out",
+      "exit",
+      "leave"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "mail",
+    "category": "communication",
+    "tags": [
+      "email",
+      "envelope",
+      "message"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "map-pin",
+    "category": "maps",
+    "tags": [
+      "location",
+      "place",
+      "marker"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "map",
+    "category": "maps",
+    "tags": [
+      "plan",
+      "route",
+      "atlas"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "menu",
+    "category": "interface",
+    "tags": [
+      "hamburger",
+      "navigation",
+      "list"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "mic",
+    "category": "media",
+    "tags": [
+      "microphone",
+      "record",
+      "voice"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "minus",
+    "category": "interface",
+    "tags": [
+      "remove",
+      "subtract",
+      "less"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "monitor",
+    "category": "devices",
+    "tags": [
+      "screen",
+      "desktop",
+      "display"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "moon",
+    "category": "weather",
+    "tags": [
+      "night",
+      "dark",
+      "sleep"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "more-horizontal",
+    "category": "interface",
+    "tags": [
+      "dots",
+      "options",
+      "menu"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "music",
+    "category": "media",
+    "tags": [
+      "note",
+      "song",
+      "audio"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "navigation",
+    "category": "maps",
+    "tags": [
+      "arrow",
+      "gps",
+      "direction"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "pause",
+    "category": "media",
+    "tags": [
+      "stop",
+      "hold",
+      "video"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "phone",
+    "category": "communication",
+    "tags": [
+      "call",
+      "telephone",
+      "contact"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "play",
+    "category": "media",
+    "tags": [
+      "start",
+      "video",
+      "run"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "plus",
+    "category": "interface",
+    "tags": [
+      "add",
+      "new",
+      "create"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "refresh",
+    "category": "arrows",
+    "tags": [
+      "reload",
+      "sync",
+      "update"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "rocket",
+    "category": "objects",
+    "tags": [
+      "launch",
+      "startup",
+      "fast"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "save",
+    "category": "files",
+    "tags": [
+      "floppy",
+      "disk",
+      "store"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "search",
+    "category": "interface",
+    "tags": [
+      "find",
+      "magnifier",
+      "zoom"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "send",
+    "category": "communication",
+    "tags": [
+      "paper plane",
+      "submit",
+      "message"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "settings",
+    "category": "interface",
+    "tags": [
+      "gear",
+      "cog",
+      "preferences"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "share",
+    "category": "arrows",
+    "tags": [
+      "social",
+      "send",
+      "network"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "shield-check",
+    "category": "security",
+    "tags": [
+      "protect",
+      "safe",
+      "verified"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "shield",
+    "category": "security",
+    "tags": [
+      "protect",
+      "guard",
+      "safe"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "sliders",
+    "category": "interface",
+    "tags": [
+      "filter",
+      "adjust",
+      "controls"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "smartphone",
+    "category": "devices",
+    "tags": [
+      "mobile",
+      "phone",
+      "device"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "star",
+    "category": "interface",
+    "tags": [
+      "favorite",
+      "rating",
+      "bookmark"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "sun",
+    "category": "weather",
+    "tags": [
+      "light",
+      "day",
+      "brightness"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "tag",
+    "category": "commerce",
+    "tags": [
+      "label",
+      "price",
+      "sale"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "terminal",
+    "category": "development",
+    "tags": [
+      "console",
+      "command",
+      "shell"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "timer",
+    "category": "time",
+    "tags": [
+      "stopwatch",
+      "countdown",
+      "duration"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "toggle",
+    "category": "interface",
+    "tags": [
+      "switch",
+      "on",
+      "off"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "trash",
+    "category": "interface",
+    "tags": [
+      "delete",
+      "remove",
+      "bin"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "trophy",
+    "category": "objects",
+    "tags": [
+      "award",
+      "winner",
+      "prize"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "unlock",
+    "category": "security",
+    "tags": [
+      "open",
+      "access",
+      "unsecured"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "upload",
+    "category": "arrows",
+    "tags": [
+      "import",
+      "send",
+      "share"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "user-plus",
+    "category": "user",
+    "tags": [
+      "add",
+      "invite",
+      "follow"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "user",
+    "category": "user",
+    "tags": [
+      "person",
+      "account",
+      "profile"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "users",
+    "category": "user",
+    "tags": [
+      "people",
+      "team",
+      "group"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "video",
+    "category": "media",
+    "tags": [
+      "camera",
+      "film",
+      "record"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "volume",
+    "category": "media",
+    "tags": [
+      "sound",
+      "speaker",
+      "audio"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "wallet",
+    "category": "commerce",
+    "tags": [
+      "money",
+      "payment",
+      "balance"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "wifi",
+    "category": "devices",
+    "tags": [
+      "wireless",
+      "network",
+      "signal"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "zoom-in",
+    "category": "interface",
+    "tags": [
+      "magnify",
+      "enlarge",
+      "plus"
+    ],
+    "aliases": []
+  }
+]

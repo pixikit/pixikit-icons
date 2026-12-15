@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandSubstack = /*#__PURE__*/ createMark({"name":"substack","title":"Substack","category":"social","color":"#FF6719","viewBox":[0,0,448,511.471],"body":"<g fill-rule=\"evenodd\" clip-rule=\"evenodd\"><path fill=\"#FF681A\" d=\"M0 0h448v62.804H0V0zm0 229.083h448v282.388L223.954 385.808 0 511.471V229.083zm0-114.542h448v62.804H0v-62.804z\"/></g>"})

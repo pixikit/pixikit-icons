@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagBW = /*#__PURE__*/ createFlag({"name":"bw","title":"Botswana","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<g fill-rule=\"evenodd\"><path fill=\"#00cbff\" d=\"M0 0h640v480H0z\"/><path fill=\"#fff\" d=\"M0 160h640v160H0z\"/><path fill=\"#000001\" d=\"M0 186h640v108H0z\"/></g>","square":{"viewBox":[0,0,512,512],"body":"<g fill-rule=\"evenodd\"><path fill=\"#00cbff\" d=\"M0 0h512v512H0z\"/><path fill=\"#fff\" d=\"M0 192h512v128H0z\"/><path fill=\"#000001\" d=\"M0 212.7h512V299H0z\"/></g>"}}]})

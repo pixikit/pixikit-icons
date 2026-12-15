@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const Lock = /*#__PURE__*/ createIcon({"name":"lock","parts":[{"rect":[4.5,10.5,15,10.5,3]},{"d":"M8 10.5 V7.5 C8 5.3 9.8 3.5 12 3.5 C14.2 3.5 16 5.3 16 7.5 V10.5"},{"d":"M12 14.5 V17"}]})

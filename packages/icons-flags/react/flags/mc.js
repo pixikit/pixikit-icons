@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagMC = /*#__PURE__*/ createFlag({"name":"mc","title":"Monaco","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<g fill-rule=\"evenodd\" stroke-width=\"1pt\"><path fill=\"#f31830\" d=\"M0 0h640v240H0z\"/><path fill=\"#fff\" d=\"M0 240h640v240H0z\"/></g>","square":{"viewBox":[0,0,512,512],"body":"<g fill-rule=\"evenodd\" stroke-width=\"1pt\"><path fill=\"#f31830\" d=\"M0 0h512v256H0z\"/><path fill=\"#fff\" d=\"M0 256h512v256H0z\"/></g>"}}]})

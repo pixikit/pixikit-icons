@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagAM = /*#__PURE__*/ createFlag({"name":"am","title":"Armenia","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<path fill=\"#d90012\" d=\"M0 0h640v160H0z\"/><path fill=\"#0033a0\" d=\"M0 160h640v160H0z\"/><path fill=\"#f2a800\" d=\"M0 320h640v160H0z\"/>","square":{"viewBox":[0,0,512,512],"body":"<path fill=\"#d90012\" d=\"M0 0h512v170.7H0z\"/><path fill=\"#0033a0\" d=\"M0 170.7h512v170.6H0z\"/><path fill=\"#f2a800\" d=\"M0 341.3h512V512H0z\"/>"}}]})

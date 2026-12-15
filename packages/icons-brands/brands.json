@@ -1,0 +1,3314 @@
+[
+  {
+    "name": "3m",
+    "title": "3M",
+    "category": "other",
+    "color": "#FF0000"
+  },
+  {
+    "name": "abb",
+    "title": "ABB",
+    "category": "other",
+    "color": "#FF000F"
+  },
+  {
+    "name": "acer",
+    "title": "Acer",
+    "category": "technology",
+    "color": "#83B81A"
+  },
+  {
+    "name": "activision",
+    "title": "Activision",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "acura",
+    "title": "Acura",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "adidas",
+    "title": "Adidas",
+    "category": "fashion",
+    "color": "#000000"
+  },
+  {
+    "name": "adyen",
+    "title": "Adyen",
+    "category": "finance",
+    "color": "#0ABF53"
+  },
+  {
+    "name": "aeroflot",
+    "title": "Aeroflot",
+    "category": "travel",
+    "color": "#02458D"
+  },
+  {
+    "name": "afterpay",
+    "title": "Afterpay",
+    "category": "finance",
+    "color": "#B2FCE4"
+  },
+  {
+    "name": "airasia",
+    "title": "AirAsia",
+    "category": "travel",
+    "color": "#FF0000"
+  },
+  {
+    "name": "airbnb",
+    "title": "Airbnb",
+    "category": "travel",
+    "color": "#FF5A5F"
+  },
+  {
+    "name": "airbus",
+    "title": "Airbus",
+    "category": "other",
+    "color": "#00205B"
+  },
+  {
+    "name": "aircanada",
+    "title": "Air Canada",
+    "category": "travel",
+    "color": "#F01428"
+  },
+  {
+    "name": "airchina",
+    "title": "Air China",
+    "category": "travel",
+    "color": "#E30E17"
+  },
+  {
+    "name": "airfrance",
+    "title": "Air France",
+    "category": "travel",
+    "color": "#002157"
+  },
+  {
+    "name": "airindia",
+    "title": "Air India",
+    "category": "travel",
+    "color": "#DA0E29"
+  },
+  {
+    "name": "airtable",
+    "title": "Airtable",
+    "category": "technology",
+    "color": "#18BFFF"
+  },
+  {
+    "name": "aldinord",
+    "title": "Aldi Nord",
+    "category": "shopping",
+    "color": "#2490D7"
+  },
+  {
+    "name": "aldisud",
+    "title": "Aldi Süd",
+    "category": "shopping",
+    "color": "#00005F"
+  },
+  {
+    "name": "alibabadotcom",
+    "title": "Alibaba.com",
+    "category": "shopping",
+    "color": "#FF6A00"
+  },
+  {
+    "name": "aliexpress",
+    "title": "AliExpress",
+    "category": "shopping",
+    "color": "#FF4747"
+  },
+  {
+    "name": "alipay",
+    "title": "Alipay",
+    "category": "finance",
+    "color": "#1677FF"
+  },
+  {
+    "name": "amd",
+    "title": "AMD",
+    "category": "technology",
+    "color": "#ED1C24"
+  },
+  {
+    "name": "americanairlines",
+    "title": "American Airlines",
+    "category": "travel",
+    "color": "#0078D2"
+  },
+  {
+    "name": "americanexpress",
+    "title": "American Express",
+    "category": "finance",
+    "color": "#2E77BC"
+  },
+  {
+    "name": "ana",
+    "title": "ANA",
+    "category": "travel",
+    "color": "#13448F"
+  },
+  {
+    "name": "android",
+    "title": "Android",
+    "category": "technology",
+    "color": "#3DDC84"
+  },
+  {
+    "name": "androidstudio",
+    "title": "Android Studio",
+    "category": "development",
+    "color": "#3DDC84"
+  },
+  {
+    "name": "angular",
+    "title": "Angular",
+    "category": "development",
+    "color": "#0F0F11"
+  },
+  {
+    "name": "ansible",
+    "title": "Ansible",
+    "category": "development",
+    "color": "#EE0000"
+  },
+  {
+    "name": "anthropic",
+    "title": "Anthropic",
+    "category": "technology",
+    "color": "#191919"
+  },
+  {
+    "name": "apache",
+    "title": "Apache",
+    "category": "development",
+    "color": "#D22128"
+  },
+  {
+    "name": "apple",
+    "title": "Apple",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "applemusic",
+    "title": "Apple Music",
+    "category": "entertainment",
+    "color": "#FA243C"
+  },
+  {
+    "name": "applepay",
+    "title": "Apple Pay",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "appletv",
+    "title": "Apple TV",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "arduino",
+    "title": "Arduino",
+    "category": "technology",
+    "color": "#00878F"
+  },
+  {
+    "name": "arm",
+    "title": "Arm",
+    "category": "technology",
+    "color": "#0091BD"
+  },
+  {
+    "name": "asana",
+    "title": "Asana",
+    "category": "technology",
+    "color": "#F06A6A"
+  },
+  {
+    "name": "asda",
+    "title": "ASDA",
+    "category": "shopping",
+    "color": "#68A51C"
+  },
+  {
+    "name": "astonmartin",
+    "title": "Aston Martin",
+    "category": "automotive",
+    "color": "#00665E"
+  },
+  {
+    "name": "astro",
+    "title": "Astro",
+    "category": "development",
+    "color": "#BC52EE"
+  },
+  {
+    "name": "asus",
+    "title": "ASUS",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "atlassian",
+    "title": "Atlassian",
+    "category": "technology",
+    "color": "#0052CC"
+  },
+  {
+    "name": "auchan",
+    "title": "Auchan",
+    "category": "shopping",
+    "color": "#D6180B"
+  },
+  {
+    "name": "audi",
+    "title": "Audi",
+    "category": "automotive",
+    "color": "#BB0A30"
+  },
+  {
+    "name": "audible",
+    "title": "Audible",
+    "category": "entertainment",
+    "color": "#F8991C"
+  },
+  {
+    "name": "audiomack",
+    "title": "Audiomack",
+    "category": "entertainment",
+    "color": "#FFA200"
+  },
+  {
+    "name": "bandcamp",
+    "title": "Bandcamp",
+    "category": "entertainment",
+    "color": "#408294"
+  },
+  {
+    "name": "bankofamerica",
+    "title": "Bank of America",
+    "category": "finance",
+    "color": "#012169"
+  },
+  {
+    "name": "barclays",
+    "title": "Barclays",
+    "category": "finance",
+    "color": "#00AEEF"
+  },
+  {
+    "name": "battledotnet",
+    "title": "Battle.net",
+    "category": "entertainment",
+    "color": "#4381C3"
+  },
+  {
+    "name": "beatsbydre",
+    "title": "Beats by Dre",
+    "category": "technology",
+    "color": "#E01F3D"
+  },
+  {
+    "name": "bentley",
+    "title": "Bentley",
+    "category": "automotive",
+    "color": "#333333"
+  },
+  {
+    "name": "bereal",
+    "title": "BeReal",
+    "category": "social",
+    "color": "#000000"
+  },
+  {
+    "name": "bigcommerce",
+    "title": "BigCommerce",
+    "category": "shopping",
+    "color": "#121118"
+  },
+  {
+    "name": "binance",
+    "title": "Binance",
+    "category": "finance",
+    "color": "#F0B90B"
+  },
+  {
+    "name": "bitbucket",
+    "title": "Bitbucket",
+    "category": "development",
+    "color": "#0052CC"
+  },
+  {
+    "name": "blender",
+    "title": "Blender",
+    "category": "entertainment",
+    "color": "#E87D0D"
+  },
+  {
+    "name": "bluesky",
+    "title": "Bluesky",
+    "category": "social",
+    "color": "#0085FF"
+  },
+  {
+    "name": "bmw",
+    "title": "BMW",
+    "category": "automotive",
+    "color": "#0066B1"
+  },
+  {
+    "name": "boeing",
+    "title": "Boeing",
+    "category": "other",
+    "color": "#1D439C"
+  },
+  {
+    "name": "bookingdotcom",
+    "title": "Booking.com",
+    "category": "travel",
+    "color": "#003A9A"
+  },
+  {
+    "name": "bootstrap",
+    "title": "Bootstrap",
+    "category": "development",
+    "color": "#7952B3"
+  },
+  {
+    "name": "bosch",
+    "title": "Bosch",
+    "category": "other",
+    "color": "#EA0016"
+  },
+  {
+    "name": "bose",
+    "title": "Bose",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "brave",
+    "title": "Brave",
+    "category": "technology",
+    "color": "#FB542B"
+  },
+  {
+    "name": "britishairways",
+    "title": "British Airways",
+    "category": "travel",
+    "color": "#2E5C99"
+  },
+  {
+    "name": "bugatti",
+    "title": "Bugatti",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "bun",
+    "title": "Bun",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "burgerking",
+    "title": "Burger King",
+    "category": "food",
+    "color": "#D62300"
+  },
+  {
+    "name": "buymeacoffee",
+    "title": "Buy Me A Coffee",
+    "category": "social",
+    "color": "#FFDD00"
+  },
+  {
+    "name": "c",
+    "title": "C",
+    "category": "development",
+    "color": "#A8B9CC"
+  },
+  {
+    "name": "cadillac",
+    "title": "Cadillac",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "caixabank",
+    "title": "CaixaBank",
+    "category": "finance",
+    "color": "#007EAE"
+  },
+  {
+    "name": "carlsberggroup",
+    "title": "Carlsberg Group",
+    "category": "food",
+    "color": "#00321E"
+  },
+  {
+    "name": "carrefour",
+    "title": "Carrefour",
+    "category": "shopping",
+    "color": "#004E9F"
+  },
+  {
+    "name": "cashapp",
+    "title": "Cash App",
+    "category": "finance",
+    "color": "#00C244"
+  },
+  {
+    "name": "caterpillar",
+    "title": "Caterpillar",
+    "category": "other",
+    "color": "#FFCD11"
+  },
+  {
+    "name": "chakraui",
+    "title": "Chakra UI",
+    "category": "development",
+    "color": "#1BB2A9"
+  },
+  {
+    "name": "chase",
+    "title": "Chase",
+    "category": "finance",
+    "color": "#117ACA"
+  },
+  {
+    "name": "chevrolet",
+    "title": "Chevrolet",
+    "category": "automotive",
+    "color": "#CD9834"
+  },
+  {
+    "name": "chrysler",
+    "title": "Chrysler",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "cisco",
+    "title": "Cisco",
+    "category": "technology",
+    "color": "#1BA0D7"
+  },
+  {
+    "name": "citroen",
+    "title": "Citroën",
+    "category": "automotive",
+    "color": "#DA291C"
+  },
+  {
+    "name": "claude",
+    "title": "Claude",
+    "category": "technology",
+    "color": "#D97757"
+  },
+  {
+    "name": "cloudflare",
+    "title": "Cloudflare",
+    "category": "technology",
+    "color": "#F38020"
+  },
+  {
+    "name": "clubhouse",
+    "title": "Clubhouse",
+    "category": "social",
+    "color": "#FFE450"
+  },
+  {
+    "name": "cnn",
+    "title": "CNN",
+    "category": "entertainment",
+    "color": "#CC0000"
+  },
+  {
+    "name": "cocacola",
+    "title": "Coca-Cola",
+    "category": "food",
+    "color": "#D00013"
+  },
+  {
+    "name": "coinbase",
+    "title": "Coinbase",
+    "category": "finance",
+    "color": "#0052FF"
+  },
+  {
+    "name": "commerzbank",
+    "title": "Commerzbank",
+    "category": "finance",
+    "color": "#FFCC33"
+  },
+  {
+    "name": "coop",
+    "title": "Co-op",
+    "category": "shopping",
+    "color": "#00B1E7"
+  },
+  {
+    "name": "counterstrike",
+    "title": "Counter-Strike",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "coursera",
+    "title": "Coursera",
+    "category": "other",
+    "color": "#0056D2"
+  },
+  {
+    "name": "cplusplus",
+    "title": "C++",
+    "category": "development",
+    "color": "#00599C"
+  },
+  {
+    "name": "creativecommons",
+    "title": "Creative Commons",
+    "category": "other",
+    "color": "#ED592F"
+  },
+  {
+    "name": "crunchyroll",
+    "title": "Crunchyroll",
+    "category": "entertainment",
+    "color": "#FF5E00"
+  },
+  {
+    "name": "css",
+    "title": "CSS",
+    "category": "development",
+    "color": "#663399"
+  },
+  {
+    "name": "cypress",
+    "title": "Cypress",
+    "category": "development",
+    "color": "#69D3A7"
+  },
+  {
+    "name": "d3",
+    "title": "D3",
+    "category": "development",
+    "color": "#F9A03C"
+  },
+  {
+    "name": "dacia",
+    "title": "Dacia",
+    "category": "automotive",
+    "color": "#646B52"
+  },
+  {
+    "name": "daf",
+    "title": "DAF",
+    "category": "automotive",
+    "color": "#00529B"
+  },
+  {
+    "name": "dailymotion",
+    "title": "Dailymotion",
+    "category": "entertainment",
+    "color": "#0A0A0A"
+  },
+  {
+    "name": "dart",
+    "title": "Dart",
+    "category": "development",
+    "color": "#0175C2"
+  },
+  {
+    "name": "datadog",
+    "title": "Datadog",
+    "category": "development",
+    "color": "#632CA6"
+  },
+  {
+    "name": "dazn",
+    "title": "DAZN",
+    "category": "entertainment",
+    "color": "#F8F8F5"
+  },
+  {
+    "name": "deezer",
+    "title": "Deezer",
+    "category": "entertainment",
+    "color": "#A238FF"
+  },
+  {
+    "name": "deliveroo",
+    "title": "Deliveroo",
+    "category": "food",
+    "color": "#00CCBC"
+  },
+  {
+    "name": "dell",
+    "title": "Dell",
+    "category": "technology",
+    "color": "#007DB8"
+  },
+  {
+    "name": "delta",
+    "title": "Delta",
+    "category": "travel",
+    "color": "#003366"
+  },
+  {
+    "name": "deno",
+    "title": "Deno",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "deutschebahn",
+    "title": "Deutsche Bahn",
+    "category": "travel",
+    "color": "#F01414"
+  },
+  {
+    "name": "deutschebank",
+    "title": "Deutsche Bank",
+    "category": "finance",
+    "color": "#0018A8"
+  },
+  {
+    "name": "devto",
+    "title": "DEV",
+    "category": "development",
+    "color": "#0A0A0A"
+  },
+  {
+    "name": "dhl",
+    "title": "DHL",
+    "category": "other",
+    "color": "#FFCC00"
+  },
+  {
+    "name": "digitalocean",
+    "title": "DigitalOcean",
+    "category": "technology",
+    "color": "#0080FF"
+  },
+  {
+    "name": "dinersclub",
+    "title": "Diners Club",
+    "category": "finance",
+    "color": "#004C97"
+  },
+  {
+    "name": "dior",
+    "title": "Dior",
+    "category": "fashion",
+    "color": "#000000"
+  },
+  {
+    "name": "discord",
+    "title": "Discord",
+    "category": "social",
+    "color": "#5865F2"
+  },
+  {
+    "name": "discover",
+    "title": "Discover",
+    "category": "finance",
+    "color": "#FF6000"
+  },
+  {
+    "name": "django",
+    "title": "Django",
+    "category": "development",
+    "color": "#092E20"
+  },
+  {
+    "name": "dji",
+    "title": "DJI",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "dm",
+    "title": "dm",
+    "category": "shopping",
+    "color": "#002878"
+  },
+  {
+    "name": "docker",
+    "title": "Docker",
+    "category": "development",
+    "color": "#2496ED"
+  },
+  {
+    "name": "doordash",
+    "title": "DoorDash",
+    "category": "food",
+    "color": "#FF3008"
+  },
+  {
+    "name": "dota2",
+    "title": "Dota 2",
+    "category": "entertainment",
+    "color": "#BF2E1A"
+  },
+  {
+    "name": "dotnet",
+    "title": ".NET",
+    "category": "development",
+    "color": "#512BD4"
+  },
+  {
+    "name": "dribbble",
+    "title": "Dribbble",
+    "category": "social",
+    "color": "#EA4C89"
+  },
+  {
+    "name": "drizzle",
+    "title": "Drizzle",
+    "category": "development",
+    "color": "#C5F74F"
+  },
+  {
+    "name": "dropbox",
+    "title": "Dropbox",
+    "category": "technology",
+    "color": "#0061FF"
+  },
+  {
+    "name": "ducati",
+    "title": "Ducati",
+    "category": "automotive",
+    "color": "#CC0000"
+  },
+  {
+    "name": "duckduckgo",
+    "title": "DuckDuckGo",
+    "category": "technology",
+    "color": "#DE5833"
+  },
+  {
+    "name": "duolingo",
+    "title": "Duolingo",
+    "category": "other",
+    "color": "#58CC02"
+  },
+  {
+    "name": "ea",
+    "title": "EA",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "easyjet",
+    "title": "easyJet",
+    "category": "travel",
+    "color": "#FF6600"
+  },
+  {
+    "name": "ebay",
+    "title": "eBay",
+    "category": "shopping",
+    "color": "#E53238"
+  },
+  {
+    "name": "eclipseide",
+    "title": "Eclipse IDE",
+    "category": "other",
+    "color": "#2C2255"
+  },
+  {
+    "name": "edeka",
+    "title": "EDEKA",
+    "category": "shopping",
+    "color": "#1B66B3"
+  },
+  {
+    "name": "edx",
+    "title": "edX",
+    "category": "other",
+    "color": "#02262B"
+  },
+  {
+    "name": "electron",
+    "title": "Electron",
+    "category": "development",
+    "color": "#47848F"
+  },
+  {
+    "name": "emirates",
+    "title": "Emirates",
+    "category": "travel",
+    "color": "#D71921"
+  },
+  {
+    "name": "epicgames",
+    "title": "Epic Games",
+    "category": "entertainment",
+    "color": "#313131"
+  },
+  {
+    "name": "eslint",
+    "title": "ESLint",
+    "category": "development",
+    "color": "#4B32C3"
+  },
+  {
+    "name": "etihadairways",
+    "title": "Etihad Airways",
+    "category": "travel",
+    "color": "#BD8B13"
+  },
+  {
+    "name": "etsy",
+    "title": "Etsy",
+    "category": "shopping",
+    "color": "#F16521"
+  },
+  {
+    "name": "evernote",
+    "title": "Evernote",
+    "category": "technology",
+    "color": "#00A82D"
+  },
+  {
+    "name": "expedia",
+    "title": "Expedia",
+    "category": "travel",
+    "color": "#191E3B"
+  },
+  {
+    "name": "express",
+    "title": "Express",
+    "category": "development",
+    "color": "#0A0A0A"
+  },
+  {
+    "name": "f1",
+    "title": "F1",
+    "category": "sports",
+    "color": "#E10600"
+  },
+  {
+    "name": "facebook",
+    "title": "Facebook",
+    "category": "social",
+    "color": "#1877F2"
+  },
+  {
+    "name": "fandango",
+    "title": "Fandango",
+    "category": "entertainment",
+    "color": "#FF7300"
+  },
+  {
+    "name": "fastapi",
+    "title": "FastAPI",
+    "category": "development",
+    "color": "#009688"
+  },
+  {
+    "name": "fedex",
+    "title": "FedEx",
+    "category": "other",
+    "color": "#4D148C"
+  },
+  {
+    "name": "ferrari",
+    "title": "Ferrari",
+    "category": "automotive",
+    "color": "#D40000"
+  },
+  {
+    "name": "fiat",
+    "title": "Fiat",
+    "category": "automotive",
+    "color": "#941711"
+  },
+  {
+    "name": "fifa",
+    "title": "FIFA",
+    "category": "sports",
+    "color": "#326295"
+  },
+  {
+    "name": "figma",
+    "title": "Figma",
+    "category": "technology",
+    "color": "#874FFF"
+  },
+  {
+    "name": "fila",
+    "title": "Fila",
+    "category": "fashion",
+    "color": "#002D62"
+  },
+  {
+    "name": "firebase",
+    "title": "Firebase",
+    "category": "development",
+    "color": "#DD2C00"
+  },
+  {
+    "name": "firefox",
+    "title": "Firefox",
+    "category": "technology",
+    "color": "#FF7139"
+  },
+  {
+    "name": "fitbit",
+    "title": "Fitbit",
+    "category": "technology",
+    "color": "#00B0B9"
+  },
+  {
+    "name": "flask",
+    "title": "Flask",
+    "category": "development",
+    "color": "#3BABC3"
+  },
+  {
+    "name": "flutter",
+    "title": "Flutter",
+    "category": "development",
+    "color": "#02569B"
+  },
+  {
+    "name": "fnac",
+    "title": "Fnac",
+    "category": "shopping",
+    "color": "#E1A925"
+  },
+  {
+    "name": "foodpanda",
+    "title": "foodpanda",
+    "category": "food",
+    "color": "#D70F64"
+  },
+  {
+    "name": "ford",
+    "title": "Ford",
+    "category": "automotive",
+    "color": "#00274E"
+  },
+  {
+    "name": "fortnite",
+    "title": "Fortnite",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "fujifilm",
+    "title": "Fujifilm",
+    "category": "technology",
+    "color": "#FB0020"
+  },
+  {
+    "name": "garmin",
+    "title": "Garmin",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "generalelectric",
+    "title": "General Electric",
+    "category": "other",
+    "color": "#0870D8"
+  },
+  {
+    "name": "genius",
+    "title": "Genius",
+    "category": "entertainment",
+    "color": "#FFFF64"
+  },
+  {
+    "name": "git",
+    "title": "Git",
+    "category": "development",
+    "color": "#F03C2E"
+  },
+  {
+    "name": "github",
+    "title": "GitHub",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "githubactions",
+    "title": "GitHub Actions",
+    "category": "development",
+    "color": "#2088FF"
+  },
+  {
+    "name": "gitlab",
+    "title": "GitLab",
+    "category": "development",
+    "color": "#E24329"
+  },
+  {
+    "name": "glovo",
+    "title": "Glovo",
+    "category": "food",
+    "color": "#F2CC38"
+  },
+  {
+    "name": "gmail",
+    "title": "Gmail",
+    "category": "technology",
+    "color": "#EA4335"
+  },
+  {
+    "name": "gnu",
+    "title": "GNU",
+    "category": "other",
+    "color": "#A42E2B"
+  },
+  {
+    "name": "go",
+    "title": "Go",
+    "category": "development",
+    "color": "#00ADD8"
+  },
+  {
+    "name": "godotengine",
+    "title": "Godot Engine",
+    "category": "entertainment",
+    "color": "#478CBF"
+  },
+  {
+    "name": "gogdotcom",
+    "title": "GOG.com",
+    "category": "entertainment",
+    "color": "#86328A"
+  },
+  {
+    "name": "gojek",
+    "title": "Gojek",
+    "category": "travel",
+    "color": "#00AA13"
+  },
+  {
+    "name": "goldmansachs",
+    "title": "Goldman Sachs",
+    "category": "finance",
+    "color": "#7399C6"
+  },
+  {
+    "name": "google",
+    "title": "Google",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googlecalendar",
+    "title": "Google Calendar",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googlechrome",
+    "title": "Google Chrome",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googlecloud",
+    "title": "Google Cloud",
+    "category": "development",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googledrive",
+    "title": "Google Drive",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googlegemini",
+    "title": "Google Gemini",
+    "category": "technology",
+    "color": "#8E75B2"
+  },
+  {
+    "name": "googlemaps",
+    "title": "Google Maps",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googlemeet",
+    "title": "Google Meet",
+    "category": "social",
+    "color": "#00897B"
+  },
+  {
+    "name": "googlepay",
+    "title": "Google Pay",
+    "category": "finance",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googleplay",
+    "title": "Google Play",
+    "category": "technology",
+    "color": "#414141"
+  },
+  {
+    "name": "grab",
+    "title": "Grab",
+    "category": "travel",
+    "color": "#00B14F"
+  },
+  {
+    "name": "grafana",
+    "title": "Grafana",
+    "category": "development",
+    "color": "#F46800"
+  },
+  {
+    "name": "graphql",
+    "title": "GraphQL",
+    "category": "development",
+    "color": "#E10098"
+  },
+  {
+    "name": "groupon",
+    "title": "Groupon",
+    "category": "shopping",
+    "color": "#53A318"
+  },
+  {
+    "name": "hackernews",
+    "title": "Hacker News",
+    "category": "development",
+    "color": "#FF6600"
+  },
+  {
+    "name": "handm",
+    "title": "H&M",
+    "category": "fashion",
+    "color": "#E50010"
+  },
+  {
+    "name": "hashnode",
+    "title": "Hashnode",
+    "category": "development",
+    "color": "#2962FF"
+  },
+  {
+    "name": "hbo",
+    "title": "HBO",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "hellofresh",
+    "title": "HelloFresh",
+    "category": "food",
+    "color": "#99CC33"
+  },
+  {
+    "name": "hermes",
+    "title": "Hermes",
+    "category": "fashion",
+    "color": "#0091CD"
+  },
+  {
+    "name": "hilton",
+    "title": "Hilton",
+    "category": "travel",
+    "color": "#231F20"
+  },
+  {
+    "name": "hiltonhotelsandresorts",
+    "title": "Hilton Hotels & Resorts",
+    "category": "travel",
+    "color": "#1E4380"
+  },
+  {
+    "name": "homebrew",
+    "title": "Homebrew",
+    "category": "development",
+    "color": "#FBB040"
+  },
+  {
+    "name": "honda",
+    "title": "Honda",
+    "category": "automotive",
+    "color": "#E40521"
+  },
+  {
+    "name": "hotelsdotcom",
+    "title": "Hotels.com",
+    "category": "travel",
+    "color": "#EF3346"
+  },
+  {
+    "name": "hp",
+    "title": "HP",
+    "category": "technology",
+    "color": "#0096D6"
+  },
+  {
+    "name": "hsbc",
+    "title": "HSBC",
+    "category": "finance",
+    "color": "#DB0011"
+  },
+  {
+    "name": "html5",
+    "title": "HTML5",
+    "category": "development",
+    "color": "#E34F26"
+  },
+  {
+    "name": "huawei",
+    "title": "Huawei",
+    "category": "technology",
+    "color": "#FF0000"
+  },
+  {
+    "name": "hubspot",
+    "title": "HubSpot",
+    "category": "technology",
+    "color": "#FF7A59"
+  },
+  {
+    "name": "huggingface",
+    "title": "Hugging Face",
+    "category": "technology",
+    "color": "#FFD21E"
+  },
+  {
+    "name": "hyundai",
+    "title": "Hyundai",
+    "category": "automotive",
+    "color": "#002C5E"
+  },
+  {
+    "name": "iberia",
+    "title": "Iberia",
+    "category": "travel",
+    "color": "#D7192D"
+  },
+  {
+    "name": "icloud",
+    "title": "iCloud",
+    "category": "technology",
+    "color": "#3693F3"
+  },
+  {
+    "name": "iheartradio",
+    "title": "iHeartRadio",
+    "category": "entertainment",
+    "color": "#C6002B"
+  },
+  {
+    "name": "ikea",
+    "title": "IKEA",
+    "category": "shopping",
+    "color": "#0058A3"
+  },
+  {
+    "name": "imdb",
+    "title": "IMDb",
+    "category": "entertainment",
+    "color": "#F5C518"
+  },
+  {
+    "name": "infiniti",
+    "title": "INFINITI",
+    "category": "automotive",
+    "color": "#020B24"
+  },
+  {
+    "name": "insomnia",
+    "title": "Insomnia",
+    "category": "development",
+    "color": "#4000BF"
+  },
+  {
+    "name": "instacart",
+    "title": "Instacart",
+    "category": "food",
+    "color": "#43B02A"
+  },
+  {
+    "name": "instagram",
+    "title": "Instagram",
+    "category": "social",
+    "color": "#E4405F"
+  },
+  {
+    "name": "intel",
+    "title": "Intel",
+    "category": "technology",
+    "color": "#0071C5"
+  },
+  {
+    "name": "intellijidea",
+    "title": "IntelliJ IDEA",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "intercom",
+    "title": "Intercom",
+    "category": "technology",
+    "color": "#6AFDEF"
+  },
+  {
+    "name": "ios",
+    "title": "iOS",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "itchdotio",
+    "title": "Itch.io",
+    "category": "entertainment",
+    "color": "#FA5C5C"
+  },
+  {
+    "name": "iveco",
+    "title": "IVECO",
+    "category": "automotive",
+    "color": "#1554FF"
+  },
+  {
+    "name": "japanairlines",
+    "title": "Japan Airlines",
+    "category": "travel",
+    "color": "#C00000"
+  },
+  {
+    "name": "javascript",
+    "title": "JavaScript",
+    "category": "development",
+    "color": "#F7DF1E"
+  },
+  {
+    "name": "jbl",
+    "title": "JBL",
+    "category": "technology",
+    "color": "#FF3300"
+  },
+  {
+    "name": "jcb",
+    "title": "JCB",
+    "category": "finance",
+    "color": "#0B4EA2"
+  },
+  {
+    "name": "jeep",
+    "title": "Jeep",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "jenkins",
+    "title": "Jenkins",
+    "category": "development",
+    "color": "#D24939"
+  },
+  {
+    "name": "jest",
+    "title": "Jest",
+    "category": "development",
+    "color": "#C21325"
+  },
+  {
+    "name": "jetblue",
+    "title": "JetBlue",
+    "category": "travel",
+    "color": "#001E59"
+  },
+  {
+    "name": "jira",
+    "title": "Jira",
+    "category": "technology",
+    "color": "#0052CC"
+  },
+  {
+    "name": "johndeere",
+    "title": "John Deere",
+    "category": "other",
+    "color": "#367C2B"
+  },
+  {
+    "name": "jordan",
+    "title": "Jordan",
+    "category": "fashion",
+    "color": "#000000"
+  },
+  {
+    "name": "jquery",
+    "title": "jQuery",
+    "category": "development",
+    "color": "#0769AD"
+  },
+  {
+    "name": "json",
+    "title": "JSON",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "justeat",
+    "title": "Just Eat",
+    "category": "food",
+    "color": "#FF8000"
+  },
+  {
+    "name": "kakaotalk",
+    "title": "KakaoTalk",
+    "category": "social",
+    "color": "#FFCD00"
+  },
+  {
+    "name": "kaufland",
+    "title": "Kaufland",
+    "category": "shopping",
+    "color": "#E10915"
+  },
+  {
+    "name": "kfc",
+    "title": "KFC",
+    "category": "food",
+    "color": "#F40027"
+  },
+  {
+    "name": "khanacademy",
+    "title": "Khan Academy",
+    "category": "other",
+    "color": "#14BF96"
+  },
+  {
+    "name": "kia",
+    "title": "Kia",
+    "category": "automotive",
+    "color": "#05141F"
+  },
+  {
+    "name": "kick",
+    "title": "Kick",
+    "category": "entertainment",
+    "color": "#53FC18"
+  },
+  {
+    "name": "klarna",
+    "title": "Klarna",
+    "category": "finance",
+    "color": "#FFB3C7"
+  },
+  {
+    "name": "klm",
+    "title": "KLM",
+    "category": "travel",
+    "color": "#00A1DE"
+  },
+  {
+    "name": "kofi",
+    "title": "Ko-fi",
+    "category": "social",
+    "color": "#FF6433"
+  },
+  {
+    "name": "kotlin",
+    "title": "Kotlin",
+    "category": "development",
+    "color": "#7F52FF"
+  },
+  {
+    "name": "ktm",
+    "title": "KTM",
+    "category": "automotive",
+    "color": "#FF6600"
+  },
+  {
+    "name": "kubernetes",
+    "title": "Kubernetes",
+    "category": "development",
+    "color": "#326CE5"
+  },
+  {
+    "name": "lamborghini",
+    "title": "Lamborghini",
+    "category": "automotive",
+    "color": "#B6A272"
+  },
+  {
+    "name": "laravel",
+    "title": "Laravel",
+    "category": "development",
+    "color": "#FF2D20"
+  },
+  {
+    "name": "lastdotfm",
+    "title": "Last.fm",
+    "category": "entertainment",
+    "color": "#D51007"
+  },
+  {
+    "name": "leagueoflegends",
+    "title": "League of Legends",
+    "category": "entertainment",
+    "color": "#C28F2C"
+  },
+  {
+    "name": "lemmy",
+    "title": "Lemmy",
+    "category": "social",
+    "color": "#00BC8C"
+  },
+  {
+    "name": "lenovo",
+    "title": "Lenovo",
+    "category": "technology",
+    "color": "#E2231A"
+  },
+  {
+    "name": "leroymerlin",
+    "title": "Leroy Merlin",
+    "category": "shopping",
+    "color": "#78BE20"
+  },
+  {
+    "name": "less",
+    "title": "Less",
+    "category": "development",
+    "color": "#1D365D"
+  },
+  {
+    "name": "letterboxd",
+    "title": "Letterboxd",
+    "category": "entertainment",
+    "color": "#202830"
+  },
+  {
+    "name": "lg",
+    "title": "LG",
+    "category": "technology",
+    "color": "#A50034"
+  },
+  {
+    "name": "lidl",
+    "title": "Lidl",
+    "category": "shopping",
+    "color": "#0050AA"
+  },
+  {
+    "name": "line",
+    "title": "LINE",
+    "category": "social",
+    "color": "#00C300"
+  },
+  {
+    "name": "linear",
+    "title": "Linear",
+    "category": "technology",
+    "color": "#5E6AD2"
+  },
+  {
+    "name": "linkedin",
+    "title": "LinkedIn",
+    "category": "social",
+    "color": "#0A66C2"
+  },
+  {
+    "name": "linux",
+    "title": "Linux",
+    "category": "technology",
+    "color": "#FCC624"
+  },
+  {
+    "name": "linuxfoundation",
+    "title": "Linux Foundation",
+    "category": "development",
+    "color": "#003778"
+  },
+  {
+    "name": "listmonk",
+    "title": "listmonk",
+    "category": "development",
+    "color": "#0055D4"
+  },
+  {
+    "name": "lucid",
+    "title": "Lucid",
+    "category": "automotive",
+    "color": "#282C33"
+  },
+  {
+    "name": "lufthansa",
+    "title": "Lufthansa",
+    "category": "travel",
+    "color": "#05164D"
+  },
+  {
+    "name": "lyft",
+    "title": "Lyft",
+    "category": "travel",
+    "color": "#FF00BF"
+  },
+  {
+    "name": "macos",
+    "title": "macOS",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "macys",
+    "title": "Macy's",
+    "category": "shopping",
+    "color": "#E21A2C"
+  },
+  {
+    "name": "mailchimp",
+    "title": "MailChimp",
+    "category": "technology",
+    "color": "#FFE01B"
+  },
+  {
+    "name": "man",
+    "title": "MAN",
+    "category": "automotive",
+    "color": "#E40045"
+  },
+  {
+    "name": "markdown",
+    "title": "Markdown",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "marriott",
+    "title": "Marriott",
+    "category": "travel",
+    "color": "#A70023"
+  },
+  {
+    "name": "maserati",
+    "title": "Maserati",
+    "category": "automotive",
+    "color": "#0C2340"
+  },
+  {
+    "name": "mastercard",
+    "title": "MasterCard",
+    "category": "finance",
+    "color": "#EB001B"
+  },
+  {
+    "name": "mastodon",
+    "title": "Mastodon",
+    "category": "social",
+    "color": "#6364FF"
+  },
+  {
+    "name": "mazda",
+    "title": "Mazda",
+    "category": "automotive",
+    "color": "#101010"
+  },
+  {
+    "name": "mcdonalds",
+    "title": "McDonald's",
+    "category": "food",
+    "color": "#FBC817"
+  },
+  {
+    "name": "mclaren",
+    "title": "McLaren",
+    "category": "automotive",
+    "color": "#FF0000"
+  },
+  {
+    "name": "mediamarkt",
+    "title": "MediaMarkt",
+    "category": "shopping",
+    "color": "#DF0000"
+  },
+  {
+    "name": "medium",
+    "title": "Medium",
+    "category": "social",
+    "color": "#000000"
+  },
+  {
+    "name": "messenger",
+    "title": "Messenger",
+    "category": "social",
+    "color": "#0866FF"
+  },
+  {
+    "name": "meta",
+    "title": "Meta",
+    "category": "social",
+    "color": "#0467DF"
+  },
+  {
+    "name": "mewe",
+    "title": "MeWe",
+    "category": "social",
+    "color": "#17377F"
+  },
+  {
+    "name": "mini",
+    "title": "Mini",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "miro",
+    "title": "Miro",
+    "category": "technology",
+    "color": "#050038"
+  },
+  {
+    "name": "misskey",
+    "title": "Misskey",
+    "category": "social",
+    "color": "#A1CA03"
+  },
+  {
+    "name": "mistralai",
+    "title": "Mistral AI",
+    "category": "technology",
+    "color": "#FA520F"
+  },
+  {
+    "name": "mitsubishi",
+    "title": "Mitsubishi",
+    "category": "automotive",
+    "color": "#E60012"
+  },
+  {
+    "name": "mlb",
+    "title": "MLB",
+    "category": "sports",
+    "color": "#041E42"
+  },
+  {
+    "name": "moneygram",
+    "title": "MoneyGram",
+    "category": "finance",
+    "color": "#DA291C"
+  },
+  {
+    "name": "mongodb",
+    "title": "MongoDB",
+    "category": "development",
+    "color": "#47A248"
+  },
+  {
+    "name": "monster",
+    "title": "Monster",
+    "category": "food",
+    "color": "#6D4C9F"
+  },
+  {
+    "name": "monzo",
+    "title": "Monzo",
+    "category": "finance",
+    "color": "#14233C"
+  },
+  {
+    "name": "morrisons",
+    "title": "Morrisons",
+    "category": "shopping",
+    "color": "#007531"
+  },
+  {
+    "name": "motorola",
+    "title": "Motorola",
+    "category": "technology",
+    "color": "#E1140A"
+  },
+  {
+    "name": "mozilla",
+    "title": "Mozilla",
+    "category": "other",
+    "color": "#161616"
+  },
+  {
+    "name": "mui",
+    "title": "MUI",
+    "category": "development",
+    "color": "#007FFF"
+  },
+  {
+    "name": "mysql",
+    "title": "MySQL",
+    "category": "development",
+    "color": "#4479A1"
+  },
+  {
+    "name": "n26",
+    "title": "N26",
+    "category": "finance",
+    "color": "#48AC98"
+  },
+  {
+    "name": "nasa",
+    "title": "NASA",
+    "category": "other",
+    "color": "#E03C31"
+  },
+  {
+    "name": "nba",
+    "title": "NBA",
+    "category": "sports",
+    "color": "#253B73"
+  },
+  {
+    "name": "neovim",
+    "title": "Neovim",
+    "category": "development",
+    "color": "#57A143"
+  },
+  {
+    "name": "nestjs",
+    "title": "NestJS",
+    "category": "development",
+    "color": "#E0234E"
+  },
+  {
+    "name": "netflix",
+    "title": "Netflix",
+    "category": "entertainment",
+    "color": "#E50914"
+  },
+  {
+    "name": "netlify",
+    "title": "Netlify",
+    "category": "development",
+    "color": "#00C7B7"
+  },
+  {
+    "name": "newbalance",
+    "title": "New Balance",
+    "category": "fashion",
+    "color": "#CF0A2C"
+  },
+  {
+    "name": "newyorktimes",
+    "title": "New York Times",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "nextjs",
+    "title": "Next.js",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "nginx",
+    "title": "NGINX",
+    "category": "development",
+    "color": "#009639"
+  },
+  {
+    "name": "nhl",
+    "title": "NHL",
+    "category": "sports",
+    "color": "#000000"
+  },
+  {
+    "name": "nike",
+    "title": "Nike",
+    "category": "fashion",
+    "color": "#111111"
+  },
+  {
+    "name": "nikon",
+    "title": "Nikon",
+    "category": "technology",
+    "color": "#FFE100"
+  },
+  {
+    "name": "nissan",
+    "title": "Nissan",
+    "category": "automotive",
+    "color": "#C3002F"
+  },
+  {
+    "name": "nodejs",
+    "title": "Node.js",
+    "category": "development",
+    "color": "#5FA04E"
+  },
+  {
+    "name": "nokia",
+    "title": "Nokia",
+    "category": "technology",
+    "color": "#005AFF"
+  },
+  {
+    "name": "nostr",
+    "title": "Nostr",
+    "category": "social",
+    "color": "#8E30EB"
+  },
+  {
+    "name": "notion",
+    "title": "Notion",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "npm",
+    "title": "npm",
+    "category": "development",
+    "color": "#C12127"
+  },
+  {
+    "name": "nubank",
+    "title": "Nubank",
+    "category": "finance",
+    "color": "#820AD1"
+  },
+  {
+    "name": "nuxt",
+    "title": "Nuxt",
+    "category": "development",
+    "color": "#00DC82"
+  },
+  {
+    "name": "nvidia",
+    "title": "NVIDIA",
+    "category": "technology",
+    "color": "#76B900"
+  },
+  {
+    "name": "oneplus",
+    "title": "OnePlus",
+    "category": "technology",
+    "color": "#F5010C"
+  },
+  {
+    "name": "onlyfans",
+    "title": "OnlyFans",
+    "category": "social",
+    "color": "#00AFF0"
+  },
+  {
+    "name": "opel",
+    "title": "Opel",
+    "category": "automotive",
+    "color": "#F7FF14"
+  },
+  {
+    "name": "openai",
+    "title": "OpenAI",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "openapiinitiative",
+    "title": "OpenAPI Initiative",
+    "category": "development",
+    "color": "#6BA539"
+  },
+  {
+    "name": "opensourceinitiative",
+    "title": "Open Source Initiative",
+    "category": "other",
+    "color": "#3DA639"
+  },
+  {
+    "name": "opera",
+    "title": "Opera",
+    "category": "technology",
+    "color": "#FF1B2D"
+  },
+  {
+    "name": "orange",
+    "title": "Orange",
+    "category": "technology",
+    "color": "#FF7900"
+  },
+  {
+    "name": "otto",
+    "title": "Otto",
+    "category": "shopping",
+    "color": "#D4021D"
+  },
+  {
+    "name": "panasonic",
+    "title": "Panasonic",
+    "category": "technology",
+    "color": "#0049AB"
+  },
+  {
+    "name": "pandora",
+    "title": "Pandora",
+    "category": "fashion",
+    "color": "#224099"
+  },
+  {
+    "name": "paramountplus",
+    "title": "Paramount+",
+    "category": "entertainment",
+    "color": "#0064FF"
+  },
+  {
+    "name": "patreon",
+    "title": "Patreon",
+    "category": "social",
+    "color": "#000000"
+  },
+  {
+    "name": "payoneer",
+    "title": "Payoneer",
+    "category": "finance",
+    "color": "#FF4800"
+  },
+  {
+    "name": "paypal",
+    "title": "PayPal",
+    "category": "finance",
+    "color": "#002991"
+  },
+  {
+    "name": "peloton",
+    "title": "Peloton",
+    "category": "sports",
+    "color": "#181A1D"
+  },
+  {
+    "name": "perplexity",
+    "title": "Perplexity",
+    "category": "technology",
+    "color": "#1FB8CD"
+  },
+  {
+    "name": "peugeot",
+    "title": "Peugeot",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "php",
+    "title": "PHP",
+    "category": "development",
+    "color": "#777BB4"
+  },
+  {
+    "name": "pinterest",
+    "title": "Pinterest",
+    "category": "social",
+    "color": "#BD081C"
+  },
+  {
+    "name": "playstation",
+    "title": "PlayStation",
+    "category": "entertainment",
+    "color": "#0070D1"
+  },
+  {
+    "name": "pnpm",
+    "title": "pnpm",
+    "category": "development",
+    "color": "#F69220"
+  },
+  {
+    "name": "polestar",
+    "title": "Polestar",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "porsche",
+    "title": "Porsche",
+    "category": "automotive",
+    "color": "#B12B28"
+  },
+  {
+    "name": "postgresql",
+    "title": "PostgreSQL",
+    "category": "development",
+    "color": "#4169E1"
+  },
+  {
+    "name": "postman",
+    "title": "Postman",
+    "category": "development",
+    "color": "#FF6C37"
+  },
+  {
+    "name": "premierleague",
+    "title": "Premier League",
+    "category": "sports",
+    "color": "#360D3A"
+  },
+  {
+    "name": "prestashop",
+    "title": "PrestaShop",
+    "category": "shopping",
+    "color": "#DF0067"
+  },
+  {
+    "name": "prettier",
+    "title": "Prettier",
+    "category": "development",
+    "color": "#F7B93E"
+  },
+  {
+    "name": "prisma",
+    "title": "Prisma",
+    "category": "development",
+    "color": "#2D3748"
+  },
+  {
+    "name": "prometheus",
+    "title": "Prometheus",
+    "category": "development",
+    "color": "#E6522C"
+  },
+  {
+    "name": "proton",
+    "title": "Proton",
+    "category": "technology",
+    "color": "#6D4AFF"
+  },
+  {
+    "name": "protonmail",
+    "title": "Proton Mail",
+    "category": "technology",
+    "color": "#6D4AFF"
+  },
+  {
+    "name": "pubg",
+    "title": "PUBG",
+    "category": "entertainment",
+    "color": "#F4B942"
+  },
+  {
+    "name": "puma",
+    "title": "Puma",
+    "category": "fashion",
+    "color": "#242B2F"
+  },
+  {
+    "name": "python",
+    "title": "Python",
+    "category": "development",
+    "color": "#3776AB"
+  },
+  {
+    "name": "qantas",
+    "title": "Qantas",
+    "category": "travel",
+    "color": "#E40000"
+  },
+  {
+    "name": "qatarairways",
+    "title": "Qatar Airways",
+    "category": "travel",
+    "color": "#5C0D34"
+  },
+  {
+    "name": "qualcomm",
+    "title": "Qualcomm",
+    "category": "technology",
+    "color": "#3253DC"
+  },
+  {
+    "name": "quora",
+    "title": "Quora",
+    "category": "social",
+    "color": "#B92B27"
+  },
+  {
+    "name": "radixui",
+    "title": "Radix UI",
+    "category": "development",
+    "color": "#161618"
+  },
+  {
+    "name": "railway",
+    "title": "Railway",
+    "category": "development",
+    "color": "#0B0D0E"
+  },
+  {
+    "name": "rakuten",
+    "title": "Rakuten",
+    "category": "shopping",
+    "color": "#BF0000"
+  },
+  {
+    "name": "ram",
+    "title": "Ram",
+    "category": "automotive",
+    "color": "#000000"
+  },
+  {
+    "name": "raspberrypi",
+    "title": "Raspberry Pi",
+    "category": "technology",
+    "color": "#A22846"
+  },
+  {
+    "name": "razer",
+    "title": "Razer",
+    "category": "technology",
+    "color": "#00FF00"
+  },
+  {
+    "name": "react",
+    "title": "React",
+    "category": "development",
+    "color": "#087EA4"
+  },
+  {
+    "name": "redbull",
+    "title": "Red Bull",
+    "category": "food",
+    "color": "#DB0A40"
+  },
+  {
+    "name": "reddit",
+    "title": "Reddit",
+    "category": "social",
+    "color": "#FF4500"
+  },
+  {
+    "name": "redis",
+    "title": "Redis",
+    "category": "development",
+    "color": "#FF4438"
+  },
+  {
+    "name": "reebok",
+    "title": "Reebok",
+    "category": "fashion",
+    "color": "#E41D1B"
+  },
+  {
+    "name": "remix",
+    "title": "Remix",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "renault",
+    "title": "Renault",
+    "category": "automotive",
+    "color": "#FFCC33"
+  },
+  {
+    "name": "render",
+    "title": "Render",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "replit",
+    "title": "Replit",
+    "category": "development",
+    "color": "#F26207"
+  },
+  {
+    "name": "revolut",
+    "title": "Revolut",
+    "category": "finance",
+    "color": "#191C1F"
+  },
+  {
+    "name": "rewe",
+    "title": "REWE",
+    "category": "shopping",
+    "color": "#CC071E"
+  },
+  {
+    "name": "riotgames",
+    "title": "Riot Games",
+    "category": "entertainment",
+    "color": "#EB0029"
+  },
+  {
+    "name": "robinhood",
+    "title": "Robinhood",
+    "category": "finance",
+    "color": "#CCFF00"
+  },
+  {
+    "name": "roblox",
+    "title": "Roblox",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "rollsroyce",
+    "title": "Rolls-Royce",
+    "category": "automotive",
+    "color": "#281432"
+  },
+  {
+    "name": "rossmann",
+    "title": "Rossmann",
+    "category": "shopping",
+    "color": "#C3002D"
+  },
+  {
+    "name": "rotaryinternational",
+    "title": "Rotary International",
+    "category": "other",
+    "color": "#F7A81B"
+  },
+  {
+    "name": "rottentomatoes",
+    "title": "Rotten Tomatoes",
+    "category": "entertainment",
+    "color": "#FA320A"
+  },
+  {
+    "name": "ruby",
+    "title": "Ruby",
+    "category": "development",
+    "color": "#CC342D"
+  },
+  {
+    "name": "rubyonrails",
+    "title": "Ruby on Rails",
+    "category": "development",
+    "color": "#D30001"
+  },
+  {
+    "name": "rust",
+    "title": "Rust",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "ryanair",
+    "title": "Ryanair",
+    "category": "travel",
+    "color": "#073590"
+  },
+  {
+    "name": "s7airlines",
+    "title": "S7 Airlines",
+    "category": "travel",
+    "color": "#C4D600"
+  },
+  {
+    "name": "safari",
+    "title": "Safari",
+    "category": "technology",
+    "color": "#006CFF"
+  },
+  {
+    "name": "samsung",
+    "title": "Samsung",
+    "category": "technology",
+    "color": "#1428A0"
+  },
+  {
+    "name": "samsungpay",
+    "title": "Samsung Pay",
+    "category": "finance",
+    "color": "#1428A0"
+  },
+  {
+    "name": "sap",
+    "title": "SAP",
+    "category": "technology",
+    "color": "#0FAAFF"
+  },
+  {
+    "name": "sass",
+    "title": "Sass",
+    "category": "development",
+    "color": "#CC6699"
+  },
+  {
+    "name": "scania",
+    "title": "Scania",
+    "category": "automotive",
+    "color": "#041E42"
+  },
+  {
+    "name": "schneiderelectric",
+    "title": "Schneider Electric",
+    "category": "other",
+    "color": "#3DCD58"
+  },
+  {
+    "name": "seat",
+    "title": "SEAT",
+    "category": "automotive",
+    "color": "#33302E"
+  },
+  {
+    "name": "sentry",
+    "title": "Sentry",
+    "category": "development",
+    "color": "#362D59"
+  },
+  {
+    "name": "sepa",
+    "title": "SEPA",
+    "category": "finance",
+    "color": "#2350A9"
+  },
+  {
+    "name": "shadcnui",
+    "title": "shadcn/ui",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "shazam",
+    "title": "Shazam",
+    "category": "entertainment",
+    "color": "#0088FF"
+  },
+  {
+    "name": "shell",
+    "title": "Shell",
+    "category": "other",
+    "color": "#FFD500"
+  },
+  {
+    "name": "shopify",
+    "title": "Shopify",
+    "category": "shopping",
+    "color": "#7AB55C"
+  },
+  {
+    "name": "siemens",
+    "title": "Siemens",
+    "category": "other",
+    "color": "#009999"
+  },
+  {
+    "name": "signal",
+    "title": "Signal",
+    "category": "social",
+    "color": "#3B45FD"
+  },
+  {
+    "name": "sinaweibo",
+    "title": "Sina Weibo",
+    "category": "social",
+    "color": "#E6162D"
+  },
+  {
+    "name": "singaporeairlines",
+    "title": "Singapore Airlines",
+    "category": "travel",
+    "color": "#F99F1C"
+  },
+  {
+    "name": "sketch",
+    "title": "Sketch",
+    "category": "development",
+    "color": "#F7B500"
+  },
+  {
+    "name": "skoda",
+    "title": "ŠKODA",
+    "category": "automotive",
+    "color": "#0E3A2F"
+  },
+  {
+    "name": "skool",
+    "title": "Skool",
+    "category": "social",
+    "color": "#263397"
+  },
+  {
+    "name": "slack",
+    "title": "Slack",
+    "category": "social",
+    "color": "#4A154B"
+  },
+  {
+    "name": "smart",
+    "title": "smart",
+    "category": "automotive",
+    "color": "#D7E600"
+  },
+  {
+    "name": "snapchat",
+    "title": "Snapchat",
+    "category": "social",
+    "color": "#FFFC00"
+  },
+  {
+    "name": "sncf",
+    "title": "SNCF",
+    "category": "travel",
+    "color": "#CA0939"
+  },
+  {
+    "name": "sonos",
+    "title": "Sonos",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "sony",
+    "title": "Sony",
+    "category": "technology",
+    "color": "#FFFFFF"
+  },
+  {
+    "name": "soundcloud",
+    "title": "SoundCloud",
+    "category": "entertainment",
+    "color": "#FF5500"
+  },
+  {
+    "name": "southwestairlines",
+    "title": "Southwest Airlines",
+    "category": "travel",
+    "color": "#304CB2"
+  },
+  {
+    "name": "spotify",
+    "title": "Spotify",
+    "category": "entertainment",
+    "color": "#1ED760"
+  },
+  {
+    "name": "spring",
+    "title": "Spring",
+    "category": "development",
+    "color": "#6DB33F"
+  },
+  {
+    "name": "sqlite",
+    "title": "SQLite",
+    "category": "development",
+    "color": "#003B57"
+  },
+  {
+    "name": "square",
+    "title": "Square",
+    "category": "finance",
+    "color": "#3E4348"
+  },
+  {
+    "name": "squareenix",
+    "title": "Square Enix",
+    "category": "shopping",
+    "color": "#ED1C24"
+  },
+  {
+    "name": "squarespace",
+    "title": "Squarespace",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "stackexchange",
+    "title": "Stack Exchange",
+    "category": "other",
+    "color": "#1E5397"
+  },
+  {
+    "name": "stackoverflow",
+    "title": "Stack Overflow",
+    "category": "development",
+    "color": "#F58025"
+  },
+  {
+    "name": "starbucks",
+    "title": "Starbucks",
+    "category": "food",
+    "color": "#006241"
+  },
+  {
+    "name": "starlingbank",
+    "title": "Starling Bank",
+    "category": "finance",
+    "color": "#6935D3"
+  },
+  {
+    "name": "steam",
+    "title": "Steam",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "storybook",
+    "title": "Storybook",
+    "category": "development",
+    "color": "#FF4785"
+  },
+  {
+    "name": "strava",
+    "title": "Strava",
+    "category": "sports",
+    "color": "#FC4C02"
+  },
+  {
+    "name": "stripe",
+    "title": "Stripe",
+    "category": "finance",
+    "color": "#533AFD"
+  },
+  {
+    "name": "subaru",
+    "title": "Subaru",
+    "category": "automotive",
+    "color": "#013C74"
+  },
+  {
+    "name": "substack",
+    "title": "Substack",
+    "category": "social",
+    "color": "#FF6719"
+  },
+  {
+    "name": "supabase",
+    "title": "Supabase",
+    "category": "development",
+    "color": "#3FCF8E"
+  },
+  {
+    "name": "suzuki",
+    "title": "Suzuki",
+    "category": "automotive",
+    "color": "#E30613"
+  },
+  {
+    "name": "svelte",
+    "title": "Svelte",
+    "category": "development",
+    "color": "#FF3E00"
+  },
+  {
+    "name": "swagger",
+    "title": "Swagger",
+    "category": "development",
+    "color": "#85EA2D"
+  },
+  {
+    "name": "swift",
+    "title": "Swift",
+    "category": "development",
+    "color": "#F05138"
+  },
+  {
+    "name": "swiggy",
+    "title": "Swiggy",
+    "category": "food",
+    "color": "#FC8019"
+  },
+  {
+    "name": "symfony",
+    "title": "Symfony",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "tacobell",
+    "title": "Taco Bell",
+    "category": "food",
+    "color": "#38096C"
+  },
+  {
+    "name": "tailwindcss",
+    "title": "Tailwind CSS",
+    "category": "development",
+    "color": "#38BDF8"
+  },
+  {
+    "name": "taobao",
+    "title": "Taobao",
+    "category": "shopping",
+    "color": "#E94F20"
+  },
+  {
+    "name": "target",
+    "title": "Target",
+    "category": "shopping",
+    "color": "#CC0000"
+  },
+  {
+    "name": "tauri",
+    "title": "Tauri",
+    "category": "development",
+    "color": "#24C8D8"
+  },
+  {
+    "name": "ted",
+    "title": "TED",
+    "category": "other",
+    "color": "#E62B1E"
+  },
+  {
+    "name": "telegram",
+    "title": "Telegram",
+    "category": "social",
+    "color": "#2AABEE"
+  },
+  {
+    "name": "terraform",
+    "title": "Terraform",
+    "category": "development",
+    "color": "#844FBA"
+  },
+  {
+    "name": "tesco",
+    "title": "Tesco",
+    "category": "shopping",
+    "color": "#00539F"
+  },
+  {
+    "name": "tesla",
+    "title": "Tesla",
+    "category": "automotive",
+    "color": "#CC0000"
+  },
+  {
+    "name": "theguardian",
+    "title": "The Guardian",
+    "category": "entertainment",
+    "color": "#052962"
+  },
+  {
+    "name": "thenorthface",
+    "title": "The North Face",
+    "category": "fashion",
+    "color": "#000000"
+  },
+  {
+    "name": "thewashingtonpost",
+    "title": "The Washington Post",
+    "category": "entertainment",
+    "color": "#231F20"
+  },
+  {
+    "name": "threads",
+    "title": "Threads",
+    "category": "social",
+    "color": "#000000"
+  },
+  {
+    "name": "threedotjs",
+    "title": "Three.js",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "ticketmaster",
+    "title": "Ticketmaster",
+    "category": "entertainment",
+    "color": "#026CDF"
+  },
+  {
+    "name": "tidal",
+    "title": "TIDAL",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "tiktok",
+    "title": "TikTok",
+    "category": "social",
+    "color": "#000000"
+  },
+  {
+    "name": "tinder",
+    "title": "Tinder",
+    "category": "social",
+    "color": "#FF6B6B"
+  },
+  {
+    "name": "toyota",
+    "title": "Toyota",
+    "category": "automotive",
+    "color": "#EB0A1E"
+  },
+  {
+    "name": "tradingview",
+    "title": "TradingView",
+    "category": "finance",
+    "color": "#131622"
+  },
+  {
+    "name": "trello",
+    "title": "Trello",
+    "category": "technology",
+    "color": "#0052CC"
+  },
+  {
+    "name": "trezor",
+    "title": "Trezor",
+    "category": "finance",
+    "color": "#141609"
+  },
+  {
+    "name": "tripadvisor",
+    "title": "Tripadvisor",
+    "category": "food",
+    "color": "#34E0A1"
+  },
+  {
+    "name": "tripdotcom",
+    "title": "Trip.com",
+    "category": "travel",
+    "color": "#287DFA"
+  },
+  {
+    "name": "trivago",
+    "title": "trivago",
+    "category": "travel",
+    "color": "#E32851"
+  },
+  {
+    "name": "tui",
+    "title": "TUI",
+    "category": "travel",
+    "color": "#D40E14"
+  },
+  {
+    "name": "tumblr",
+    "title": "Tumblr",
+    "category": "social",
+    "color": "#36465D"
+  },
+  {
+    "name": "turkishairlines",
+    "title": "Turkish Airlines",
+    "category": "travel",
+    "color": "#C70A0C"
+  },
+  {
+    "name": "twitch",
+    "title": "Twitch",
+    "category": "entertainment",
+    "color": "#9146FF"
+  },
+  {
+    "name": "typescript",
+    "title": "TypeScript",
+    "category": "development",
+    "color": "#3178C6"
+  },
+  {
+    "name": "uber",
+    "title": "Uber",
+    "category": "travel",
+    "color": "#000000"
+  },
+  {
+    "name": "ubereats",
+    "title": "Uber Eats",
+    "category": "food",
+    "color": "#06C167"
+  },
+  {
+    "name": "ubisoft",
+    "title": "Ubisoft",
+    "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "ubuntu",
+    "title": "Ubuntu",
+    "category": "technology",
+    "color": "#E95420"
+  },
+  {
+    "name": "udemy",
+    "title": "Udemy",
+    "category": "other",
+    "color": "#A435F0"
+  },
+  {
+    "name": "ufc",
+    "title": "UFC",
+    "category": "sports",
+    "color": "#D20A0A"
+  },
+  {
+    "name": "underarmour",
+    "title": "Under Armour",
+    "category": "fashion",
+    "color": "#1D1D1D"
+  },
+  {
+    "name": "unilever",
+    "title": "Unilever",
+    "category": "food",
+    "color": "#1F36C7"
+  },
+  {
+    "name": "uniqlo",
+    "title": "Uniqlo",
+    "category": "fashion",
+    "color": "#FF0000"
+  },
+  {
+    "name": "unitedairlines",
+    "title": "United Airlines",
+    "category": "travel",
+    "color": "#002244"
+  },
+  {
+    "name": "unitednations",
+    "title": "United Nations",
+    "category": "other",
+    "color": "#009EDB"
+  },
+  {
+    "name": "unity",
+    "title": "Unity",
+    "category": "entertainment",
+    "color": "#FFFFFF"
+  },
+  {
+    "name": "unrealengine",
+    "title": "Unreal Engine",
+    "category": "entertainment",
+    "color": "#0E1128"
+  },
+  {
+    "name": "ups",
+    "title": "UPS",
+    "category": "other",
+    "color": "#150400"
+  },
+  {
+    "name": "usps",
+    "title": "USPS",
+    "category": "other",
+    "color": "#333366"
+  },
+  {
+    "name": "valorant",
+    "title": "Valorant",
+    "category": "entertainment",
+    "color": "#FA4454"
+  },
+  {
+    "name": "vauxhall",
+    "title": "Vauxhall",
+    "category": "automotive",
+    "color": "#EB001E"
+  },
+  {
+    "name": "venmo",
+    "title": "Venmo",
+    "category": "finance",
+    "color": "#008CFF"
+  },
+  {
+    "name": "vercel",
+    "title": "Vercel",
+    "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "verizon",
+    "title": "Verizon",
+    "category": "technology",
+    "color": "#CD040B"
+  },
+  {
+    "name": "vespa",
+    "title": "Vespa",
+    "category": "automotive",
+    "color": "#85B09A"
+  },
+  {
+    "name": "viber",
+    "title": "Viber",
+    "category": "social",
+    "color": "#7360F2"
+  },
+  {
+    "name": "vim",
+    "title": "Vim",
+    "category": "development",
+    "color": "#019733"
+  },
+  {
+    "name": "vimeo",
+    "title": "Vimeo",
+    "category": "entertainment",
+    "color": "#1AB7EA"
+  },
+  {
+    "name": "vinted",
+    "title": "Vinted",
+    "category": "shopping",
+    "color": "#007782"
+  },
+  {
+    "name": "virginatlantic",
+    "title": "Virgin Atlantic",
+    "category": "travel",
+    "color": "#DA0530"
+  },
+  {
+    "name": "visa",
+    "title": "Visa",
+    "category": "finance",
+    "color": "#1A1F71"
+  },
+  {
+    "name": "vite",
+    "title": "Vite",
+    "category": "development",
+    "color": "#9135FF"
+  },
+  {
+    "name": "vitest",
+    "title": "Vitest",
+    "category": "development",
+    "color": "#00FF74"
+  },
+  {
+    "name": "vk",
+    "title": "VK",
+    "category": "social",
+    "color": "#0077FF"
+  },
+  {
+    "name": "vodafone",
+    "title": "Vodafone",
+    "category": "technology",
+    "color": "#E60000"
+  },
+  {
+    "name": "volkswagen",
+    "title": "Volkswagen",
+    "category": "automotive",
+    "color": "#151F5D"
+  },
+  {
+    "name": "volvo",
+    "title": "Volvo",
+    "category": "automotive",
+    "color": "#003057"
+  },
+  {
+    "name": "vscodium",
+    "title": "VSCodium",
+    "category": "development",
+    "color": "#2F80ED"
+  },
+  {
+    "name": "vue",
+    "title": "Vue",
+    "category": "development",
+    "color": "#42B883"
+  },
+  {
+    "name": "warpcast",
+    "title": "Warpcast",
+    "category": "social",
+    "color": "#472A91"
+  },
+  {
+    "name": "webassembly",
+    "title": "WebAssembly",
+    "category": "development",
+    "color": "#654FF0"
+  },
+  {
+    "name": "webflow",
+    "title": "Webflow",
+    "category": "technology",
+    "color": "#146EF5"
+  },
+  {
+    "name": "webpack",
+    "title": "Webpack",
+    "category": "development",
+    "color": "#8DD6F9"
+  },
+  {
+    "name": "wechat",
+    "title": "WeChat",
+    "category": "social",
+    "color": "#07C160"
+  },
+  {
+    "name": "wellsfargo",
+    "title": "Wells Fargo",
+    "category": "finance",
+    "color": "#D71E28"
+  },
+  {
+    "name": "westernunion",
+    "title": "Western Union",
+    "category": "finance",
+    "color": "#FFDD00"
+  },
+  {
+    "name": "whatsapp",
+    "title": "WhatsApp",
+    "category": "social",
+    "color": "#25D366"
+  },
+  {
+    "name": "whop",
+    "title": "Whop",
+    "category": "social",
+    "color": "#FF6243"
+  },
+  {
+    "name": "wikipedia",
+    "title": "Wikipedia",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "wise",
+    "title": "Wise",
+    "category": "finance",
+    "color": "#9FE870"
+  },
+  {
+    "name": "wix",
+    "title": "Wix",
+    "category": "technology",
+    "color": "#0C6EFC"
+  },
+  {
+    "name": "wizzair",
+    "title": "Wizz Air",
+    "category": "travel",
+    "color": "#C6007E"
+  },
+  {
+    "name": "woocommerce",
+    "title": "WooCommerce",
+    "category": "shopping",
+    "color": "#96588A"
+  },
+  {
+    "name": "wordpress",
+    "title": "WordPress",
+    "category": "technology",
+    "color": "#21759B"
+  },
+  {
+    "name": "wwe",
+    "title": "WWE",
+    "category": "sports",
+    "color": "#000000"
+  },
+  {
+    "name": "x",
+    "title": "X",
+    "category": "social",
+    "color": "#000000"
+  },
+  {
+    "name": "xcode",
+    "title": "Xcode",
+    "category": "development",
+    "color": "#147EFB"
+  },
+  {
+    "name": "xiaomi",
+    "title": "Xiaomi",
+    "category": "technology",
+    "color": "#FF6900"
+  },
+  {
+    "name": "yamahacorporation",
+    "title": "Yamaha Corporation",
+    "category": "automotive",
+    "color": "#4B1E78"
+  },
+  {
+    "name": "yamahamotorcorporation",
+    "title": "Yamaha Motor Corporation",
+    "category": "automotive",
+    "color": "#E60012"
+  },
+  {
+    "name": "yaml",
+    "title": "YAML",
+    "category": "development",
+    "color": "#CB171E"
+  },
+  {
+    "name": "yarn",
+    "title": "Yarn",
+    "category": "development",
+    "color": "#2C8EBB"
+  },
+  {
+    "name": "youtube",
+    "title": "YouTube",
+    "category": "social",
+    "color": "#FF0000"
+  },
+  {
+    "name": "youtubemusic",
+    "title": "YouTube Music",
+    "category": "entertainment",
+    "color": "#FF0000"
+  },
+  {
+    "name": "youtubetv",
+    "title": "YouTube TV",
+    "category": "entertainment",
+    "color": "#FF0000"
+  },
+  {
+    "name": "zalando",
+    "title": "Zalando",
+    "category": "shopping",
+    "color": "#FF6900"
+  },
+  {
+    "name": "zapier",
+    "title": "Zapier",
+    "category": "technology",
+    "color": "#FF4F00"
+  },
+  {
+    "name": "zara",
+    "title": "Zara",
+    "category": "fashion",
+    "color": "#000000"
+  },
+  {
+    "name": "zelle",
+    "title": "Zelle",
+    "category": "finance",
+    "color": "#6D1ED4"
+  },
+  {
+    "name": "zendesk",
+    "title": "Zendesk",
+    "category": "technology",
+    "color": "#03363D"
+  },
+  {
+    "name": "zomato",
+    "title": "Zomato",
+    "category": "food",
+    "color": "#E23744"
+  },
+  {
+    "name": "zoom",
+    "title": "Zoom",
+    "category": "social",
+    "color": "#0B5CFF"
+  }
+]

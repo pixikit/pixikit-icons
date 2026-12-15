@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagPE = /*#__PURE__*/ createFlag({"name":"pe","title":"Peru","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<path fill=\"#D91023\" d=\"M0 0h640v480H0z\"/><path fill=\"#fff\" d=\"M213.3 0h213.4v480H213.3z\"/>","square":{"viewBox":[0,0,512,512],"body":"<path fill=\"#D91023\" d=\"M0 0h512v512H0z\"/><path fill=\"#fff\" d=\"M170.7 0h170.6v512H170.7z\"/>"}}]})

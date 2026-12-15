@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagMQ = /*#__PURE__*/ createFlag({"name":"mq","title":"Martinique","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<path fill=\"#231f1e\" d=\"M0 0h640v480H0z\"/><path fill=\"#00a650\" d=\"M0 0h640v240H0z\"/><path fill=\"#ef1923\" d=\"m0 0 320 240L0 480z\"/>","square":{"viewBox":[0,0,512,512],"body":"<path fill=\"#231f1e\" d=\"M0 0h512v512H0z\"/><path fill=\"#00a650\" d=\"M0 0h512v256H0z\"/><path fill=\"#ef1923\" d=\"M256 256 0 512V0z\"/>"}}]})

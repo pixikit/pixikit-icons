@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagBQ = /*#__PURE__*/ createFlag({"name":"bq","title":"Bonaire, Sint Eustatius and Saba","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<path fill=\"#21468b\" d=\"M0 0h640v480H0z\"/><path fill=\"#fff\" d=\"M0 0h640v320H0z\"/><path fill=\"#ae1c28\" d=\"M0 0h640v160H0z\"/>","square":{"viewBox":[0,0,512,512],"body":"<path fill=\"#21468b\" d=\"M0 0h512v512H0z\"/><path fill=\"#fff\" d=\"M0 0h512v341.3H0z\"/><path fill=\"#ae1c28\" d=\"M0 0h512v170.7H0z\"/>"}}]})

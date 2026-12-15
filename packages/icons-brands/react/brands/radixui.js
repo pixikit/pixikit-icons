@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandRadixui = /*#__PURE__*/ createMark({"name":"radixui","title":"Radix UI","category":"development","color":"#161618","viewBox":[0,0,24,24],"mono":true,"body":"<path fill=\"currentColor\" d=\"M11.52 24a7.68 7.68 0 0 1-7.68-7.68 7.68 7.68 0 0 1 7.68-7.68V24Zm0-24v7.68H3.84V0h7.68Zm4.8 7.68a3.84 3.84 0 1 1 0-7.68 3.84 3.84 0 0 1 0 7.68Z\"/>"})

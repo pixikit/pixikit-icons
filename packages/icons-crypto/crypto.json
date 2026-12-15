@@ -1,0 +1,2912 @@
+[
+  {
+    "name": "0xbtc",
+    "title": "0xBitcoin",
+    "symbol": "0XBTC",
+    "color": "#FF914D"
+  },
+  {
+    "name": "1inch",
+    "title": "1inch Network",
+    "symbol": "1INCH",
+    "color": "#D82122"
+  },
+  {
+    "name": "2give",
+    "title": "2Give",
+    "symbol": "2GIVE",
+    "color": "#F1CB60"
+  },
+  {
+    "name": "aave",
+    "title": "AAVE",
+    "symbol": "AAVE",
+    "color": "#2EBAC6"
+  },
+  {
+    "name": "abt",
+    "title": "Arcblock",
+    "symbol": "ABT",
+    "color": "#3EFFFF"
+  },
+  {
+    "name": "act",
+    "title": "Achain",
+    "symbol": "ACT",
+    "color": "#767DFF"
+  },
+  {
+    "name": "actn",
+    "title": "Action Coin",
+    "symbol": "ACTN",
+    "color": "#FFFFFF"
+  },
+  {
+    "name": "ada",
+    "title": "Cardano",
+    "symbol": "ADA",
+    "color": "#0033AD"
+  },
+  {
+    "name": "add",
+    "title": "ADD Token",
+    "symbol": "ADD",
+    "color": "#FEC807"
+  },
+  {
+    "name": "adx",
+    "title": "AdEx",
+    "symbol": "ADX",
+    "color": "#1B75BC"
+  },
+  {
+    "name": "ae",
+    "title": "Aeternity",
+    "symbol": "AE",
+    "color": "#DE3F6B"
+  },
+  {
+    "name": "aeon",
+    "title": "Aeon",
+    "symbol": "AEON",
+    "color": "#134451"
+  },
+  {
+    "name": "aeur",
+    "title": "Augmint Euro Token",
+    "symbol": "AEUR",
+    "color": "#051D2D"
+  },
+  {
+    "name": "agi",
+    "title": "SingularityNET",
+    "symbol": "AGI",
+    "color": "#6916FF"
+  },
+  {
+    "name": "agrs",
+    "title": "Agoras Tauchain",
+    "symbol": "AGRS",
+    "color": "#F49E00"
+  },
+  {
+    "name": "aion",
+    "title": "Aion",
+    "symbol": "AION",
+    "color": "#00BFEC"
+  },
+  {
+    "name": "algo",
+    "title": "Algorand",
+    "symbol": "ALGO",
+    "color": "#000000"
+  },
+  {
+    "name": "amb",
+    "title": "Ambrosus",
+    "symbol": "AMB",
+    "color": "#3C5BE0"
+  },
+  {
+    "name": "amp",
+    "title": "HyperSpace (Synereo)",
+    "symbol": "AMP",
+    "color": "#2DAEE4"
+  },
+  {
+    "name": "ampl",
+    "title": "Ampleforth",
+    "symbol": "AMPL",
+    "color": "#000000"
+  },
+  {
+    "name": "ankr",
+    "title": "Ankr Network",
+    "symbol": "ANKR",
+    "color": "#2E6BF6"
+  },
+  {
+    "name": "ant",
+    "title": "Aragon",
+    "symbol": "ANT",
+    "color": "#2CD3E1"
+  },
+  {
+    "name": "ape",
+    "title": "ApeCoin",
+    "symbol": "APE",
+    "color": "#0054F9"
+  },
+  {
+    "name": "appc",
+    "title": "AppCoins",
+    "symbol": "APPC",
+    "color": "#FD875E"
+  },
+  {
+    "name": "arb",
+    "title": "Arbitrum",
+    "symbol": "ARB",
+    "color": "#12AAFF"
+  },
+  {
+    "name": "ardr",
+    "title": "Ardor",
+    "symbol": "ARDR",
+    "color": "#3C87C7"
+  },
+  {
+    "name": "arg",
+    "title": "Argentum",
+    "symbol": "ARG",
+    "color": "#A71435"
+  },
+  {
+    "name": "ark",
+    "title": "Ark",
+    "symbol": "ARK",
+    "color": "#F70000"
+  },
+  {
+    "name": "arn",
+    "title": "Aeron",
+    "symbol": "ARN",
+    "color": "#0092B5"
+  },
+  {
+    "name": "arnx",
+    "title": "Aeron",
+    "symbol": "ARNX",
+    "color": "#436697"
+  },
+  {
+    "name": "ary",
+    "title": "Block Array",
+    "symbol": "ARY",
+    "color": "#343434"
+  },
+  {
+    "name": "ast",
+    "title": "AirSwap",
+    "symbol": "AST",
+    "color": "#0061FF"
+  },
+  {
+    "name": "atlas",
+    "title": "Star Atlas",
+    "symbol": "ATLAS",
+    "color": "#31FAFB"
+  },
+  {
+    "name": "atm",
+    "title": "ATMChain",
+    "symbol": "ATM",
+    "color": "#346FCE"
+  },
+  {
+    "name": "atom",
+    "title": "Cosmos",
+    "symbol": "ATOM",
+    "color": "#2E3148"
+  },
+  {
+    "name": "audr",
+    "title": "AUDRamp",
+    "symbol": "AUDR",
+    "color": "#34318A"
+  },
+  {
+    "name": "aury",
+    "title": "Aurory",
+    "symbol": "AURY",
+    "color": "#E756CC"
+  },
+  {
+    "name": "auto",
+    "title": "Cube",
+    "symbol": "AUTO",
+    "color": "#FAB431"
+  },
+  {
+    "name": "avax",
+    "title": "Avalanche",
+    "symbol": "AVAX",
+    "color": "#E6212F"
+  },
+  {
+    "name": "aywa",
+    "title": "Aywa",
+    "symbol": "AYWA",
+    "color": "#3355B5"
+  },
+  {
+    "name": "bab",
+    "title": "Bitcoin Cash ABC",
+    "symbol": "BAB",
+    "color": "#F19F13"
+  },
+  {
+    "name": "bal",
+    "title": "Balancer",
+    "symbol": "BAL",
+    "color": "#1E1E1E"
+  },
+  {
+    "name": "band",
+    "title": "Band Protocol",
+    "symbol": "BAND",
+    "color": "#516AFF"
+  },
+  {
+    "name": "bat",
+    "title": "Basic Attention Token",
+    "symbol": "BAT",
+    "color": "#FF5000"
+  },
+  {
+    "name": "bay",
+    "title": "BitBay",
+    "symbol": "BAY",
+    "color": "#6356AB"
+  },
+  {
+    "name": "bcbc",
+    "title": "BCBC",
+    "symbol": "BCBC",
+    "color": "#004AB5"
+  },
+  {
+    "name": "bcc",
+    "title": "BCC",
+    "symbol": "BCC",
+    "color": "#F7931C"
+  },
+  {
+    "name": "bcd",
+    "title": "Bitcoin Diamond",
+    "symbol": "BCD",
+    "color": "#FCC339"
+  },
+  {
+    "name": "bch",
+    "title": "Bitcoin Cash",
+    "symbol": "BCH",
+    "color": "#8DC351"
+  },
+  {
+    "name": "bcio",
+    "title": "Blockchain.io",
+    "symbol": "BCIO",
+    "color": "#3F43AD"
+  },
+  {
+    "name": "bcn",
+    "title": "Bytecoin",
+    "symbol": "BCN",
+    "color": "#F04086"
+  },
+  {
+    "name": "bco",
+    "title": "BananaCoin",
+    "symbol": "BCO",
+    "color": "#2C76B7"
+  },
+  {
+    "name": "bcpt",
+    "title": "BlockMason Credit Protocol",
+    "symbol": "BCPT",
+    "color": "#404040"
+  },
+  {
+    "name": "bdl",
+    "title": "Bitdeal",
+    "symbol": "BDL",
+    "color": "#E54C40"
+  },
+  {
+    "name": "beam",
+    "title": "Beam",
+    "symbol": "BEAM",
+    "color": "#0B76FF"
+  },
+  {
+    "name": "bela",
+    "title": "Belacoin",
+    "symbol": "BELA",
+    "color": "#13A0F6"
+  },
+  {
+    "name": "bix",
+    "title": "Bibox Token",
+    "symbol": "BIX",
+    "color": "#000000"
+  },
+  {
+    "name": "blcn",
+    "title": "BLCN",
+    "symbol": "BLCN",
+    "color": "#2AABE4"
+  },
+  {
+    "name": "blk",
+    "title": "BlackCoin",
+    "symbol": "BLK",
+    "color": "#181818"
+  },
+  {
+    "name": "block",
+    "title": "Blocknet",
+    "symbol": "BLOCK",
+    "color": "#101341"
+  },
+  {
+    "name": "blz",
+    "title": "Blazecoin",
+    "symbol": "BLZ",
+    "color": "#18578C"
+  },
+  {
+    "name": "bnb",
+    "title": "BNB",
+    "symbol": "BNB",
+    "color": "#F0B90B"
+  },
+  {
+    "name": "bnt",
+    "title": "Bancor Network Token",
+    "symbol": "BNT",
+    "color": "#000D2B"
+  },
+  {
+    "name": "bnty",
+    "title": "Bounty0x",
+    "symbol": "BNTY",
+    "color": "#FD7A3D"
+  },
+  {
+    "name": "booty",
+    "title": "Booty",
+    "symbol": "BOOTY",
+    "color": "#00B4F4"
+  },
+  {
+    "name": "bos",
+    "title": "BOScoin",
+    "symbol": "BOS",
+    "color": "#00A8D6"
+  },
+  {
+    "name": "bpt",
+    "title": "Blockport",
+    "symbol": "BPT",
+    "color": "#0F63D8"
+  },
+  {
+    "name": "bq",
+    "title": "bitqy",
+    "symbol": "BQ",
+    "color": "#1D1D1D"
+  },
+  {
+    "name": "brd",
+    "title": "Bread",
+    "symbol": "BRD",
+    "color": "#FE5D86"
+  },
+  {
+    "name": "bsd",
+    "title": "BitSend",
+    "symbol": "BSD",
+    "color": "#000000"
+  },
+  {
+    "name": "bsv",
+    "title": "BitcoinSV",
+    "symbol": "BSV",
+    "color": "#EAB304"
+  },
+  {
+    "name": "btc",
+    "title": "Bitcoin",
+    "symbol": "BTC",
+    "color": "#F7931A"
+  },
+  {
+    "name": "btcd",
+    "title": "BitcoinDark",
+    "symbol": "BTCD",
+    "color": "#FF6600"
+  },
+  {
+    "name": "btch",
+    "title": "Bitcoin Hush",
+    "symbol": "BTCH",
+    "color": "#4700C2"
+  },
+  {
+    "name": "btcp",
+    "title": "Bitcoin Private",
+    "symbol": "BTCP",
+    "color": "#272D63"
+  },
+  {
+    "name": "btcz",
+    "title": "BitcoinZ",
+    "symbol": "BTCZ",
+    "color": "#F8C24A"
+  },
+  {
+    "name": "btdx",
+    "title": "Bitcloud",
+    "symbol": "BTDX",
+    "color": "#00AAFF"
+  },
+  {
+    "name": "btg",
+    "title": "Bitcoin Gold",
+    "symbol": "BTG",
+    "color": "#EBA809"
+  },
+  {
+    "name": "btm",
+    "title": "Bytom",
+    "symbol": "BTM",
+    "color": "#504C4C"
+  },
+  {
+    "name": "bts",
+    "title": "BitShares",
+    "symbol": "BTS",
+    "color": "#35BAEB"
+  },
+  {
+    "name": "btt",
+    "title": "BitTorrent",
+    "symbol": "BTT",
+    "color": "#000000"
+  },
+  {
+    "name": "btx",
+    "title": "Bitcore",
+    "symbol": "BTX",
+    "color": "#FB2EA3"
+  },
+  {
+    "name": "burst",
+    "title": "Burst",
+    "symbol": "BURST",
+    "color": "#2D2D2D"
+  },
+  {
+    "name": "bze",
+    "title": "BZEdge",
+    "symbol": "BZE",
+    "color": "#00AEEF"
+  },
+  {
+    "name": "call",
+    "title": "Capital",
+    "symbol": "CALL",
+    "color": "#FBB413"
+  },
+  {
+    "name": "cc",
+    "title": "CoinCollect",
+    "symbol": "CC",
+    "color": "#36B0F3"
+  },
+  {
+    "name": "cdn",
+    "title": "Canada eCoin",
+    "symbol": "CDN",
+    "color": "#F70808"
+  },
+  {
+    "name": "cdt",
+    "title": "Blox",
+    "symbol": "CDT",
+    "color": "#272731"
+  },
+  {
+    "name": "chain",
+    "title": "Chainmakers",
+    "symbol": "CHAIN",
+    "color": "#00ACED"
+  },
+  {
+    "name": "chat",
+    "title": "ChatCoin",
+    "symbol": "CHAT",
+    "color": "#1C98F7"
+  },
+  {
+    "name": "chips",
+    "title": "CHIPS",
+    "symbol": "CHIPS",
+    "color": "#598182"
+  },
+  {
+    "name": "chsb",
+    "title": "SwissBorg",
+    "symbol": "CHSB",
+    "color": "#01C38D"
+  },
+  {
+    "name": "chz",
+    "title": "Chiliz",
+    "symbol": "CHZ",
+    "color": "#CD0124"
+  },
+  {
+    "name": "cix",
+    "title": "Cryptonetix",
+    "symbol": "CIX",
+    "color": "#0576B4"
+  },
+  {
+    "name": "clam",
+    "title": "Clams",
+    "symbol": "CLAM",
+    "color": "#20C5D3"
+  },
+  {
+    "name": "cloak",
+    "title": "Cloakcoin",
+    "symbol": "CLOAK",
+    "color": "#FF3A00"
+  },
+  {
+    "name": "cmm",
+    "title": "Commercium",
+    "symbol": "CMM",
+    "color": "#2FD2E5"
+  },
+  {
+    "name": "cmt",
+    "title": "Comet",
+    "symbol": "CMT",
+    "color": "#C1A05C"
+  },
+  {
+    "name": "cnd",
+    "title": "Cindicator",
+    "symbol": "CND",
+    "color": "#383939"
+  },
+  {
+    "name": "cnx",
+    "title": "Cryptonex",
+    "symbol": "CNX",
+    "color": "#4C6BAE"
+  },
+  {
+    "name": "cny",
+    "title": "CNY",
+    "symbol": "CNY",
+    "color": "#FF4314"
+  },
+  {
+    "name": "cob",
+    "title": "Cobinhood",
+    "symbol": "COB",
+    "color": "#13BF99"
+  },
+  {
+    "name": "colx",
+    "title": "ColossusXT",
+    "symbol": "COLX",
+    "color": "#77C3B0"
+  },
+  {
+    "name": "comp",
+    "title": "Compound",
+    "symbol": "COMP",
+    "color": "#00D395"
+  },
+  {
+    "name": "coqui",
+    "title": "COQUI Cash",
+    "symbol": "COQUI",
+    "color": "#71C800"
+  },
+  {
+    "name": "cred",
+    "title": "Verify",
+    "symbol": "CRED",
+    "color": "#37E8A3"
+  },
+  {
+    "name": "crpt",
+    "title": "Crypterium",
+    "symbol": "CRPT",
+    "color": "#00BDCD"
+  },
+  {
+    "name": "crv",
+    "title": "Curve DAO Token",
+    "symbol": "CRV",
+    "color": "#40649F"
+  },
+  {
+    "name": "crw",
+    "title": "Crown",
+    "symbol": "CRW",
+    "color": "#0F1529"
+  },
+  {
+    "name": "cs",
+    "title": "CREDITS",
+    "symbol": "CS",
+    "color": "#262626"
+  },
+  {
+    "name": "ctr",
+    "title": "Centra",
+    "symbol": "CTR",
+    "color": "#FDDE6C"
+  },
+  {
+    "name": "ctxc",
+    "title": "Cortex",
+    "symbol": "CTXC",
+    "color": "#000000"
+  },
+  {
+    "name": "cvc",
+    "title": "Civic",
+    "symbol": "CVC",
+    "color": "#3AB03E"
+  },
+  {
+    "name": "d",
+    "title": "Denarius",
+    "symbol": "D",
+    "color": "#B8B8B8"
+  },
+  {
+    "name": "dai",
+    "title": "Dai",
+    "symbol": "DAI",
+    "color": "#F4B731"
+  },
+  {
+    "name": "dash",
+    "title": "Dash",
+    "symbol": "DASH",
+    "color": "#008CE7"
+  },
+  {
+    "name": "dat",
+    "title": "Datum",
+    "symbol": "DAT",
+    "color": "#2D9CDB"
+  },
+  {
+    "name": "data",
+    "title": "Streamr DATAcoin",
+    "symbol": "DATA",
+    "color": "#E9570F"
+  },
+  {
+    "name": "dbc",
+    "title": "DeepBrain Chain",
+    "symbol": "DBC",
+    "color": "#5BC1D4"
+  },
+  {
+    "name": "dcn",
+    "title": "Dentacoin",
+    "symbol": "DCN",
+    "color": "#136485"
+  },
+  {
+    "name": "dcr",
+    "title": "Decred",
+    "symbol": "DCR",
+    "color": "#2ED6A1"
+  },
+  {
+    "name": "deez",
+    "title": "DeezNuts",
+    "symbol": "DEEZ",
+    "color": "#939393"
+  },
+  {
+    "name": "dent",
+    "title": "Dent",
+    "symbol": "DENT",
+    "color": "#666666"
+  },
+  {
+    "name": "dew",
+    "title": "DEW",
+    "symbol": "DEW",
+    "color": "#FEC907"
+  },
+  {
+    "name": "dgb",
+    "title": "DigiByte",
+    "symbol": "DGB",
+    "color": "#006AD2"
+  },
+  {
+    "name": "dgd",
+    "title": "DigixDAO",
+    "symbol": "DGD",
+    "color": "#F4D029"
+  },
+  {
+    "name": "dlt",
+    "title": "Agrello",
+    "symbol": "DLT",
+    "color": "#F4AE95"
+  },
+  {
+    "name": "dnt",
+    "title": "district0x",
+    "symbol": "DNT",
+    "color": "#2C398F"
+  },
+  {
+    "name": "dock",
+    "title": "Dock",
+    "symbol": "DOCK",
+    "color": "#786DBC"
+  },
+  {
+    "name": "doge",
+    "title": "Dogecoin",
+    "symbol": "DOGE",
+    "color": "#C3A634"
+  },
+  {
+    "name": "dot",
+    "title": "Polkadot",
+    "symbol": "DOT",
+    "color": "#000000"
+  },
+  {
+    "name": "drgn",
+    "title": "Dragonchain",
+    "symbol": "DRGN",
+    "color": "#C91111"
+  },
+  {
+    "name": "drop",
+    "title": "Dropil",
+    "symbol": "DROP",
+    "color": "#242D3D"
+  },
+  {
+    "name": "dta",
+    "title": "DATA",
+    "symbol": "DTA",
+    "color": "#74D269"
+  },
+  {
+    "name": "dth",
+    "title": "Dether",
+    "symbol": "DTH",
+    "color": "#3C80F1"
+  },
+  {
+    "name": "dtr",
+    "title": "Dynamic Trading Rights",
+    "symbol": "DTR",
+    "color": "#121747"
+  },
+  {
+    "name": "ebst",
+    "title": "eBoost",
+    "symbol": "EBST",
+    "color": "#1693D4"
+  },
+  {
+    "name": "eca",
+    "title": "Electra",
+    "symbol": "ECA",
+    "color": "#AA15DD"
+  },
+  {
+    "name": "edg",
+    "title": "Edgeless",
+    "symbol": "EDG",
+    "color": "#2B1544"
+  },
+  {
+    "name": "edo",
+    "title": "Eidoo",
+    "symbol": "EDO",
+    "color": "#242424"
+  },
+  {
+    "name": "edoge",
+    "title": "EtherDoge",
+    "symbol": "EDOGE",
+    "color": "#0FACF3"
+  },
+  {
+    "name": "ela",
+    "title": "Elastos",
+    "symbol": "ELA",
+    "color": "#3FBADF"
+  },
+  {
+    "name": "elec",
+    "title": "Electrify.Asia",
+    "symbol": "ELEC",
+    "color": "#FF9900"
+  },
+  {
+    "name": "elf",
+    "title": "aelf",
+    "symbol": "ELF",
+    "color": "#2B5EBB"
+  },
+  {
+    "name": "elix",
+    "title": "Elixir",
+    "symbol": "ELIX",
+    "color": "#00ADED"
+  },
+  {
+    "name": "ella",
+    "title": "Ellaism",
+    "symbol": "ELLA",
+    "color": "#396A28"
+  },
+  {
+    "name": "emb",
+    "title": "Emblem",
+    "symbol": "EMB",
+    "color": "#F6C054"
+  },
+  {
+    "name": "emc",
+    "title": "EmerCoin",
+    "symbol": "EMC",
+    "color": "#B49FFC"
+  },
+  {
+    "name": "emc2",
+    "title": "Einsteinium",
+    "symbol": "EMC2",
+    "color": "#00CCFF"
+  },
+  {
+    "name": "eng",
+    "title": "Enigma",
+    "symbol": "ENG",
+    "color": "#2F2F2F"
+  },
+  {
+    "name": "enj",
+    "title": "Enjin Coin",
+    "symbol": "ENJ",
+    "color": "#624DBF"
+  },
+  {
+    "name": "entrp",
+    "title": "Hut34 Entropy",
+    "symbol": "ENTRP",
+    "color": "#FA5836"
+  },
+  {
+    "name": "eon",
+    "title": "EOS Network",
+    "symbol": "EON",
+    "color": "#443F54"
+  },
+  {
+    "name": "eop",
+    "title": "EOP",
+    "symbol": "EOP",
+    "color": "#35A7DF"
+  },
+  {
+    "name": "eos",
+    "title": "EOS",
+    "symbol": "EOS",
+    "color": "#000000"
+  },
+  {
+    "name": "eqli",
+    "title": "Equaliser",
+    "symbol": "EQLI",
+    "color": "#C9A35E"
+  },
+  {
+    "name": "equa",
+    "title": "EQUA",
+    "symbol": "EQUA",
+    "color": "#F68922"
+  },
+  {
+    "name": "etc",
+    "title": "Ethereum Classic",
+    "symbol": "ETC",
+    "color": "#328332"
+  },
+  {
+    "name": "eth",
+    "title": "Ethereum",
+    "symbol": "ETH",
+    "color": "#3441C0"
+  },
+  {
+    "name": "ethos",
+    "title": "Ethos",
+    "symbol": "ETHOS",
+    "color": "#00FFBA"
+  },
+  {
+    "name": "etn",
+    "title": "Electroneum",
+    "symbol": "ETN",
+    "color": "#23BEE2"
+  },
+  {
+    "name": "etp",
+    "title": "Metaverse ETP",
+    "symbol": "ETP",
+    "color": "#00A5FF"
+  },
+  {
+    "name": "eur",
+    "title": "EUR",
+    "symbol": "EUR",
+    "color": "#0F8FF8"
+  },
+  {
+    "name": "evx",
+    "title": "Everex",
+    "symbol": "EVX",
+    "color": "#044AAC"
+  },
+  {
+    "name": "exmo",
+    "title": "EXMO",
+    "symbol": "EXMO",
+    "color": "#347FFB"
+  },
+  {
+    "name": "exp",
+    "title": "Expanse",
+    "symbol": "EXP",
+    "color": "#FFAA5C"
+  },
+  {
+    "name": "fair",
+    "title": "Faircoin",
+    "symbol": "FAIR",
+    "color": "#C99705"
+  },
+  {
+    "name": "fct",
+    "title": "Factom",
+    "symbol": "FCT",
+    "color": "#417BA4"
+  },
+  {
+    "name": "fida",
+    "title": "Bonfida",
+    "symbol": "FIDA",
+    "color": "#7C7CFF"
+  },
+  {
+    "name": "fil",
+    "title": "Filecoin [IOU]",
+    "symbol": "FIL",
+    "color": "#42C1CA"
+  },
+  {
+    "name": "fjc",
+    "title": "Fujicoin",
+    "symbol": "FJC",
+    "color": "#00AFEC"
+  },
+  {
+    "name": "fldc",
+    "title": "Foldingcoin",
+    "symbol": "FLDC",
+    "color": "#C40E09"
+  },
+  {
+    "name": "flo",
+    "title": "FLO",
+    "symbol": "FLO",
+    "color": "#2080A2"
+  },
+  {
+    "name": "flux",
+    "title": "Flux",
+    "symbol": "FLUX",
+    "color": "#2B61D1"
+  },
+  {
+    "name": "fsn",
+    "title": "FUSION",
+    "symbol": "FSN",
+    "color": "#1D9AD7"
+  },
+  {
+    "name": "ftc",
+    "title": "Feathercoin",
+    "symbol": "FTC",
+    "color": "#27323A"
+  },
+  {
+    "name": "fuel",
+    "title": "Etherparty",
+    "symbol": "FUEL",
+    "color": "#4096D0"
+  },
+  {
+    "name": "fun",
+    "title": "FunFair",
+    "symbol": "FUN",
+    "color": "#ED1968"
+  },
+  {
+    "name": "game",
+    "title": "GameCredits",
+    "symbol": "GAME",
+    "color": "#2D475B"
+  },
+  {
+    "name": "gas",
+    "title": "Gas",
+    "symbol": "GAS",
+    "color": "#58BF00"
+  },
+  {
+    "name": "gbp",
+    "title": "GBP",
+    "symbol": "GBP",
+    "color": "#BC3FE0"
+  },
+  {
+    "name": "gbx",
+    "title": "Globitex",
+    "symbol": "GBX",
+    "color": "#1666AF"
+  },
+  {
+    "name": "gbyte",
+    "title": "Obyte",
+    "symbol": "GBYTE",
+    "color": "#302C2C"
+  },
+  {
+    "name": "gin",
+    "title": "GINcoin",
+    "symbol": "GIN",
+    "color": "#008DDE"
+  },
+  {
+    "name": "glxt",
+    "title": "GLX Token",
+    "symbol": "GLXT",
+    "color": "#005396"
+  },
+  {
+    "name": "gmr",
+    "title": "Gimmer",
+    "symbol": "GMR",
+    "color": "#372D2C"
+  },
+  {
+    "name": "gmt",
+    "title": "STEPN",
+    "symbol": "GMT",
+    "color": "#DBB358"
+  },
+  {
+    "name": "gno",
+    "title": "Gnosis",
+    "symbol": "GNO",
+    "color": "#00A6C4"
+  },
+  {
+    "name": "gnt",
+    "title": "Golem",
+    "symbol": "GNT",
+    "color": "#001D57"
+  },
+  {
+    "name": "gold",
+    "title": "Dragonereum Gold",
+    "symbol": "GOLD",
+    "color": "#F1B32B"
+  },
+  {
+    "name": "grc",
+    "title": "Gridcoin",
+    "symbol": "GRC",
+    "color": "#5411B3"
+  },
+  {
+    "name": "grin",
+    "title": "Grin",
+    "symbol": "GRIN",
+    "color": "#FFF300"
+  },
+  {
+    "name": "grs",
+    "title": "Groestlcoin",
+    "symbol": "GRS",
+    "color": "#377E96"
+  },
+  {
+    "name": "grt",
+    "title": "The Graph",
+    "symbol": "GRT",
+    "color": "#5942CC"
+  },
+  {
+    "name": "gsc",
+    "title": "Global Social Chain",
+    "symbol": "GSC",
+    "color": "#FF0060"
+  },
+  {
+    "name": "gto",
+    "title": "Gifto",
+    "symbol": "GTO",
+    "color": "#7F27FF"
+  },
+  {
+    "name": "gup",
+    "title": "Guppy",
+    "symbol": "GUP",
+    "color": "#37DCD8"
+  },
+  {
+    "name": "gusd",
+    "title": "Gemini dollar",
+    "symbol": "GUSD",
+    "color": "#00DCFA"
+  },
+  {
+    "name": "gvt",
+    "title": "Genesis Vision",
+    "symbol": "GVT",
+    "color": "#16B9AD"
+  },
+  {
+    "name": "gxs",
+    "title": "GXChain",
+    "symbol": "GXS",
+    "color": "#35A5F3"
+  },
+  {
+    "name": "gzr",
+    "title": "Gizer",
+    "symbol": "GZR",
+    "color": "#56C9E9"
+  },
+  {
+    "name": "hight",
+    "title": "Highcoin",
+    "symbol": "HIGHT",
+    "color": "#117FC0"
+  },
+  {
+    "name": "hns",
+    "title": "Handshake",
+    "symbol": "HNS",
+    "color": "#000000"
+  },
+  {
+    "name": "hodl",
+    "title": "HOdlcoin",
+    "symbol": "HODL",
+    "color": "#D59143"
+  },
+  {
+    "name": "hot",
+    "title": "Holo",
+    "symbol": "HOT",
+    "color": "#8834FF"
+  },
+  {
+    "name": "hpb",
+    "title": "High Performance Blockchain",
+    "symbol": "HPB",
+    "color": "#1591CA"
+  },
+  {
+    "name": "hsr",
+    "title": "HShare",
+    "symbol": "HSR",
+    "color": "#56428E"
+  },
+  {
+    "name": "ht",
+    "title": "HOTTO",
+    "symbol": "HT",
+    "color": "#2A3069"
+  },
+  {
+    "name": "html",
+    "title": "HTMLCOIN",
+    "symbol": "HTML",
+    "color": "#CFA967"
+  },
+  {
+    "name": "huc",
+    "title": "Huntercoin",
+    "symbol": "HUC",
+    "color": "#FFC018"
+  },
+  {
+    "name": "husd",
+    "title": "HUSD",
+    "symbol": "HUSD",
+    "color": "#005FFA"
+  },
+  {
+    "name": "hush",
+    "title": "Hush",
+    "symbol": "HUSH",
+    "color": "#292929"
+  },
+  {
+    "name": "icn",
+    "title": "Iconomi",
+    "symbol": "ICN",
+    "color": "#4C6F8C"
+  },
+  {
+    "name": "icp",
+    "title": "Internet Computer",
+    "symbol": "ICP",
+    "color": "#292A2E"
+  },
+  {
+    "name": "icx",
+    "title": "ICON",
+    "symbol": "ICX",
+    "color": "#1FC5C9"
+  },
+  {
+    "name": "ignis",
+    "title": "Ignis",
+    "symbol": "IGNIS",
+    "color": "#F9C011"
+  },
+  {
+    "name": "ilk",
+    "title": "Inlock Token",
+    "symbol": "ILK",
+    "color": "#98C23A"
+  },
+  {
+    "name": "ink",
+    "title": "Ink",
+    "symbol": "INK",
+    "color": "#DF1A14"
+  },
+  {
+    "name": "ins",
+    "title": "Insolar",
+    "symbol": "INS",
+    "color": "#B2A3F6"
+  },
+  {
+    "name": "ion",
+    "title": "ION",
+    "symbol": "ION",
+    "color": "#57BEEA"
+  },
+  {
+    "name": "iop",
+    "title": "Internet of People",
+    "symbol": "IOP",
+    "color": "#0CAFA5"
+  },
+  {
+    "name": "iost",
+    "title": "IOStoken",
+    "symbol": "IOST",
+    "color": "#1C1C1C"
+  },
+  {
+    "name": "iotx",
+    "title": "IoTeX",
+    "symbol": "IOTX",
+    "color": "#00D4D5"
+  },
+  {
+    "name": "iq",
+    "title": "Everipedia",
+    "symbol": "IQ",
+    "color": "#55DDFF"
+  },
+  {
+    "name": "itc",
+    "title": "IoT Chain",
+    "symbol": "ITC",
+    "color": "#102044"
+  },
+  {
+    "name": "jnt",
+    "title": "Jibrel Network",
+    "symbol": "JNT",
+    "color": "#0050DB"
+  },
+  {
+    "name": "jpy",
+    "title": "JPY",
+    "symbol": "JPY",
+    "color": "#EAC749"
+  },
+  {
+    "name": "kcs",
+    "title": "KuCoin Shares",
+    "symbol": "KCS",
+    "color": "#0093DD"
+  },
+  {
+    "name": "kin",
+    "title": "Kin",
+    "symbol": "KIN",
+    "color": "#005FFF"
+  },
+  {
+    "name": "klown",
+    "title": "Ether Clown",
+    "symbol": "KLOWN",
+    "color": "#EA0017"
+  },
+  {
+    "name": "kmd",
+    "title": "Komodo",
+    "symbol": "KMD",
+    "color": "#2B6680"
+  },
+  {
+    "name": "knc",
+    "title": "Kyber Network",
+    "symbol": "KNC",
+    "color": "#31CB9E"
+  },
+  {
+    "name": "krb",
+    "title": "Karbo",
+    "symbol": "KRB",
+    "color": "#00AEEF"
+  },
+  {
+    "name": "ksm",
+    "title": "Kusama",
+    "symbol": "KSM",
+    "color": "#000000"
+  },
+  {
+    "name": "lbc",
+    "title": "LBRY Credits",
+    "symbol": "LBC",
+    "color": "#006149"
+  },
+  {
+    "name": "lend",
+    "title": "ETHLend",
+    "symbol": "LEND",
+    "color": "#0FA9C9"
+  },
+  {
+    "name": "leo",
+    "title": "Unus Sed LEO",
+    "symbol": "LEO",
+    "color": "#11021E"
+  },
+  {
+    "name": "link",
+    "title": "Chainlink",
+    "symbol": "LINK",
+    "color": "#0847F7"
+  },
+  {
+    "name": "lkk",
+    "title": "Lykke",
+    "symbol": "LKK",
+    "color": "#9D01EB"
+  },
+  {
+    "name": "loom",
+    "title": "Loom Network",
+    "symbol": "LOOM",
+    "color": "#48BEFF"
+  },
+  {
+    "name": "lpt",
+    "title": "Livepeer Token",
+    "symbol": "LPT",
+    "color": "#000000"
+  },
+  {
+    "name": "lrc",
+    "title": "Loopring",
+    "symbol": "LRC",
+    "color": "#2AB6F6"
+  },
+  {
+    "name": "lsk",
+    "title": "Lisk",
+    "symbol": "LSK",
+    "color": "#0D4EA0"
+  },
+  {
+    "name": "ltc",
+    "title": "Litecoin",
+    "symbol": "LTC",
+    "color": "#000000"
+  },
+  {
+    "name": "lun",
+    "title": "Lunyr",
+    "symbol": "LUN",
+    "color": "#F55749"
+  },
+  {
+    "name": "maid",
+    "title": "MaidSafeCoin",
+    "symbol": "MAID",
+    "color": "#5592D7"
+  },
+  {
+    "name": "mana",
+    "title": "Decentraland",
+    "symbol": "MANA",
+    "color": "#FF2D55"
+  },
+  {
+    "name": "matic",
+    "title": "Polygon",
+    "symbol": "MATIC",
+    "color": "#6F41D8"
+  },
+  {
+    "name": "max",
+    "title": "MAX Token",
+    "symbol": "MAX",
+    "color": "#2D4692"
+  },
+  {
+    "name": "mcap",
+    "title": "MCAP",
+    "symbol": "MCAP",
+    "color": "#033B4A"
+  },
+  {
+    "name": "mco",
+    "title": "Crypto.com",
+    "symbol": "MCO",
+    "color": "#103F68"
+  },
+  {
+    "name": "mda",
+    "title": "Moeda Loyalty Points",
+    "symbol": "MDA",
+    "color": "#01A64F"
+  },
+  {
+    "name": "mds",
+    "title": "MediShares",
+    "symbol": "MDS",
+    "color": "#1E252C"
+  },
+  {
+    "name": "med",
+    "title": "Medibloc",
+    "symbol": "MED",
+    "color": "#00B0FF"
+  },
+  {
+    "name": "meetone",
+    "title": "MEET.ONE",
+    "symbol": "MEETONE",
+    "color": "#000000"
+  },
+  {
+    "name": "mft",
+    "title": "Mainframe",
+    "symbol": "MFT",
+    "color": "#DA1157"
+  },
+  {
+    "name": "miota",
+    "title": "IOTA",
+    "symbol": "MIOTA",
+    "color": "#242424"
+  },
+  {
+    "name": "mith",
+    "title": "Mithril",
+    "symbol": "MITH",
+    "color": "#00316D"
+  },
+  {
+    "name": "mkr",
+    "title": "Maker",
+    "symbol": "MKR",
+    "color": "#1AAB9B"
+  },
+  {
+    "name": "mln",
+    "title": "Melon",
+    "symbol": "MLN",
+    "color": "#0B1529"
+  },
+  {
+    "name": "mnx",
+    "title": "MinexCoin",
+    "symbol": "MNX",
+    "color": "#00ADEF"
+  },
+  {
+    "name": "mnz",
+    "title": "MNZ",
+    "symbol": "MNZ",
+    "color": "#7F368A"
+  },
+  {
+    "name": "moac",
+    "title": "MOAC",
+    "symbol": "MOAC",
+    "color": "#000000"
+  },
+  {
+    "name": "mod",
+    "title": "Modum",
+    "symbol": "MOD",
+    "color": "#09547D"
+  },
+  {
+    "name": "mona",
+    "title": "MonaCoin",
+    "symbol": "MONA",
+    "color": "#DEC799"
+  },
+  {
+    "name": "msr",
+    "title": "Masari",
+    "symbol": "MSR",
+    "color": "#47B95C"
+  },
+  {
+    "name": "mth",
+    "title": "Monetha",
+    "symbol": "MTH",
+    "color": "#104FCA"
+  },
+  {
+    "name": "mtl",
+    "title": "Metal",
+    "symbol": "MTL",
+    "color": "#1E1F25"
+  },
+  {
+    "name": "music",
+    "title": "Musicoin",
+    "symbol": "MUSIC",
+    "color": "#FFFFFF"
+  },
+  {
+    "name": "mzc",
+    "title": "MAZA",
+    "symbol": "MZC",
+    "color": "#FFAA05"
+  },
+  {
+    "name": "nano",
+    "title": "Nano",
+    "symbol": "NANO",
+    "color": "#4A90E2"
+  },
+  {
+    "name": "nas",
+    "title": "Nebulas",
+    "symbol": "NAS",
+    "color": "#222222"
+  },
+  {
+    "name": "nav",
+    "title": "NavCoin",
+    "symbol": "NAV",
+    "color": "#7D59B5"
+  },
+  {
+    "name": "ncash",
+    "title": "Nucleus Vision",
+    "symbol": "NCASH",
+    "color": "#36A9CF"
+  },
+  {
+    "name": "ndz",
+    "title": "NDZ",
+    "symbol": "NDZ",
+    "color": "#622FBA"
+  },
+  {
+    "name": "near",
+    "title": "NEAR",
+    "symbol": "NEAR",
+    "color": "#000000"
+  },
+  {
+    "name": "nebl",
+    "title": "Neblio",
+    "symbol": "NEBL",
+    "color": "#50479E"
+  },
+  {
+    "name": "neo",
+    "title": "NEO",
+    "symbol": "NEO",
+    "color": "#58BF00"
+  },
+  {
+    "name": "neos",
+    "title": "Neoscoin",
+    "symbol": "NEOS",
+    "color": "#E5F300"
+  },
+  {
+    "name": "neu",
+    "title": "Neumark",
+    "symbol": "NEU",
+    "color": "#B3BA00"
+  },
+  {
+    "name": "nexo",
+    "title": "Nexo",
+    "symbol": "NEXO",
+    "color": "#1A4199"
+  },
+  {
+    "name": "ngc",
+    "title": "NAGA",
+    "symbol": "NGC",
+    "color": "#F80000"
+  },
+  {
+    "name": "nio",
+    "title": "Autonio",
+    "symbol": "NIO",
+    "color": "#70C9C9"
+  },
+  {
+    "name": "nkn",
+    "title": "NKN",
+    "symbol": "NKN",
+    "color": "#23336F"
+  },
+  {
+    "name": "nlc2",
+    "title": "NoLimitCoin",
+    "symbol": "NLC2",
+    "color": "#F28F01"
+  },
+  {
+    "name": "nlg",
+    "title": "Gulden",
+    "symbol": "NLG",
+    "color": "#2AB0FD"
+  },
+  {
+    "name": "nmc",
+    "title": "Namecoin",
+    "symbol": "NMC",
+    "color": "#186C9D"
+  },
+  {
+    "name": "nmr",
+    "title": "Numeraire",
+    "symbol": "NMR",
+    "color": "#050708"
+  },
+  {
+    "name": "npxs",
+    "title": "Pundi X",
+    "symbol": "NPXS",
+    "color": "#F5D100"
+  },
+  {
+    "name": "ntbc",
+    "title": "Note Blockchain",
+    "symbol": "NTBC",
+    "color": "#EEC315"
+  },
+  {
+    "name": "nuls",
+    "title": "Nuls",
+    "symbol": "NULS",
+    "color": "#82BD39"
+  },
+  {
+    "name": "nxs",
+    "title": "Nexus",
+    "symbol": "NXS",
+    "color": "#4099CD"
+  },
+  {
+    "name": "nxt",
+    "title": "NXT",
+    "symbol": "NXT",
+    "color": "#008FBB"
+  },
+  {
+    "name": "oax",
+    "title": "OpenANX",
+    "symbol": "OAX",
+    "color": "#164B79"
+  },
+  {
+    "name": "ok",
+    "title": "OKCash",
+    "symbol": "OK",
+    "color": "#000000"
+  },
+  {
+    "name": "omg",
+    "title": "OMG Network",
+    "symbol": "OMG",
+    "color": "#101010"
+  },
+  {
+    "name": "omni",
+    "title": "Omni",
+    "symbol": "OMNI",
+    "color": "#1C347A"
+  },
+  {
+    "name": "one",
+    "title": "Harmony",
+    "symbol": "ONE",
+    "color": "#00AEE9"
+  },
+  {
+    "name": "ong",
+    "title": "SoMee.Social",
+    "symbol": "ONG",
+    "color": "#000000"
+  },
+  {
+    "name": "ont",
+    "title": "Ontology",
+    "symbol": "ONT",
+    "color": "#32A4BE"
+  },
+  {
+    "name": "oot",
+    "title": "Utrum",
+    "symbol": "OOT",
+    "color": "#25AAE1"
+  },
+  {
+    "name": "op",
+    "title": "Optimism",
+    "symbol": "OP",
+    "color": "#FF0421"
+  },
+  {
+    "name": "ost",
+    "title": "OST",
+    "symbol": "OST",
+    "color": "#34445B"
+  },
+  {
+    "name": "ox",
+    "title": "OX Fina",
+    "symbol": "OX",
+    "color": "#4392CD"
+  },
+  {
+    "name": "oxt",
+    "title": "Orchid",
+    "symbol": "OXT",
+    "color": "#5F45BA"
+  },
+  {
+    "name": "oxy",
+    "title": "Oxygen",
+    "symbol": "OXY",
+    "color": "#2261F6"
+  },
+  {
+    "name": "pac",
+    "title": "PACcoin",
+    "symbol": "PAC",
+    "color": "#F5EB16"
+  },
+  {
+    "name": "part",
+    "title": "Particl",
+    "symbol": "PART",
+    "color": "#65CB8D"
+  },
+  {
+    "name": "pasc",
+    "title": "Pascalcoin",
+    "symbol": "PASC",
+    "color": "#F7931E"
+  },
+  {
+    "name": "pasl",
+    "title": "Pascal Lite",
+    "symbol": "PASL",
+    "color": "#00ACFF"
+  },
+  {
+    "name": "pax",
+    "title": "PAX Token",
+    "symbol": "PAX",
+    "color": "#398260"
+  },
+  {
+    "name": "paxg",
+    "title": "PAX Gold",
+    "symbol": "PAXG",
+    "color": "#E4CE4D"
+  },
+  {
+    "name": "pay",
+    "title": "TenX",
+    "symbol": "PAY",
+    "color": "#302C2C"
+  },
+  {
+    "name": "payx",
+    "title": "Paypex",
+    "symbol": "PAYX",
+    "color": "#663300"
+  },
+  {
+    "name": "pink",
+    "title": "Pinkcoin",
+    "symbol": "PINK",
+    "color": "#ED79AA"
+  },
+  {
+    "name": "pirl",
+    "title": "Pirl",
+    "symbol": "PIRL",
+    "color": "#96B73D"
+  },
+  {
+    "name": "pivx",
+    "title": "PIVX",
+    "symbol": "PIVX",
+    "color": "#5E4778"
+  },
+  {
+    "name": "plr",
+    "title": "Pillar",
+    "symbol": "PLR",
+    "color": "#00BFFF"
+  },
+  {
+    "name": "poa",
+    "title": "POA Network",
+    "symbol": "POA",
+    "color": "#444FA1"
+  },
+  {
+    "name": "poe",
+    "title": "Po.et",
+    "symbol": "POE",
+    "color": "#DCD6CC"
+  },
+  {
+    "name": "pol",
+    "title": "Polygon",
+    "symbol": "POL",
+    "color": "#6C00F6"
+  },
+  {
+    "name": "polis",
+    "title": "Polis",
+    "symbol": "POLIS",
+    "color": "#2C3E50"
+  },
+  {
+    "name": "poly",
+    "title": "Polymath Network",
+    "symbol": "POLY",
+    "color": "#4C5A95"
+  },
+  {
+    "name": "pot",
+    "title": "Potcoin",
+    "symbol": "POT",
+    "color": "#105B2F"
+  },
+  {
+    "name": "powr",
+    "title": "Power Ledger",
+    "symbol": "POWR",
+    "color": "#05BCA9"
+  },
+  {
+    "name": "ppc",
+    "title": "Peercoin",
+    "symbol": "PPC",
+    "color": "#3CB054"
+  },
+  {
+    "name": "ppp",
+    "title": "PayPie",
+    "symbol": "PPP",
+    "color": "#348F8D"
+  },
+  {
+    "name": "ppt",
+    "title": "Populous",
+    "symbol": "PPT",
+    "color": "#152743"
+  },
+  {
+    "name": "pre",
+    "title": "Presearch",
+    "symbol": "PRE",
+    "color": "#3A8CBD"
+  },
+  {
+    "name": "prl",
+    "title": "Oyster",
+    "symbol": "PRL",
+    "color": "#1061E3"
+  },
+  {
+    "name": "pungo",
+    "title": "Pungo Token",
+    "symbol": "PUNGO",
+    "color": "#22B573"
+  },
+  {
+    "name": "pura",
+    "title": "Pura",
+    "symbol": "PURA",
+    "color": "#333333"
+  },
+  {
+    "name": "qash",
+    "title": "QASH",
+    "symbol": "QASH",
+    "color": "#1347E8"
+  },
+  {
+    "name": "qiwi",
+    "title": "QIWI",
+    "symbol": "QIWI",
+    "color": "#FF8C00"
+  },
+  {
+    "name": "qlc",
+    "title": "QLC Chain",
+    "symbol": "QLC",
+    "color": "#610089"
+  },
+  {
+    "name": "qnt",
+    "title": "Quant",
+    "symbol": "QNT",
+    "color": "#000000"
+  },
+  {
+    "name": "qrl",
+    "title": "Quantum Resistant Ledger",
+    "symbol": "QRL",
+    "color": "#252525"
+  },
+  {
+    "name": "qsp",
+    "title": "Quantstamp",
+    "symbol": "QSP",
+    "color": "#454545"
+  },
+  {
+    "name": "qtum",
+    "title": "Qtum",
+    "symbol": "QTUM",
+    "color": "#2E9AD0"
+  },
+  {
+    "name": "r",
+    "title": "Revain",
+    "symbol": "R",
+    "color": "#771A4E"
+  },
+  {
+    "name": "rads",
+    "title": "Radium",
+    "symbol": "RADS",
+    "color": "#9D4BEF"
+  },
+  {
+    "name": "rap",
+    "title": "Rapture",
+    "symbol": "RAP",
+    "color": "#000000"
+  },
+  {
+    "name": "ray",
+    "title": "Raydium",
+    "symbol": "RAY",
+    "color": "#6C45DC"
+  },
+  {
+    "name": "rcn",
+    "title": "Rcoin",
+    "symbol": "RCN",
+    "color": "#3555F9"
+  },
+  {
+    "name": "rdd",
+    "title": "Reddcoin",
+    "symbol": "RDD",
+    "color": "#E30613"
+  },
+  {
+    "name": "rdn",
+    "title": "Raiden Network Token",
+    "symbol": "RDN",
+    "color": "#2A2A2A"
+  },
+  {
+    "name": "ren",
+    "title": "Ren",
+    "symbol": "REN",
+    "color": "#080817"
+  },
+  {
+    "name": "rep",
+    "title": "Augur",
+    "symbol": "REP",
+    "color": "#602A52"
+  },
+  {
+    "name": "repv2",
+    "title": "Augur",
+    "symbol": "REPV2",
+    "color": "#0E0E21"
+  },
+  {
+    "name": "req",
+    "title": "Request",
+    "symbol": "REQ",
+    "color": "#00E6A0"
+  },
+  {
+    "name": "rhoc",
+    "title": "RChain",
+    "symbol": "RHOC",
+    "color": "#CC1E46"
+  },
+  {
+    "name": "ric",
+    "title": "Riecoin",
+    "symbol": "RIC",
+    "color": "#60E4DD"
+  },
+  {
+    "name": "rise",
+    "title": "Rise",
+    "symbol": "RISE",
+    "color": "#F49352"
+  },
+  {
+    "name": "rlc",
+    "title": "iExec RLC",
+    "symbol": "RLC",
+    "color": "#FFD800"
+  },
+  {
+    "name": "rpx",
+    "title": "RPX",
+    "symbol": "RPX",
+    "color": "#8D181B"
+  },
+  {
+    "name": "rub",
+    "title": "RUB",
+    "symbol": "RUB",
+    "color": "#64D1FF"
+  },
+  {
+    "name": "rvn",
+    "title": "Ravencoin",
+    "symbol": "RVN",
+    "color": "#384182"
+  },
+  {
+    "name": "ryo",
+    "title": "Ryo Currency",
+    "symbol": "RYO",
+    "color": "#3D58B0"
+  },
+  {
+    "name": "safe",
+    "title": "Safe",
+    "symbol": "SAFE",
+    "color": "#00688C"
+  },
+  {
+    "name": "safemoon",
+    "title": "SafeMoon",
+    "symbol": "SAFEMOON",
+    "color": "#00A79D"
+  },
+  {
+    "name": "sai",
+    "title": "Single Collateral DAI",
+    "symbol": "SAI",
+    "color": "#B68900"
+  },
+  {
+    "name": "salt",
+    "title": "SALT",
+    "symbol": "SALT",
+    "color": "#1BEEF4"
+  },
+  {
+    "name": "san",
+    "title": "Santiment Network Token",
+    "symbol": "SAN",
+    "color": "#2B77B3"
+  },
+  {
+    "name": "sand",
+    "title": "The Sandbox",
+    "symbol": "SAND",
+    "color": "#04ADEF"
+  },
+  {
+    "name": "sbd",
+    "title": "Steem Dollars",
+    "symbol": "SBD",
+    "color": "#4BA2F2"
+  },
+  {
+    "name": "sberbank",
+    "title": "SBERBANK",
+    "symbol": "SBERBANK",
+    "color": "#48B254"
+  },
+  {
+    "name": "sc",
+    "title": "Siacoin",
+    "symbol": "SC",
+    "color": "#20EE82"
+  },
+  {
+    "name": "ser",
+    "title": "Serum",
+    "symbol": "SER",
+    "color": "#6DC6C1"
+  },
+  {
+    "name": "shift",
+    "title": "Shift",
+    "symbol": "SHIFT",
+    "color": "#964B9C"
+  },
+  {
+    "name": "sib",
+    "title": "SIBCoin",
+    "symbol": "SIB",
+    "color": "#057BC1"
+  },
+  {
+    "name": "sin",
+    "title": "SINOVATE",
+    "symbol": "SIN",
+    "color": "#F5342E"
+  },
+  {
+    "name": "skl",
+    "title": "SKALE Network",
+    "symbol": "SKL",
+    "color": "#000000"
+  },
+  {
+    "name": "sky",
+    "title": "Skycoin",
+    "symbol": "SKY",
+    "color": "#0072FF"
+  },
+  {
+    "name": "slr",
+    "title": "Solarcoin",
+    "symbol": "SLR",
+    "color": "#FDA616"
+  },
+  {
+    "name": "sls",
+    "title": "SaluS",
+    "symbol": "SLS",
+    "color": "#8E9495"
+  },
+  {
+    "name": "smart",
+    "title": "SmartCash",
+    "symbol": "SMART",
+    "color": "#FEC60D"
+  },
+  {
+    "name": "sngls",
+    "title": "SingularDTV",
+    "symbol": "SNGLS",
+    "color": "#B30D23"
+  },
+  {
+    "name": "snm",
+    "title": "SONM",
+    "symbol": "SNM",
+    "color": "#0B1C26"
+  },
+  {
+    "name": "snt",
+    "title": "Status",
+    "symbol": "SNT",
+    "color": "#5B6DEE"
+  },
+  {
+    "name": "snx",
+    "title": "Synthetix",
+    "symbol": "SNX",
+    "color": "#5FCDF9"
+  },
+  {
+    "name": "soc",
+    "title": "All Sports",
+    "symbol": "SOC",
+    "color": "#199248"
+  },
+  {
+    "name": "sol",
+    "title": "Solana",
+    "symbol": "SOL",
+    "color": "#9945FF"
+  },
+  {
+    "name": "spacehbit",
+    "title": "HashBit Blockchain",
+    "symbol": "SPACEHBIT",
+    "color": "#0971FE"
+  },
+  {
+    "name": "spank",
+    "title": "SpankChain",
+    "symbol": "SPANK",
+    "color": "#FF3B81"
+  },
+  {
+    "name": "sphtx",
+    "title": "SophiaTX",
+    "symbol": "SPHTX",
+    "color": "#00B098"
+  },
+  {
+    "name": "srn",
+    "title": "Sirin Labs Token",
+    "symbol": "SRN",
+    "color": "#1C1C1C"
+  },
+  {
+    "name": "stak",
+    "title": "STRAKS",
+    "symbol": "STAK",
+    "color": "#F2941B"
+  },
+  {
+    "name": "start",
+    "title": "Startcoin",
+    "symbol": "START",
+    "color": "#01AEF0"
+  },
+  {
+    "name": "steem",
+    "title": "Steem",
+    "symbol": "STEEM",
+    "color": "#4BA2F2"
+  },
+  {
+    "name": "storj",
+    "title": "Storj",
+    "symbol": "STORJ",
+    "color": "#2683FF"
+  },
+  {
+    "name": "storm",
+    "title": "Storm",
+    "symbol": "STORM",
+    "color": "#080D98"
+  },
+  {
+    "name": "stox",
+    "title": "Stox",
+    "symbol": "STOX",
+    "color": "#7324F0"
+  },
+  {
+    "name": "stq",
+    "title": "Storiqa",
+    "symbol": "STQ",
+    "color": "#2DC4E7"
+  },
+  {
+    "name": "strat",
+    "title": "Stratis",
+    "symbol": "STRAT",
+    "color": "#1387C9"
+  },
+  {
+    "name": "stx",
+    "title": "Stacks",
+    "symbol": "STX",
+    "color": "#5546FF"
+  },
+  {
+    "name": "sub",
+    "title": "Substratum",
+    "symbol": "SUB",
+    "color": "#E53431"
+  },
+  {
+    "name": "sumo",
+    "title": "Sumokoin",
+    "symbol": "SUMO",
+    "color": "#2D9CDB"
+  },
+  {
+    "name": "sushi",
+    "title": "SushiSwap",
+    "symbol": "SUSHI",
+    "color": "#D65892"
+  },
+  {
+    "name": "sys",
+    "title": "Syscoin",
+    "symbol": "SYS",
+    "color": "#0082C6"
+  },
+  {
+    "name": "taas",
+    "title": "TaaS",
+    "symbol": "TAAS",
+    "color": "#002342"
+  },
+  {
+    "name": "tau",
+    "title": "Lamden",
+    "symbol": "TAU",
+    "color": "#7B346E"
+  },
+  {
+    "name": "tbx",
+    "title": "Tokenbox",
+    "symbol": "TBX",
+    "color": "#5244D4"
+  },
+  {
+    "name": "tel",
+    "title": "Telcoin",
+    "symbol": "TEL",
+    "color": "#14C8FF"
+  },
+  {
+    "name": "ten",
+    "title": "Tokenomy",
+    "symbol": "TEN",
+    "color": "#0899CD"
+  },
+  {
+    "name": "tern",
+    "title": "Ternio",
+    "symbol": "TERN",
+    "color": "#F4C257"
+  },
+  {
+    "name": "tgch",
+    "title": "TrueGalaxyCash",
+    "symbol": "TGCH",
+    "color": "#434247"
+  },
+  {
+    "name": "theta",
+    "title": "Theta Network",
+    "symbol": "THETA",
+    "color": "#2AB8E6"
+  },
+  {
+    "name": "tix",
+    "title": "Blocktix",
+    "symbol": "TIX",
+    "color": "#EF494D"
+  },
+  {
+    "name": "tkn",
+    "title": "TokenCard",
+    "symbol": "TKN",
+    "color": "#24DD7B"
+  },
+  {
+    "name": "tks",
+    "title": "Tokes Platform",
+    "symbol": "TKS",
+    "color": "#895AF8"
+  },
+  {
+    "name": "tnb",
+    "title": "Time New Bank",
+    "symbol": "TNB",
+    "color": "#FFC04E"
+  },
+  {
+    "name": "tnc",
+    "title": "Trinity Network Credit",
+    "symbol": "TNC",
+    "color": "#FF439B"
+  },
+  {
+    "name": "tnt",
+    "title": "Tierion",
+    "symbol": "TNT",
+    "color": "#FF4081"
+  },
+  {
+    "name": "tomo",
+    "title": "TomoChain",
+    "symbol": "TOMO",
+    "color": "#1A1F36"
+  },
+  {
+    "name": "ton",
+    "title": "Toncoin",
+    "symbol": "TON",
+    "color": "#30A1F5"
+  },
+  {
+    "name": "tpay",
+    "title": "TokenPay",
+    "symbol": "TPAY",
+    "color": "#3058A6"
+  },
+  {
+    "name": "trig",
+    "title": "Triggers",
+    "symbol": "TRIG",
+    "color": "#30C0F2"
+  },
+  {
+    "name": "trtl",
+    "title": "TurtleCoin",
+    "symbol": "TRTL",
+    "color": "#00843D"
+  },
+  {
+    "name": "trx",
+    "title": "TRON",
+    "symbol": "TRX",
+    "color": "#EA0029"
+  },
+  {
+    "name": "tusd",
+    "title": "TrueUSD",
+    "symbol": "TUSD",
+    "color": "#2B2E7F"
+  },
+  {
+    "name": "tzc",
+    "title": "TrezarCoin",
+    "symbol": "TZC",
+    "color": "#374851"
+  },
+  {
+    "name": "ubq",
+    "title": "Ubiq",
+    "symbol": "UBQ",
+    "color": "#00EA90"
+  },
+  {
+    "name": "uma",
+    "title": "UMA",
+    "symbol": "UMA",
+    "color": "#FF4A4A"
+  },
+  {
+    "name": "uni",
+    "title": "Uniswap",
+    "symbol": "UNI",
+    "color": "#F50DB4"
+  },
+  {
+    "name": "unity",
+    "title": "SuperNET",
+    "symbol": "UNITY",
+    "color": "#F58634"
+  },
+  {
+    "name": "usd",
+    "title": "USD",
+    "symbol": "USD",
+    "color": "#6CDE07"
+  },
+  {
+    "name": "usdc",
+    "title": "USD Coin",
+    "symbol": "USDC",
+    "color": "#0B53BF"
+  },
+  {
+    "name": "usdt",
+    "title": "Tether",
+    "symbol": "USDT",
+    "color": "#009393"
+  },
+  {
+    "name": "utk",
+    "title": "UTRUST",
+    "symbol": "UTK",
+    "color": "#30367A"
+  },
+  {
+    "name": "veri",
+    "title": "Veritaseum",
+    "symbol": "VERI",
+    "color": "#FF9933"
+  },
+  {
+    "name": "vet",
+    "title": "VeChain",
+    "symbol": "VET",
+    "color": "#15BDFF"
+  },
+  {
+    "name": "via",
+    "title": "Viacoin",
+    "symbol": "VIA",
+    "color": "#565656"
+  },
+  {
+    "name": "vib",
+    "title": "Viberate",
+    "symbol": "VIB",
+    "color": "#FF1F43"
+  },
+  {
+    "name": "vibe",
+    "title": "VIBE",
+    "symbol": "VIBE",
+    "color": "#338BE5"
+  },
+  {
+    "name": "vivo",
+    "title": "VIVO",
+    "symbol": "VIVO",
+    "color": "#408AF1"
+  },
+  {
+    "name": "vrc",
+    "title": "VeriCoin",
+    "symbol": "VRC",
+    "color": "#418BCA"
+  },
+  {
+    "name": "vrsc",
+    "title": "VerusCoin",
+    "symbol": "VRSC",
+    "color": "#3165D4"
+  },
+  {
+    "name": "vtc",
+    "title": "Vertcoin",
+    "symbol": "VTC",
+    "color": "#048657"
+  },
+  {
+    "name": "vtho",
+    "title": "VeThor Token",
+    "symbol": "VTHO",
+    "color": "#2A5284"
+  },
+  {
+    "name": "wabi",
+    "title": "Tael",
+    "symbol": "WABI",
+    "color": "#399B32"
+  },
+  {
+    "name": "wan",
+    "title": "Wanchain",
+    "symbol": "WAN",
+    "color": "#136AAD"
+  },
+  {
+    "name": "waves",
+    "title": "Waves",
+    "symbol": "WAVES",
+    "color": "#0155FF"
+  },
+  {
+    "name": "wax",
+    "title": "WAX",
+    "symbol": "WAX",
+    "color": "#F89022"
+  },
+  {
+    "name": "wbtc",
+    "title": "Wrapped Bitcoin",
+    "symbol": "WBTC",
+    "color": "#201A2D"
+  },
+  {
+    "name": "wgr",
+    "title": "Wagerr",
+    "symbol": "WGR",
+    "color": "#B80000"
+  },
+  {
+    "name": "wicc",
+    "title": "WaykiChain",
+    "symbol": "WICC",
+    "color": "#5783CB"
+  },
+  {
+    "name": "wings",
+    "title": "Wings",
+    "symbol": "WINGS",
+    "color": "#0DC9F7"
+  },
+  {
+    "name": "wpr",
+    "title": "WePower",
+    "symbol": "WPR",
+    "color": "#FFE600"
+  },
+  {
+    "name": "wtc",
+    "title": "Waltonchain",
+    "symbol": "WTC",
+    "color": "#8200FF"
+  },
+  {
+    "name": "x",
+    "title": "GLX Equity Token",
+    "symbol": "X",
+    "color": "#3B5998"
+  },
+  {
+    "name": "xas",
+    "title": "Asch",
+    "symbol": "XAS",
+    "color": "#FAA00D"
+  },
+  {
+    "name": "xbc",
+    "title": "Bitcoin Plus",
+    "symbol": "XBC",
+    "color": "#F7931A"
+  },
+  {
+    "name": "xbp",
+    "title": "BlitzPredict",
+    "symbol": "XBP",
+    "color": "#21AF67"
+  },
+  {
+    "name": "xby",
+    "title": "XtraBYtes",
+    "symbol": "XBY",
+    "color": "#56F4F1"
+  },
+  {
+    "name": "xcp",
+    "title": "Counterparty",
+    "symbol": "XCP",
+    "color": "#ED1650"
+  },
+  {
+    "name": "xdn",
+    "title": "DigitalNote",
+    "symbol": "XDN",
+    "color": "#4F7AA2"
+  },
+  {
+    "name": "xem",
+    "title": "NEM",
+    "symbol": "XEM",
+    "color": "#67B2E8"
+  },
+  {
+    "name": "xin",
+    "title": "Infinity Economics",
+    "symbol": "XIN",
+    "color": "#1EB5FA"
+  },
+  {
+    "name": "xlm",
+    "title": "Stellar",
+    "symbol": "XLM",
+    "color": "#171717"
+  },
+  {
+    "name": "xmcc",
+    "title": "Monoeci",
+    "symbol": "XMCC",
+    "color": "#DD0632"
+  },
+  {
+    "name": "xmg",
+    "title": "Magi",
+    "symbol": "XMG",
+    "color": "#004A80"
+  },
+  {
+    "name": "xmo",
+    "title": "Monero Original",
+    "symbol": "XMO",
+    "color": "#FF6600"
+  },
+  {
+    "name": "xmr",
+    "title": "Monero",
+    "symbol": "XMR",
+    "color": "#FF6600"
+  },
+  {
+    "name": "xmy",
+    "title": "Myriad",
+    "symbol": "XMY",
+    "color": "#EC1076"
+  },
+  {
+    "name": "xp",
+    "title": "XP",
+    "symbol": "XP",
+    "color": "#008200"
+  },
+  {
+    "name": "xpa",
+    "title": "XPA",
+    "symbol": "XPA",
+    "color": "#4FA784"
+  },
+  {
+    "name": "xpm",
+    "title": "Primecoin",
+    "symbol": "XPM",
+    "color": "#FFD81B"
+  },
+  {
+    "name": "xpr",
+    "title": "Proton",
+    "symbol": "XPR",
+    "color": "#7543E3"
+  },
+  {
+    "name": "xrp",
+    "title": "XRP",
+    "symbol": "XRP",
+    "color": "#141414"
+  },
+  {
+    "name": "xsg",
+    "title": "SnowGem",
+    "symbol": "XSG",
+    "color": "#D21E2B"
+  },
+  {
+    "name": "xtz",
+    "title": "Tezos",
+    "symbol": "XTZ",
+    "color": "#A6E000"
+  },
+  {
+    "name": "xuc",
+    "title": "Exchange Union",
+    "symbol": "XUC",
+    "color": "#25AAE3"
+  },
+  {
+    "name": "xvc",
+    "title": "Vcash",
+    "symbol": "XVC",
+    "color": "#B50126"
+  },
+  {
+    "name": "xvg",
+    "title": "Verge",
+    "symbol": "XVG",
+    "color": "#00CBFF"
+  },
+  {
+    "name": "xzc",
+    "title": "Zcoin",
+    "symbol": "XZC",
+    "color": "#23B852"
+  },
+  {
+    "name": "yfi",
+    "title": "yearn.finance",
+    "symbol": "YFI",
+    "color": "#006AE3"
+  },
+  {
+    "name": "yoyow",
+    "title": "YOYOW",
+    "symbol": "YOYOW",
+    "color": "#21A5DE"
+  },
+  {
+    "name": "zcl",
+    "title": "Zclassic",
+    "symbol": "ZCL",
+    "color": "#C87035"
+  },
+  {
+    "name": "zec",
+    "title": "Zcash",
+    "symbol": "ZEC",
+    "color": "#ECB244"
+  },
+  {
+    "name": "zel",
+    "title": "ZelCash",
+    "symbol": "ZEL",
+    "color": "#183C87"
+  },
+  {
+    "name": "zen",
+    "title": "Horizen",
+    "symbol": "ZEN",
+    "color": "#00EAAB"
+  },
+  {
+    "name": "zest",
+    "title": "Zest",
+    "symbol": "ZEST",
+    "color": "#07BC9C"
+  },
+  {
+    "name": "zil",
+    "title": "Zilliqa",
+    "symbol": "ZIL",
+    "color": "#49C1BF"
+  },
+  {
+    "name": "zilla",
+    "title": "Chainzilla",
+    "symbol": "ZILLA",
+    "color": "#00004D"
+  },
+  {
+    "name": "zrx",
+    "title": "0x",
+    "symbol": "ZRX",
+    "color": "#302C2C"
+  }
+]

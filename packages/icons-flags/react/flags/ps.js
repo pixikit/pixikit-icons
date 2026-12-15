@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagPS = /*#__PURE__*/ createFlag({"name":"ps","title":"State of Palestine","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<path fill=\"#009639\" d=\"M0 0h640v480H0z\"/><path fill=\"#fff\" d=\"M0 0h640v320H0z\"/><path d=\"M0 0h640v160H0z\"/><path fill=\"#ed2e38\" d=\"m0 0 320 240L0 480Z\"/>","square":{"viewBox":[0,0,512,512],"body":"<path fill=\"#009639\" d=\"M0 0h512v512H0z\"/><path fill=\"#fff\" d=\"M0 0h512v341.3H0z\"/><path d=\"M0 0h512v170.7H0z\"/><path fill=\"#ed2e38\" d=\"m0 0 341.3 256L0 512Z\"/>"}}]})

@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandNetflix = /*#__PURE__*/ createMark({"name":"netflix","title":"Netflix","category":"entertainment","color":"#E50914","viewBox":[0,0,24,24],"mono":true,"body":"<path fill=\"currentColor\" d=\"m5.398 0 8.348 23.602c2.346.059 4.856.398 4.856.398L10.113 0H5.398zm8.489 0v9.172l4.715 13.33V0h-4.715zM5.398 1.5V24c1.873-.225 2.81-.312 4.715-.398V14.83L5.398 1.5z\"/>"})

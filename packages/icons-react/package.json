@@ -1,0 +1,41 @@
+{
+  "name": "@pixikit/icons-react",
+  "version": "0.1.0",
+  "description": "PixiKit icons as React components",
+  "license": "MIT",
+  "homepage": "https://pixikit.com/icons",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixikit/pixikit-icons.git",
+    "directory": "packages/icons-react"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "icons",
+    "react",
+    "pixikit"
+  ],
+  "main": "./index.js",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "create.js",
+    "engine",
+    "icons"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}

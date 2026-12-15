@@ -1,0 +1,2 @@
+import { createFlag } from '../create.js'
+export const FlagHU = /*#__PURE__*/ createFlag({"name":"hu","title":"Hungary","layers":[{"type":"art","viewBox":[0,0,640,480],"body":"<g fill-rule=\"evenodd\"><path fill=\"#d43516\" d=\"M0 0h640v160H0z\"/><path fill=\"#fff\" d=\"M0 160h640v160H0z\"/><path fill=\"#388d00\" d=\"M0 320h640v160H0z\"/></g>","square":{"viewBox":[0,0,512,512],"body":"<g fill-rule=\"evenodd\"><path fill=\"#fff\" d=\"M512 512H0V0h512z\"/><path fill=\"#388d00\" d=\"M512 512H0V341.3h512z\"/><path fill=\"#d43516\" d=\"M512 170.8H0V.1h512z\"/></g>"}}]})

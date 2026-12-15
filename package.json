@@ -1,0 +1,12 @@
+{
+  "name": "pixikit-icons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PixiKit icons: SVG files and component packages",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "release": "npm publish --workspaces"
+  }
+}
