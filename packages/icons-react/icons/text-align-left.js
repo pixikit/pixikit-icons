@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const TextAlignLeft = /*#__PURE__*/ createIcon({"name":"text-align-left","parts":[{"d":"M4 5.5 H20"},{"d":"M4 10 H14"},{"d":"M4 14.5 H20"},{"d":"M4 19 H14"}]})

@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const Diamond = /*#__PURE__*/ createIcon({"name":"diamond","parts":[{"d":"M12 2.5 r1.2 L21.5 12 r1.2 L12 21.5 r1.2 L2.5 12 r1.2 Z"}]})
