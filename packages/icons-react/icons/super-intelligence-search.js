@@ -1,0 +1,2 @@
+import { createIcon } from '../create.js'
+export const SuperIntelligenceSearch = /*#__PURE__*/ createIcon({"name":"super-intelligence-search","parts":[{"circle":[8.55,8.55,4.9]},{"d":"M 12.05 12.05 L 15.9 15.9"},{"circle":[16.6,16.6,5.3]},{"d":"M16.6 13.200000000000001 L17.5 15.700000000000001 L20.0 16.6 L17.5 17.5 L16.6 20.0 L15.700000000000001 17.5 L13.200000000000001 16.6 L15.700000000000001 15.700000000000001 Z"}]})

@@ -1,6 +1,6 @@
 # @pixikit/icons-react
 
-1724 PixiKit interface icons as React components.
+3272 PixiKit interface icons as React components.
 
 ```bash
 npm install @pixikit/icons-react
