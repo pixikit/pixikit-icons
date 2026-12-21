@@ -6,10 +6,22 @@
     "color": "#FF0000"
   },
   {
+    "name": "abanca",
+    "title": "ABANCA",
+    "category": "finance",
+    "color": "#4F76BD"
+  },
+  {
     "name": "abb",
     "title": "ABB",
     "category": "other",
     "color": "#FF000F"
+  },
+  {
+    "name": "abnamro",
+    "title": "ABN AMRO",
+    "category": "finance",
+    "color": "#004C4C"
   },
   {
     "name": "acer",
@@ -24,10 +36,22 @@
     "color": "#000000"
   },
   {
+    "name": "activobank",
+    "title": "ActivoBank",
+    "category": "finance",
+    "color": "#00B9FF"
+  },
+  {
     "name": "acura",
     "title": "Acura",
     "category": "automotive",
     "color": "#000000"
+  },
+  {
+    "name": "addikobank",
+    "title": "Addiko Bank",
+    "category": "finance",
+    "color": "#FF4D5A"
   },
   {
     "name": "adidas",
@@ -58,6 +82,12 @@
     "title": "AirAsia",
     "category": "travel",
     "color": "#FF0000"
+  },
+  {
+    "name": "airbank",
+    "title": "Air Bank",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "airbnb",
@@ -100,6 +130,18 @@
     "title": "Airtable",
     "category": "technology",
     "color": "#18BFFF"
+  },
+  {
+    "name": "aktia",
+    "title": "Aktia",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "alandsbanken",
+    "title": "Ålandsbanken",
+    "category": "finance",
+    "color": "#046A40"
   },
   {
     "name": "aldinord",
@@ -198,6 +240,12 @@
     "color": "#D22128"
   },
   {
+    "name": "apobank",
+    "title": "apoBank",
+    "category": "finance",
+    "color": "#012169"
+  },
+  {
     "name": "apple",
     "title": "Apple",
     "category": "technology",
@@ -222,10 +270,22 @@
     "color": "#000000"
   },
   {
+    "name": "arbejderneslandsbank",
+    "title": "Arbejdernes Landsbank",
+    "category": "finance",
+    "color": "#C80F3F"
+  },
+  {
     "name": "arduino",
     "title": "Arduino",
     "category": "technology",
     "color": "#00878F"
+  },
+  {
+    "name": "arionbank",
+    "title": "Arion Bank",
+    "category": "finance",
+    "color": "#005AB4"
   },
   {
     "name": "arm",
@@ -244,6 +304,12 @@
     "title": "ASDA",
     "category": "shopping",
     "color": "#68A51C"
+  },
+  {
+    "name": "asnbank",
+    "title": "ASN Bank",
+    "category": "finance",
+    "color": "#F0533D"
   },
   {
     "name": "astonmartin",
@@ -294,6 +360,30 @@
     "color": "#FFA200"
   },
   {
+    "name": "avanza",
+    "title": "Avanza",
+    "category": "finance",
+    "color": "#00C281"
+  },
+  {
+    "name": "axa",
+    "title": "AXA",
+    "category": "finance",
+    "color": "#00008F"
+  },
+  {
+    "name": "bancamediolanum",
+    "title": "Banca Mediolanum",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bancobpm",
+    "title": "Banco BPM",
+    "category": "finance",
+    "color": "#042F5F"
+  },
+  {
     "name": "bandcamp",
     "title": "Bandcamp",
     "category": "entertainment",
@@ -306,6 +396,18 @@
     "color": "#012169"
   },
   {
+    "name": "bankofireland",
+    "title": "Bank of Ireland",
+    "category": "finance",
+    "color": "#0000FF"
+  },
+  {
+    "name": "bankpekao",
+    "title": "Bank Pekao",
+    "category": "finance",
+    "color": "#D71921"
+  },
+  {
     "name": "barclays",
     "title": "Barclays",
     "category": "finance",
@@ -316,6 +418,18 @@
     "title": "Battle.net",
     "category": "entertainment",
     "color": "#4381C3"
+  },
+  {
+    "name": "bawag",
+    "title": "BAWAG",
+    "category": "finance",
+    "color": "#990000"
+  },
+  {
+    "name": "bcr",
+    "title": "BCR",
+    "category": "finance",
+    "color": "#2870ED"
   },
   {
     "name": "beatsbydre",
@@ -342,6 +456,12 @@
     "color": "#121118"
   },
   {
+    "name": "bil",
+    "title": "BIL",
+    "category": "finance",
+    "color": "#702F8A"
+  },
+  {
     "name": "binance",
     "title": "Binance",
     "category": "finance",
@@ -352,6 +472,12 @@
     "title": "Bitbucket",
     "category": "development",
     "color": "#0052CC"
+  },
+  {
+    "name": "bksbank",
+    "title": "BKS Bank",
+    "category": "finance",
+    "color": "#E50051"
   },
   {
     "name": "blender",
@@ -402,6 +528,18 @@
     "color": "#000000"
   },
   {
+    "name": "boursobank",
+    "title": "BoursoBank",
+    "category": "finance",
+    "color": "#E6007E"
+  },
+  {
+    "name": "bper",
+    "title": "BPER Banca",
+    "category": "finance",
+    "color": "#005157"
+  },
+  {
     "name": "brave",
     "title": "Brave",
     "category": "technology",
@@ -424,6 +562,12 @@
     "title": "Bun",
     "category": "development",
     "color": "#000000"
+  },
+  {
+    "name": "bunq",
+    "title": "bunq",
+    "category": "finance",
+    "color": "#3394D7"
   },
   {
     "name": "burgerking",
@@ -480,6 +624,12 @@
     "color": "#FFCD11"
   },
   {
+    "name": "cecbank",
+    "title": "CEC Bank",
+    "category": "finance",
+    "color": "#113D10"
+  },
+  {
     "name": "chakraui",
     "title": "Chakra UI",
     "category": "development",
@@ -504,10 +654,22 @@
     "color": "#000000"
   },
   {
+    "name": "cic",
+    "title": "CIC",
+    "category": "finance",
+    "color": "#007C82"
+  },
+  {
     "name": "cisco",
     "title": "Cisco",
     "category": "technology",
     "color": "#1BA0D7"
+  },
+  {
+    "name": "citadele",
+    "title": "Citadele",
+    "category": "finance",
+    "color": "#D90730"
   },
   {
     "name": "citroen",
@@ -576,6 +738,12 @@
     "color": "#FFCC33"
   },
   {
+    "name": "consorsbank",
+    "title": "Consorsbank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "continue",
     "title": "Continue",
     "category": "development",
@@ -586,6 +754,12 @@
     "title": "Co-op",
     "category": "shopping",
     "color": "#00B1E7"
+  },
+  {
+    "name": "cooppank",
+    "title": "Coop Pank",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "counterstrike",
@@ -612,10 +786,34 @@
     "color": "#ED592F"
   },
   {
+    "name": "credem",
+    "title": "Credem",
+    "category": "finance",
+    "color": "#00421E"
+  },
+  {
+    "name": "creditagricole",
+    "title": "Crédit Agricole",
+    "category": "finance",
+    "color": "#006F4E"
+  },
+  {
+    "name": "creditmutuel",
+    "title": "Crédit Mutuel",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "crunchyroll",
     "title": "Crunchyroll",
     "category": "entertainment",
     "color": "#FF5E00"
+  },
+  {
+    "name": "csob",
+    "title": "ČSOB",
+    "category": "finance",
+    "color": "#0097DB"
   },
   {
     "name": "css",
@@ -660,6 +858,12 @@
     "color": "#0A0A0A"
   },
   {
+    "name": "danskebank",
+    "title": "Danske Bank",
+    "category": "finance",
+    "color": "#002346"
+  },
+  {
     "name": "dart",
     "title": "Dart",
     "category": "development",
@@ -688,6 +892,12 @@
     "title": "Deezer",
     "category": "entertainment",
     "color": "#A238FF"
+  },
+  {
+    "name": "delavskahranilnica",
+    "title": "Delavska hranilnica",
+    "category": "finance",
+    "color": "#70A500"
   },
   {
     "name": "deliveroo",
@@ -756,6 +966,12 @@
     "color": "#000000"
   },
   {
+    "name": "dipocket",
+    "title": "DiPocket",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "discord",
     "title": "Discord",
     "category": "social",
@@ -784,6 +1000,12 @@
     "title": "dm",
     "category": "shopping",
     "color": "#002878"
+  },
+  {
+    "name": "dnb",
+    "title": "DNB",
+    "category": "finance",
+    "color": "#007272"
   },
   {
     "name": "docker",
@@ -828,6 +1050,12 @@
     "color": "#0061FF"
   },
   {
+    "name": "dskbank",
+    "title": "DSK Bank",
+    "category": "finance",
+    "color": "#0F744A"
+  },
+  {
     "name": "ducati",
     "title": "Ducati",
     "category": "automotive",
@@ -850,6 +1078,12 @@
     "title": "EA",
     "category": "entertainment",
     "color": "#000000"
+  },
+  {
+    "name": "easybank",
+    "title": "easybank",
+    "category": "finance",
+    "color": "#84B816"
   },
   {
     "name": "easyjet",
@@ -904,6 +1138,12 @@
     "title": "Epic Games",
     "category": "entertainment",
     "color": "#313131"
+  },
+  {
+    "name": "erstebank",
+    "title": "Erste Bank",
+    "category": "finance",
+    "color": "#2870ED"
   },
   {
     "name": "eslint",
@@ -984,6 +1224,12 @@
     "color": "#941711"
   },
   {
+    "name": "fibank",
+    "title": "Fibank",
+    "category": "finance",
+    "color": "#0A3E93"
+  },
+  {
     "name": "fifa",
     "title": "FIFA",
     "category": "sports",
@@ -1000,6 +1246,18 @@
     "title": "Fila",
     "category": "fashion",
     "color": "#002D62"
+  },
+  {
+    "name": "finductive",
+    "title": "Finductive",
+    "category": "finance",
+    "color": "#64ABAD"
+  },
+  {
+    "name": "fineco",
+    "title": "Fineco",
+    "category": "finance",
+    "color": "#00549F"
   },
   {
     "name": "firebase",
@@ -1056,6 +1314,12 @@
     "color": "#000000"
   },
   {
+    "name": "fortuneo",
+    "title": "Fortuneo",
+    "category": "finance",
+    "color": "#88C648"
+  },
+  {
     "name": "fujifilm",
     "title": "Fujifilm",
     "category": "technology",
@@ -1084,6 +1348,12 @@
     "title": "Genius",
     "category": "entertainment",
     "color": "#FFFF64"
+  },
+  {
+    "name": "genome",
+    "title": "Genome",
+    "category": "finance",
+    "color": "#5F4AE5"
   },
   {
     "name": "git",
@@ -1272,6 +1542,12 @@
     "color": "#FF6600"
   },
   {
+    "name": "handelsbanken",
+    "title": "Handelsbanken",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "handm",
     "title": "H&M",
     "category": "fashion",
@@ -1288,6 +1564,12 @@
     "title": "HBO",
     "category": "entertainment",
     "color": "#000000"
+  },
+  {
+    "name": "hellobank",
+    "title": "Hello bank!",
+    "category": "finance",
+    "color": "#06AFC8"
   },
   {
     "name": "hellofresh",
@@ -1380,10 +1662,28 @@
     "color": "#FFD21E"
   },
   {
+    "name": "hyponoe",
+    "title": "HYPO NOE",
+    "category": "finance",
+    "color": "#003874"
+  },
+  {
+    "name": "hypovereinsbank",
+    "title": "HypoVereinsbank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "hyundai",
     "title": "Hyundai",
     "category": "automotive",
     "color": "#002C5E"
+  },
+  {
+    "name": "ibercaja",
+    "title": "Ibercaja",
+    "category": "finance",
+    "color": "#FF0000"
   },
   {
     "name": "iberia",
@@ -1420,6 +1720,12 @@
     "title": "INFINITI",
     "category": "automotive",
     "color": "#020B24"
+  },
+  {
+    "name": "ing",
+    "title": "ING",
+    "category": "finance",
+    "color": "#000066"
   },
   {
     "name": "insomnia",
@@ -1462,6 +1768,18 @@
     "title": "iOS",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "islandsbanki",
+    "title": "Íslandsbanki",
+    "category": "finance",
+    "color": "#DC1E35"
+  },
+  {
+    "name": "istarskakreditnabanka",
+    "title": "Istarska kreditna banka",
+    "category": "finance",
+    "color": "#009DE0"
   },
   {
     "name": "itchdotio",
@@ -1578,6 +1896,12 @@
     "color": "#E10915"
   },
   {
+    "name": "kbc",
+    "title": "KBC",
+    "category": "finance",
+    "color": "#0097DB"
+  },
+  {
     "name": "kfc",
     "title": "KFC",
     "category": "food",
@@ -1620,10 +1944,22 @@
     "color": "#00A1DE"
   },
   {
+    "name": "knab",
+    "title": "Knab",
+    "category": "finance",
+    "color": "#3E4A59"
+  },
+  {
     "name": "kofi",
     "title": "Ko-fi",
     "category": "social",
     "color": "#FF6433"
+  },
+  {
+    "name": "komercnibanka",
+    "title": "Komerční banka",
+    "category": "finance",
+    "color": "#E60028"
   },
   {
     "name": "kotlin",
@@ -1648,6 +1984,18 @@
     "title": "Lamborghini",
     "category": "automotive",
     "color": "#B6A272"
+  },
+  {
+    "name": "landsbankinn",
+    "title": "Landsbankinn",
+    "category": "finance",
+    "color": "#FF0000"
+  },
+  {
+    "name": "lansforsakringar",
+    "title": "Länsförsäkringar",
+    "category": "finance",
+    "color": "#005AA0"
   },
   {
     "name": "laravel",
@@ -1704,6 +2052,18 @@
     "color": "#A50034"
   },
   {
+    "name": "lgt",
+    "title": "LGT",
+    "category": "finance",
+    "color": "#283C83"
+  },
+  {
+    "name": "lhv",
+    "title": "LHV",
+    "category": "finance",
+    "color": "#202020"
+  },
+  {
     "name": "lidl",
     "title": "Lidl",
     "category": "shopping",
@@ -1746,6 +2106,12 @@
     "color": "#0055D4"
   },
   {
+    "name": "llb",
+    "title": "LLB",
+    "category": "finance",
+    "color": "#2E2A2B"
+  },
+  {
     "name": "lmstudio",
     "title": "LM Studio",
     "category": "technology",
@@ -1762,6 +2128,18 @@
     "title": "Lufthansa",
     "category": "travel",
     "color": "#05164D"
+  },
+  {
+    "name": "lunar",
+    "title": "Lunar",
+    "category": "finance",
+    "color": "#12100B"
+  },
+  {
+    "name": "lydia",
+    "title": "Lydia",
+    "category": "finance",
+    "color": "#0180FF"
   },
   {
     "name": "lyft",
@@ -1836,6 +2214,12 @@
     "color": "#101010"
   },
   {
+    "name": "mbhbank",
+    "title": "MBH Bank",
+    "category": "finance",
+    "color": "#203768"
+  },
+  {
     "name": "mcdonalds",
     "title": "McDonald's",
     "category": "food",
@@ -1882,6 +2266,12 @@
     "title": "MeWe",
     "category": "social",
     "color": "#17377F"
+  },
+  {
+    "name": "millenniumbcp",
+    "title": "Millennium bcp",
+    "category": "finance",
+    "color": "#D1005D"
   },
   {
     "name": "mini",
@@ -1944,6 +2334,12 @@
     "color": "#6D4C9F"
   },
   {
+    "name": "montedeipaschi",
+    "title": "Monte dei Paschi di Siena",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "monzo",
     "title": "Monzo",
     "category": "finance",
@@ -1996,6 +2392,12 @@
     "title": "NASA",
     "category": "other",
     "color": "#E03C31"
+  },
+  {
+    "name": "nationalbankofgreece",
+    "title": "National Bank of Greece",
+    "category": "finance",
+    "color": "#003841"
   },
   {
     "name": "nba",
@@ -2076,6 +2478,12 @@
     "color": "#C3002F"
   },
   {
+    "name": "nlb",
+    "title": "NLB",
+    "category": "finance",
+    "color": "#230078"
+  },
+  {
     "name": "nodejs",
     "title": "Node.js",
     "category": "development",
@@ -2088,6 +2496,18 @@
     "color": "#005AFF"
   },
   {
+    "name": "nordea",
+    "title": "Nordea",
+    "category": "finance",
+    "color": "#0000A0"
+  },
+  {
+    "name": "norisbank",
+    "title": "norisbank",
+    "category": "finance",
+    "color": "#FD5000"
+  },
+  {
     "name": "nostr",
     "title": "Nostr",
     "category": "social",
@@ -2098,6 +2518,12 @@
     "title": "Notion",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "novobanco",
+    "title": "novobanco",
+    "category": "finance",
+    "color": "#009F98"
   },
   {
     "name": "npm",
@@ -2122,6 +2548,12 @@
     "title": "NVIDIA",
     "category": "technology",
     "color": "#76B900"
+  },
+  {
+    "name": "nykredit",
+    "title": "Nykredit",
+    "category": "finance",
+    "color": "#0F1E82"
   },
   {
     "name": "oneplus",
@@ -2232,6 +2664,12 @@
     "color": "#002991"
   },
   {
+    "name": "pbz",
+    "title": "PBZ",
+    "category": "finance",
+    "color": "#E73137"
+  },
+  {
     "name": "peloton",
     "title": "Peloton",
     "category": "sports",
@@ -2262,6 +2700,12 @@
     "color": "#BD081C"
   },
   {
+    "name": "pkobankpolski",
+    "title": "PKO Bank Polski",
+    "category": "finance",
+    "color": "#FF2038"
+  },
+  {
     "name": "playstation",
     "title": "PlayStation",
     "category": "entertainment",
@@ -2274,6 +2718,12 @@
     "color": "#F69220"
   },
   {
+    "name": "podravskabanka",
+    "title": "Podravska banka",
+    "category": "finance",
+    "color": "#F07E23"
+  },
+  {
     "name": "polestar",
     "title": "Polestar",
     "category": "automotive",
@@ -2284,6 +2734,24 @@
     "title": "Porsche",
     "category": "automotive",
     "color": "#B12B28"
+  },
+  {
+    "name": "postbank",
+    "title": "Postbank",
+    "category": "finance",
+    "color": "#FFCC00"
+  },
+  {
+    "name": "postbankbulgaria",
+    "title": "Postbank Bulgaria",
+    "category": "finance",
+    "color": "#001D41"
+  },
+  {
+    "name": "posteitaliane",
+    "title": "Poste Italiane",
+    "category": "finance",
+    "color": "#ECD708"
   },
   {
     "name": "postgresql",
@@ -2370,6 +2838,12 @@
     "color": "#5C0D34"
   },
   {
+    "name": "qonto",
+    "title": "Qonto",
+    "category": "finance",
+    "color": "#050505"
+  },
+  {
     "name": "qualcomm",
     "title": "Qualcomm",
     "category": "technology",
@@ -2386,6 +2860,12 @@
     "title": "Radix UI",
     "category": "development",
     "color": "#161618"
+  },
+  {
+    "name": "raiffeisen",
+    "title": "Raiffeisen Bank",
+    "category": "finance",
+    "color": "#FEE600"
   },
   {
     "name": "railway",
@@ -2586,6 +3066,12 @@
     "color": "#1428A0"
   },
   {
+    "name": "santander",
+    "title": "Santander",
+    "category": "finance",
+    "color": "#EC0000"
+  },
+  {
     "name": "sap",
     "title": "SAP",
     "category": "technology",
@@ -2596,6 +3082,18 @@
     "title": "Sass",
     "category": "development",
     "color": "#CC6699"
+  },
+  {
+    "name": "sbanken",
+    "title": "Sbanken",
+    "category": "finance",
+    "color": "#262342"
+  },
+  {
+    "name": "scalablecapital",
+    "title": "Scalable Capital",
+    "category": "finance",
+    "color": "#101112"
   },
   {
     "name": "scania",
@@ -2614,6 +3112,12 @@
     "title": "SEAT",
     "category": "automotive",
     "color": "#33302E"
+  },
+  {
+    "name": "seb",
+    "title": "SEB",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "sentry",
@@ -2700,6 +3204,12 @@
     "color": "#4A154B"
   },
   {
+    "name": "slatinskabanka",
+    "title": "Slatinska banka",
+    "category": "finance",
+    "color": "#FFB500"
+  },
+  {
     "name": "smart",
     "title": "smart",
     "category": "automotive",
@@ -2716,6 +3226,12 @@
     "title": "SNCF",
     "category": "travel",
     "color": "#CA0939"
+  },
+  {
+    "name": "societegenerale",
+    "title": "Société Générale",
+    "category": "finance",
+    "color": "#E60028"
   },
   {
     "name": "sonos",
@@ -2742,6 +3258,24 @@
     "color": "#304CB2"
   },
   {
+    "name": "spankki",
+    "title": "S-Pankki",
+    "category": "finance",
+    "color": "#00AA46"
+  },
+  {
+    "name": "sparebank1",
+    "title": "SpareBank 1",
+    "category": "finance",
+    "color": "#002776"
+  },
+  {
+    "name": "sparkasse",
+    "title": "Sparkasse",
+    "category": "finance",
+    "color": "#FF0000"
+  },
+  {
     "name": "spotify",
     "title": "Spotify",
     "category": "entertainment",
@@ -2752,6 +3286,12 @@
     "title": "Spring",
     "category": "development",
     "color": "#6DB33F"
+  },
+  {
+    "name": "spuerkeess",
+    "title": "Spuerkeess",
+    "category": "finance",
+    "color": "#DE0000"
   },
   {
     "name": "sqlite",
@@ -2838,6 +3378,12 @@
     "color": "#FF6719"
   },
   {
+    "name": "sumup",
+    "title": "SumUp",
+    "category": "finance",
+    "color": "#1E1C1C"
+  },
+  {
     "name": "supabase",
     "title": "Supabase",
     "category": "development",
@@ -2860,6 +3406,12 @@
     "title": "Swagger",
     "category": "development",
     "color": "#85EA2D"
+  },
+  {
+    "name": "swedbank",
+    "title": "Swedbank",
+    "category": "finance",
+    "color": "#FF5F00"
   },
   {
     "name": "swift",
@@ -2902,6 +3454,12 @@
     "title": "Target",
     "category": "shopping",
     "color": "#CC0000"
+  },
+  {
+    "name": "targobank",
+    "title": "TARGOBANK",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "tauri",
@@ -2982,6 +3540,12 @@
     "color": "#000000"
   },
   {
+    "name": "tide",
+    "title": "Tide",
+    "category": "finance",
+    "color": "#4050FB"
+  },
+  {
     "name": "tiktok",
     "title": "TikTok",
     "category": "social",
@@ -3018,6 +3582,12 @@
     "color": "#141609"
   },
   {
+    "name": "triodosbank",
+    "title": "Triodos Bank",
+    "category": "finance",
+    "color": "#004B32"
+  },
+  {
     "name": "tripadvisor",
     "title": "Tripadvisor",
     "category": "food",
@@ -3034,6 +3604,12 @@
     "title": "trivago",
     "category": "travel",
     "color": "#E32851"
+  },
+  {
+    "name": "tsb",
+    "title": "TSB",
+    "category": "finance",
+    "color": "#00A8E1"
   },
   {
     "name": "tui",
@@ -3114,6 +3690,12 @@
     "color": "#1D1D1D"
   },
   {
+    "name": "unicaja",
+    "title": "Unicaja",
+    "category": "finance",
+    "color": "#2BD124"
+  },
+  {
     "name": "unilever",
     "title": "Unilever",
     "category": "food",
@@ -3172,6 +3754,12 @@
     "title": "Vauxhall",
     "category": "automotive",
     "color": "#EB001E"
+  },
+  {
+    "name": "velobank",
+    "title": "VeloBank",
+    "category": "finance",
+    "color": "#00B140"
   },
   {
     "name": "venmo",
@@ -3246,6 +3834,12 @@
     "color": "#00FF74"
   },
   {
+    "name": "vivid",
+    "title": "Vivid Money",
+    "category": "finance",
+    "color": "#7D33F6"
+  },
+  {
     "name": "vk",
     "title": "VK",
     "category": "social",
@@ -3256,6 +3850,12 @@
     "title": "Vodafone",
     "category": "technology",
     "color": "#E60000"
+  },
+  {
+    "name": "volksbankenraiffeisenbanken",
+    "title": "Volksbanken Raiffeisenbanken",
+    "category": "finance",
+    "color": "#0066B3"
   },
   {
     "name": "volkswagen",
@@ -3454,6 +4054,12 @@
     "title": "YouTube TV",
     "category": "entertainment",
     "color": "#FF0000"
+  },
+  {
+    "name": "zagrebackabanka",
+    "title": "Zagrebačka banka",
+    "category": "finance",
+    "color": "#EE3124"
   },
   {
     "name": "zalando",

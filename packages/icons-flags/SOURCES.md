@@ -610,6 +610,107 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | manus | Manus | https://manus.im/brand | 21 Dec 2026 |
 | brands | mcp | Model Context Protocol | https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/favicon.svg | 21 Dec 2026 |
 | brands | mistral | Mistral AI | https://mistral.ai/favicon.svg | 21 Dec 2026 |
+| brands | abanca | ABANCA | https://www.abanca.com/img/internas/_mediaformats/logo-primary-mob-7c1a8268.svg | 21 Dec 2026 |
+| brands | abnamro | ABN AMRO | https://images.ctfassets.net/1u811bvgvthc/1WdfhFEy0bKMxR8dlZqGNr/806969dc274cbcc7503a0adaa4c7c77f/Logo-abn.svg | 21 Dec 2026 |
+| brands | activobank | ActivoBank | https://www.activobank.pt/_layouts/15/AB/img/logos/logo_activobank.svg | 21 Dec 2026 |
+| brands | addikobank | Addiko Bank | https://www.addiko.hr/ | 21 Dec 2026 |
+| brands | airbank | Air Bank | https://www.airbank.cz/ | 21 Dec 2026 |
+| brands | aktia | Aktia | https://www.aktia.fi/ | 21 Dec 2026 |
+| brands | alandsbanken | Ålandsbanken | https://www.alandsbanken.com/ | 21 Dec 2026 |
+| brands | apobank | apoBank | https://www.apobank.de/.resources/apocore/webresources/assets/favicon/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | arbejderneslandsbank | Arbejdernes Landsbank | https://www.al-bank.dk/assets/favicon.svg | 21 Dec 2026 |
+| brands | arionbank | Arion Bank | https://www.arionbanki.is/favicon.svg | 21 Dec 2026 |
+| brands | asnbank | ASN Bank | https://static.asn.nl/illustration/logo-asn.svg | 21 Dec 2026 |
+| brands | avanza | Avanza | https://investors.avanza.se/files/Avanza_ir_logo.svg | 21 Dec 2026 |
+| brands | axa | AXA | https://www.axa.com/ | 21 Dec 2026 |
+| brands | bancamediolanum | Banca Mediolanum | https://www.bancamediolanum.it/static-assets/images/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | bancobpm | Banco BPM | https://www.bancobpm.it/media/2022/05/logoBancoBPM.svg | 21 Dec 2026 |
+| brands | bankofireland | Bank of Ireland | https://boi-public-assets.s3-eu-west-1.amazonaws.com/images/logos/bank-of-ireland-logo-new-branding-positive.svg | 21 Dec 2026 |
+| brands | bankpekao | Bank Pekao | https://www.pekao.com.pl/.resources/pekao-module/webresources/dist_v2/img/logo.svg | 21 Dec 2026 |
+| brands | bawag | BAWAG | https://www.bawag.at/resource/crblob/121340/f94bf5056c3e307d71dc98bbfaa1272e/chatbot-logo-data.svg | 21 Dec 2026 |
+| brands | bcr | BCR | https://cdn.erstegroup.com/content/dam/ro/bcr/common/logos/web/blue/BCR_Special_screen_RGB.svg | 21 Dec 2026 |
+| brands | bil | BIL | https://www.bil.com/dam/jcr:a69bb17d-67be-4abb-98a8-1af8245a66e3/logo-purple.5e0e2fcc07dcc932a828ac9ca32f76d2.svg | 21 Dec 2026 |
+| brands | bksbank | BKS Bank | https://www.bks.hr/mbxs8qn54zwj/7mLok3GPdQ0itAiwcIveT9/6dc3ffd97ac290fc6734bb5c83e295cb/logo-bks-bank.svg | 21 Dec 2026 |
+| brands | boursobank | BoursoBank | https://www.boursobank.com/build/img/favicons/favicon.940d766ac3418bfb38c986d502d1a51e.svg | 21 Dec 2026 |
+| brands | bper | BPER Banca | https://www.bper.it/o/bper-theme/images/bper-logo.svg | 21 Dec 2026 |
+| brands | bunq | bunq | Simple Icons | 21 Dec 2026 |
+| brands | cecbank | CEC Bank | https://www.cec.ro/themes/custom/cec/logo.svg | 21 Dec 2026 |
+| brands | cic | CIC | https://cdnii.e-i.com/INGR/sd/cic_2023/11.130.9/fr/images/css/env/logo.svg | 21 Dec 2026 |
+| brands | citadele | Citadele | https://www.citadele.lv/themes/citadele_lv/assets/images/icons/logo.svg | 21 Dec 2026 |
+| brands | consorsbank | Consorsbank | https://www.consorsbank.de/content/dam/de-cb/system/images/modern-web/icons/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | cooppank | Coop Pank | https://www.cooppank.ee/ | 21 Dec 2026 |
+| brands | credem | Credem | https://www.credem.it/content/dam/credem/immagini/loghi/Credem%20Banca_CMYK.svg | 21 Dec 2026 |
+| brands | creditagricole | Crédit Agricole | https://www.credit-agricole.fr/content/dam/assetsca/master/public/commun/images/autre/images/CA_Logo_seul-1.svg | 21 Dec 2026 |
+| brands | creditmutuel | Crédit Mutuel | https://cdnsi.e-i.com/INGR/sd/cm_com_2025/0.131.26/fr/images/std/favicons/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | csob | ČSOB | https://www.csob.sk/o/speed-theme/images/speed/CSOB_logo.svg | 21 Dec 2026 |
+| brands | danskebank | Danske Bank | https://danskebank.com/-/media/danske-bank-images/logo/danske-bank-logo-svg.svg | 21 Dec 2026 |
+| brands | delavskahranilnica | Delavska hranilnica | https://www.dh.si/favicon.svg | 21 Dec 2026 |
+| brands | dipocket | DiPocket | https://cdn.prod.website-files.com/6aa4389697fba109f8769774/6aa84f5c45a6b6b708b1cad8_DIPOCKET_Black_Lockup.svg | 21 Dec 2026 |
+| brands | dnb | DNB | https://www.dnb.no/webframe/static/dnb/favicon.svg | 21 Dec 2026 |
+| brands | dskbank | DSK Bank | https://dskbank.bg/DSKbank/assets/web/images/favicons/favicon.svg | 21 Dec 2026 |
+| brands | easybank | easybank | https://www.easybank.at/resource/crblob/107348/ae8a451d3c01446335db8202d3fc5d5c/bot-icon-data.svg | 21 Dec 2026 |
+| brands | erstebank | Erste Bank | https://cdn.erstegroup.com/content/dam/hr/ebc/common/logos/erste-bank.svg | 21 Dec 2026 |
+| brands | fibank | Fibank | https://www.fibank.bg/web/files/richeditor/logos/logo-fibank-signature.svg | 21 Dec 2026 |
+| brands | finductive | Finductive | https://finductive.com/wp-content/uploads/2023/04/Finductive5.svg | 21 Dec 2026 |
+| brands | fineco | Fineco | https://images.finecobank.com/common-global/img/logo/logo-fineco.svg | 21 Dec 2026 |
+| brands | fortuneo | Fortuneo | https://www.fortuneo.fr/ | 21 Dec 2026 |
+| brands | genome | Genome | https://strapi-store-infra.s3.eu-central-1.amazonaws.com/genome_logo_eb9ae47d11.svg | 21 Dec 2026 |
+| brands | handelsbanken | Handelsbanken | https://www.handelsbanken.com/en/ | 21 Dec 2026 |
+| brands | hellobank | Hello bank! | https://www.hellobank.fr/content/dam/hellobankv2/components/header/HB-logo-big.svg | 21 Dec 2026 |
+| brands | hyponoe | HYPO NOE | https://www.hyponoe.at/_assets/3a7a436a9c5ae7c2b452d5930748cdd2/Images/Logos/hypo_noe_4c.svg | 21 Dec 2026 |
+| brands | hypovereinsbank | HypoVereinsbank | https://www.hypovereinsbank.de/etc/designs/hypovereinsbank/img/favicon/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | ibercaja | Ibercaja | https://www.ibercaja.es/public/IBE/img/ibercaja-symbol.svg | 21 Dec 2026 |
+| brands | ing | ING | https://ing.com/webfiles/1796242409331/images/ing-logo.svg | 21 Dec 2026 |
+| brands | islandsbanki | Íslandsbanki | https://www.islandsbanki.is/favicons/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | istarskakreditnabanka | Istarska kreditna banka | https://ikb.hr/_nuxt/img/logo-black.381d574.svg | 21 Dec 2026 |
+| brands | kbc | KBC | https://wcmassets.kbc.be/content/dam/kdl-assets/icons/app/app-bran-kbc-mobile.svg | 21 Dec 2026 |
+| brands | knab | Knab | https://www.knab.nl/_next/static/media/knab-logo.45613c04.svg | 21 Dec 2026 |
+| brands | komercnibanka | Komerční banka | https://www.kb.cz/cs/obcane | 21 Dec 2026 |
+| brands | landsbankinn | Landsbankinn | https://www.landsbankinn.is/ | 21 Dec 2026 |
+| brands | lansforsakringar | Länsförsäkringar | https://www.lansforsakringar.se/4936e7/globalassets/aa-global/bilder/logotyper/lf-anvands-pa-ett-annat-stalle/logo_lansforsakringar.svg | 21 Dec 2026 |
+| brands | lgt | LGT | https://www.lgt.com/resource/crblob/22142/4c7f7eb394a8e818307a0bf25eb4f763/logo-svg-data.svg | 21 Dec 2026 |
+| brands | lhv | LHV | https://cdn.lhv.ee/images/lhv-logo.svg | 21 Dec 2026 |
+| brands | llb | LLB | https://llb.li/-/media/logos/logo-llb-footer.svg | 21 Dec 2026 |
+| brands | lunar | Lunar | https://www.lunar.app/Lunar-logo.svg | 21 Dec 2026 |
+| brands | lydia | Lydia | Simple Icons | 21 Dec 2026 |
+| brands | mbhbank | MBH Bank | https://www.mbhbank.hu/sw/static/pic/w/j/MBH_logo_header.svg | 21 Dec 2026 |
+| brands | millenniumbcp | Millennium bcp | https://www.millenniumbcp.pt/media/32hpfa4u/favicon.svg | 21 Dec 2026 |
+| brands | montedeipaschi | Monte dei Paschi di Siena | https://www.mps.it/includes/icons/safari-pinned-tab.svg | 21 Dec 2026 |
+| brands | nationalbankofgreece | National Bank of Greece | https://www.nbg.gr/-/jssmedia/nbgportal/src/en-logo-black.svg | 21 Dec 2026 |
+| brands | nlb | NLB | https://www.nlb.si/etc.clientlibs/nlb/clientlibs/clientlib-site/resources/images/favicon/icon.svg | 21 Dec 2026 |
+| brands | nordea | Nordea | https://www.nordea.com/themes/custom/nordea_theme/logo.svg | 21 Dec 2026 |
+| brands | norisbank | norisbank | https://www.norisbank.de/etc/designs/db-eccs-nb/assets/favicon-redesign-norisbank.svg | 21 Dec 2026 |
+| brands | novobanco | novobanco | https://www.novobanco.pt/content/dam/novobancopublicsites/logos/novobanco.svg | 21 Dec 2026 |
+| brands | nykredit | Nykredit | https://www.nykredit.dk/assets/images/favicon-16x16.svg | 21 Dec 2026 |
+| brands | pbz | PBZ | https://res.cloudinary.com/pbz-bank/image/upload/prod/publicportal/logo/PBZ/SVG/PBZ_Color.svg | 21 Dec 2026 |
+| brands | pkobankpolski | PKO Bank Polski | https://www.pkobp.pl/static/redesign/_front/_img/_layout/favicon.svg | 21 Dec 2026 |
+| brands | podravskabanka | Podravska banka | https://www.poba.hr/wp-content/uploads/2020/02/Logo-3-2.svg | 21 Dec 2026 |
+| brands | postbank | Postbank | https://www.postbank.de/etc/designs/pb-eccs-pb/icons/favicon.svg | 21 Dec 2026 |
+| brands | postbankbulgaria | Postbank Bulgaria | https://www.postbank.bg/static/images/postbank-logo-full-color-en.94a2a5881060.svg | 21 Dec 2026 |
+| brands | posteitaliane | Poste Italiane | https://www.poste.it/favicon.svg | 21 Dec 2026 |
+| brands | qonto | Qonto | https://qonto.com/en | 21 Dec 2026 |
+| brands | raiffeisen | Raiffeisen Bank | https://www.rbinternational.com/favicon.svg | 21 Dec 2026 |
+| brands | santander | Santander | https://www.santander.com/content/dam/santander-com/images/logo/recursos-back-up/logo_red_mobile_part1.svg | 21 Dec 2026 |
+| brands | sbanken | Sbanken | https://sbanken.no/webframe/static/sbanken/favicon.svg | 21 Dec 2026 |
+| brands | scalablecapital | Scalable Capital | https://de.scalable.capital/icon.svg | 21 Dec 2026 |
+| brands | seb | SEB | https://sebgroup.com/icon-light-mode.svg | 21 Dec 2026 |
+| brands | slatinskabanka | Slatinska banka | https://www.slatinska-banka.hr/wp-content/themes/slatinskaBanka2026/public/img/favicon.svg | 21 Dec 2026 |
+| brands | societegenerale | Société Générale | https://www.societegenerale.com/sites/default/files/image/logo/soc103-1.svg | 21 Dec 2026 |
+| brands | spankki | S-Pankki | https://www.s-pankki.fi/Assets/img/logos/s-pankki-logo-107x46.svg | 21 Dec 2026 |
+| brands | sparebank1 | SpareBank 1 | https://www.sparebank1.no/content/dam/SB1/nettsider/logo.svg | 21 Dec 2026 |
+| brands | sparkasse | Sparkasse | Simple Icons | 21 Dec 2026 |
+| brands | spuerkeess | Spuerkeess | https://www.spuerkeess.lu/fr/particuliers/ | 21 Dec 2026 |
+| brands | sumup | SumUp | Simple Icons | 21 Dec 2026 |
+| brands | swedbank | Swedbank | https://www.swedbank.com/content/dam/global/brand/logotypes/8999-swedbank-logo-white.svg | 21 Dec 2026 |
+| brands | targobank | TARGOBANK | https://www.targobank.de/de/index.html | 21 Dec 2026 |
+| brands | tide | Tide | https://web-assets.tide.co/assets/images/logo/Tide_Logo_Blue_RGB.svg | 21 Dec 2026 |
+| brands | triodosbank | Triodos Bank | https://www.triodos.com/webfiles/1797860119723/static/img/svg/favicon.svg | 21 Dec 2026 |
+| brands | tsb | TSB | https://www.tsb.co.uk/content/dam/tsb-public/images/logos/Retail-Logo.svg | 21 Dec 2026 |
+| brands | unicaja | Unicaja | https://www.unicajabanco.es/es/particulares | 21 Dec 2026 |
+| brands | velobank | VeloBank | https://www.velobank.pl/themes/velobank/images/logo-velobank-green.svg | 21 Dec 2026 |
+| brands | vivid | Vivid Money | https://website-static.vivid.money/static/images/shared/vivid-logo.svg | 21 Dec 2026 |
+| brands | volksbankenraiffeisenbanken | Volksbanken Raiffeisenbanken | https://www.vr.de/content/dam/vr/favicons/favicon.svg | 21 Dec 2026 |
+| brands | zagrebackabanka | Zagrebačka banka | https://www.zaba.hr/home/zaba/static/img/favicon.svg | 21 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |
