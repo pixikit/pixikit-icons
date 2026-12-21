@@ -310,6 +310,19 @@
     "aliases": []
   },
   {
+    "name": "ai-broom",
+    "category": "ai",
+    "tags": [
+      "clean",
+      "sweep",
+      "remove",
+      "magic"
+    ],
+    "aliases": [
+      "ai-sweep"
+    ]
+  },
+  {
     "name": "ai-browser",
     "category": "ai",
     "tags": [
