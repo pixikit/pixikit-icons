@@ -1,3 +1,4 @@
+export { IconDefaults } from './create.js'
 export { AArrowDown } from './icons/a-arrow-down.js'
 export { AArrowUp } from './icons/a-arrow-up.js'
 export { ALargeSmall } from './icons/a-large-small.js'
