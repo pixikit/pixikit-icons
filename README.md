@@ -1,6 +1,6 @@
 # PixiKit Icons
 
-3272 interface icons, 250 country flags, 552 brand marks and 485 crypto marks, as SVG files and as components.
+3278 interface icons, 250 country flags, 584 brand marks and 485 crypto marks, as SVG files and as components.
 
 [Browse the icons](https://pixikit.com/icons) · [React docs](https://pixikit.com/docs/icons) · [Icon Studio](https://pixikit.com/tools/icon-studio)
 

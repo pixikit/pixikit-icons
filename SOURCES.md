@@ -578,6 +578,38 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | gnu | GNU | Simple Icons 16.37.0, from https://gnu.org | 5 Dec 2026 |
 | brands | mozilla | Mozilla | Simple Icons 16.37.0, from https://brand.mozilla.com/document/36 | 5 Dec 2026 |
 | brands | eclipseide | Eclipse IDE | Simple Icons 16.37.0, from https://www.eclipse.org/artwork/ | 5 Dec 2026 |
+| brands | amp | Amp | https://ampcode.com/press-kit | 21 Dec 2026 |
+| brands | claudecode | Claude Code | Simple Icons 16.41.0, from https://code.claude.com | 21 Dec 2026 |
+| brands | claudeduet | Claude Duet | https://claude.com/product/claude-duet | 21 Dec 2026 |
+| brands | cline | Cline | https://github.com/cline/cline/blob/main/assets/branding/logos/cline-icon-dark.svg | 21 Dec 2026 |
+| brands | continue | Continue | https://github.com/continuedev/continue/blob/main/docs/logo/light.svg | 21 Dec 2026 |
+| brands | cursor | Cursor | https://cursor.com/brand | 21 Dec 2026 |
+| brands | deepseek | DeepSeek | https://api-docs.deepseek.com/img/favicon.svg | 21 Dec 2026 |
+| brands | githubcopilot | GitHub Copilot | Simple Icons 16.41.0, from https://primer.style/foundations/icons/copilot-24 | 21 Dec 2026 |
+| brands | goose | Goose | https://github.com/block/goose/blob/main/documentation/static/img/goose.svg | 21 Dec 2026 |
+| brands | junie | Junie | https://www.jetbrains.com/company/brand/ | 21 Dec 2026 |
+| brands | opencode | OpenCode | https://opencode.ai/brand | 21 Dec 2026 |
+| brands | windsurf | Windsurf | https://windsurf.com/brand | 21 Dec 2026 |
+| brands | nanoclaw | NanoClaw | https://nanoclaw.dev/nanoclaw-light-square.svg | 21 Dec 2026 |
+| brands | openclaw | OpenClaw | https://openclaw.ai/brand/openclaw-mascot.svg | 21 Dec 2026 |
+| brands | paperclip | Paperclip | https://paperclip.ing/brand/ | 21 Dec 2026 |
+| brands | raycast | Raycast | https://www.raycast.com/press | 21 Dec 2026 |
+| brands | resend | Resend | https://resend.com/brand | 21 Dec 2026 |
+| brands | vscode | Visual Studio Code | https://code.visualstudio.com/brand | 21 Dec 2026 |
+| brands | warp | Warp | https://github.com/warpdotdev/brand-assets | 21 Dec 2026 |
+| brands | zed | Zed | https://github.com/zed-industries/zed/blob/main/assets/images/zed_logo.svg | 21 Dec 2026 |
+| brands | googleads | Google Ads | https://www.gstatic.com/images/branding/productlogos/ads/v5/192px.svg | 21 Dec 2026 |
+| brands | twitter | Twitter | https://about.x.com/static/brand-toolkit-twitter.html | 21 Dec 2026 |
+| brands | elevenlabs | ElevenLabs | https://elevenlabs.io/brand | 21 Dec 2026 |
+| brands | gemini | Google Gemini | https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg | 21 Dec 2026 |
+| brands | grok | Grok | https://grok.com/grok-marketing-site/favicon.svg | 21 Dec 2026 |
+| brands | hermesagent | Hermes Agent | https://github.com/NousResearch/hermes-agent/blob/main/assets/icon-master.svg | 21 Dec 2026 |
+| brands | higgsfield | Higgsfield | https://github.com/higgsfield-ai/skills/blob/main/assets/icon.svg | 21 Dec 2026 |
+| brands | kimi | Kimi | https://github.com/MoonshotAI/Branding-Guide/blob/main/scenarios/04-k-only/k-only-light.svg | 21 Dec 2026 |
+| brands | lmstudio | LM Studio | https://lmstudio.ai/brand | 21 Dec 2026 |
+| brands | manus | Manus | https://manus.im/brand | 21 Dec 2026 |
+| brands | mcp | Model Context Protocol | https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/favicon.svg | 21 Dec 2026 |
+| brands | mistral | Mistral AI | https://mistral.ai/favicon.svg | 21 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |

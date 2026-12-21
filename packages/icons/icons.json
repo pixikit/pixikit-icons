@@ -220,6 +220,16 @@
     "aliases": []
   },
   {
+    "name": "agent-mark",
+    "category": "ai",
+    "tags": [
+      "assistant",
+      "agent",
+      "ai"
+    ],
+    "aliases": []
+  },
+  {
     "name": "ai-art",
     "category": "ai",
     "tags": [
@@ -1225,7 +1235,8 @@
     "aliases": [
       "alert",
       "danger",
-      "triangle-alert"
+      "triangle-alert",
+      "warning"
     ]
   },
   {
@@ -4815,7 +4826,8 @@
     "aliases": [
       "energy",
       "flash",
-      "zap"
+      "zap",
+      "lightning"
     ]
   },
   {
@@ -5155,7 +5167,9 @@
       "favorite",
       "read later"
     ],
-    "aliases": []
+    "aliases": [
+      "bookmark-fill"
+    ]
   },
   {
     "name": "bookmarks",
@@ -8489,7 +8503,9 @@
       "urban",
       "town"
     ],
-    "aliases": []
+    "aliases": [
+      "buildings"
+    ]
   },
   {
     "name": "clapperboard",
@@ -8816,7 +8832,8 @@
     "aliases": [
       "x-circle",
       "cancel-circle-half-dot",
-      "circle-x"
+      "circle-x",
+      "cross-circle"
     ]
   },
   {
@@ -9624,7 +9641,9 @@
       "pc",
       "workstation"
     ],
-    "aliases": []
+    "aliases": [
+      "desktop-device"
+    ]
   },
   {
     "name": "cone",
@@ -9663,6 +9682,16 @@
       "plug",
       "join",
       "link up"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "connection",
+    "category": "devices",
+    "tags": [
+      "link",
+      "nodes",
+      "linked"
     ],
     "aliases": []
   },
@@ -12351,7 +12380,9 @@
       "new tab",
       "outbound"
     ],
-    "aliases": []
+    "aliases": [
+      "external"
+    ]
   },
   {
     "name": "eye-off",
@@ -14362,7 +14393,8 @@
       "repo"
     ],
     "aliases": [
-      "repository"
+      "repository",
+      "repositories"
     ]
   },
   {
@@ -15807,7 +15839,8 @@
       "resize"
     ],
     "aliases": [
-      "drag"
+      "drag",
+      "drag-handle"
     ]
   },
   {
@@ -16276,7 +16309,9 @@
       "h1",
       "header"
     ],
-    "aliases": []
+    "aliases": [
+      "heading-1"
+    ]
   },
   {
     "name": "heading-three",
@@ -16286,7 +16321,9 @@
       "h3",
       "header"
     ],
-    "aliases": []
+    "aliases": [
+      "heading-3"
+    ]
   },
   {
     "name": "heading-two",
@@ -16296,7 +16333,9 @@
       "h2",
       "header"
     ],
-    "aliases": []
+    "aliases": [
+      "heading-2"
+    ]
   },
   {
     "name": "heading",
@@ -16471,7 +16510,8 @@
       "favorite"
     ],
     "aliases": [
-      "favourite"
+      "favourite",
+      "heart-fill"
     ]
   },
   {
@@ -16485,7 +16525,8 @@
     "aliases": [
       "ecg",
       "pulse",
-      "cardiogram"
+      "cardiogram",
+      "chart-activity"
     ]
   },
   {
@@ -16590,7 +16631,9 @@
       "past",
       "restore"
     ],
-    "aliases": []
+    "aliases": [
+      "clock-rewind"
+    ]
   },
   {
     "name": "hockey-puck",
@@ -16731,6 +16774,16 @@
       "sweatshirt",
       "hood",
       "casual"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "hook",
+    "category": "development",
+    "tags": [
+      "callback",
+      "lifecycle",
+      "code"
     ],
     "aliases": []
   },
@@ -18532,7 +18585,8 @@
       "side by side"
     ],
     "aliases": [
-      "layout-2-column"
+      "layout-2-column",
+      "columns"
     ]
   },
   {
@@ -19149,7 +19203,8 @@
     ],
     "aliases": [
       "left-to-right-list-bullet",
-      "paragraph-bullets-point"
+      "paragraph-bullets-point",
+      "list-unordered"
     ]
   },
   {
@@ -19373,7 +19428,8 @@
       "private"
     ],
     "aliases": [
-      "locked"
+      "locked",
+      "lock-closed"
     ]
   },
   {
@@ -19879,7 +19935,8 @@
       "close"
     ],
     "aliases": [
-      "mail-remove"
+      "mail-remove",
+      "mail-cross"
     ]
   },
   {
@@ -19890,7 +19947,10 @@
       "envelope",
       "message"
     ],
-    "aliases": []
+    "aliases": [
+      "email",
+      "envelope"
+    ]
   },
   {
     "name": "mailbox",
@@ -21051,7 +21111,8 @@
       "voice"
     ],
     "aliases": [
-      "voice"
+      "voice",
+      "microphone"
     ]
   },
   {
@@ -21490,7 +21551,9 @@
       "desktop",
       "display"
     ],
-    "aliases": []
+    "aliases": [
+      "display"
+    ]
   },
   {
     "name": "monster",
@@ -21871,7 +21934,9 @@
       "select",
       "cursor click"
     ],
-    "aliases": []
+    "aliases": [
+      "cursor-click"
+    ]
   },
   {
     "name": "mouse-pointer",
@@ -21962,7 +22027,8 @@
       "audio"
     ],
     "aliases": [
-      "music-note"
+      "music-note",
+      "musical-notes"
     ]
   },
   {
@@ -22274,7 +22340,8 @@
       "reminder"
     ],
     "aliases": [
-      "memo"
+      "memo",
+      "notes"
     ]
   },
   {
@@ -23812,7 +23879,9 @@
       "sale",
       "rate"
     ],
-    "aliases": []
+    "aliases": [
+      "percentage"
+    ]
   },
   {
     "name": "perfume",
@@ -24398,7 +24467,9 @@
       "video",
       "run"
     ],
-    "aliases": []
+    "aliases": [
+      "play-fill"
+    ]
   },
   {
     "name": "playing-cards",
@@ -26303,7 +26374,8 @@
       "iteration"
     ],
     "aliases": [
-      "iteration-cw"
+      "iteration-cw",
+      "refresh-clockwise"
     ]
   },
   {
@@ -26318,7 +26390,8 @@
       "iteration-ccw",
       "rotate-ccw",
       "rotate-left",
-      "refresh-ccw"
+      "refresh-ccw",
+      "refresh-counter-clockwise"
     ]
   },
   {
@@ -27194,7 +27267,8 @@
     ],
     "aliases": [
       "searching",
-      "zoom"
+      "zoom",
+      "magnifying-glass"
     ]
   },
   {
@@ -27379,7 +27453,8 @@
       "message"
     ],
     "aliases": [
-      "send-horizontal"
+      "send-horizontal",
+      "paper-airplane"
     ]
   },
   {
@@ -27500,7 +27575,9 @@
       "rack",
       "backend"
     ],
-    "aliases": []
+    "aliases": [
+      "servers"
+    ]
   },
   {
     "name": "set-square",
@@ -27580,7 +27657,8 @@
     "aliases": [
       "cog",
       "configuration",
-      "setting"
+      "setting",
+      "settings-gear"
     ]
   },
   {
@@ -28347,7 +28425,8 @@
     "aliases": [
       "filter-horizontal",
       "preference-horizontal",
-      "sliders-horizontal"
+      "sliders-horizontal",
+      "settings-sliders"
     ]
   },
   {
@@ -28439,7 +28518,8 @@
       "device"
     ],
     "aliases": [
-      "smart-phone"
+      "smart-phone",
+      "phone-device"
     ]
   },
   {
@@ -28450,7 +28530,9 @@
       "emoji",
       "happy"
     ],
-    "aliases": []
+    "aliases": [
+      "face-plus"
+    ]
   },
   {
     "name": "sms-code",
@@ -29883,7 +29965,9 @@
       "rating",
       "bookmark"
     ],
-    "aliases": []
+    "aliases": [
+      "star-fill"
+    ]
   },
   {
     "name": "stars",
@@ -29987,6 +30071,16 @@
       "seat",
       "bar",
       "furniture"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "stop-circle",
+    "category": "media",
+    "tags": [
+      "end",
+      "halt",
+      "record"
     ],
     "aliases": []
   },
@@ -31138,7 +31232,9 @@
       "slate",
       "screen"
     ],
-    "aliases": []
+    "aliases": [
+      "tablet-device"
+    ]
   },
   {
     "name": "tablets",
@@ -31681,6 +31777,16 @@
     "aliases": []
   },
   {
+    "name": "text-format",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "typography",
+      "font"
+    ],
+    "aliases": []
+  },
+  {
     "name": "text-input",
     "category": "text",
     "tags": [
@@ -31748,6 +31854,16 @@
     "aliases": [
       "text-creation"
     ]
+  },
+  {
+    "name": "text-title",
+    "category": "text",
+    "tags": [
+      "title",
+      "headline",
+      "caption"
+    ],
+    "aliases": []
   },
   {
     "name": "text-to-image",
@@ -31987,7 +32103,8 @@
     ],
     "aliases": [
       "thumbs-down-ellipse",
-      "thumbs-down-rectangle"
+      "thumbs-down-rectangle",
+      "thumb-down"
     ]
   },
   {
@@ -32012,7 +32129,8 @@
     ],
     "aliases": [
       "thumbs-up-ellipse",
-      "thumbs-up-rectangle"
+      "thumbs-up-rectangle",
+      "thumb-up"
     ]
   },
   {
@@ -32881,7 +32999,8 @@
       "rise"
     ],
     "aliases": [
-      "chart-up"
+      "chart-up",
+      "chart-trending-up"
     ]
   },
   {
@@ -33851,7 +33970,8 @@
       "reject"
     ],
     "aliases": [
-      "user-round-x"
+      "user-round-x",
+      "user-cross"
     ]
   },
   {
@@ -34296,7 +34416,8 @@
       "mute",
       "silence",
       "volume-mute",
-      "volume-x"
+      "volume-x",
+      "speaker-off"
     ]
   },
   {
@@ -34319,7 +34440,8 @@
     ],
     "aliases": [
       "volume-high",
-      "volume-up"
+      "volume-up",
+      "speaker-volume-loud"
     ]
   },
   {
@@ -35466,7 +35588,8 @@
       "plus"
     ],
     "aliases": [
-      "search-add"
+      "search-add",
+      "magnifying-glass-plus"
     ]
   },
   {
@@ -35488,7 +35611,8 @@
       "minus"
     ],
     "aliases": [
-      "search-minus"
+      "search-minus",
+      "magnifying-glass-minus"
     ]
   },
   {
