@@ -17,12 +17,25 @@ import { Bell, MapPin } from '@pixikit/icons-react'
 
 | Prop | Type | Default |
 | :-- | :-- | :-- |
-| `size` | `number` | `24` |
+| `size` | `number \| string` (a number, or a CSS length such as `'1em'`) | `24` |
 | `color` | `string` | `currentColor` |
 | `sparkColor` | `string` | the `color`; colours the star of the AI icons |
 | `strokeWidth` | `number` | `1.5` |
 | `corners` | `'sharp' \| 'soft' \| 'round'` | `'round'` |
 | `title` | `string` | none; the icon is hidden from screen readers without one |
+
+## Size from the text
+
+`size="1em"` makes an icon follow the text size around it, so a `text-*` class or a font size controls it. To make that the default for every icon in a tree, wrap it in `IconDefaults`; an icon with its own `size` keeps it.
+
+```tsx
+import { IconDefaults, Search } from '@pixikit/icons-react'
+
+<IconDefaults size="1em">
+  <Search />
+  <Search size={32} />
+</IconDefaults>
+```
 
 Every other prop goes to the `svg` element, and the ref points at it.
 

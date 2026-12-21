@@ -1,4 +1,4 @@
-import type { ForwardRefExoticComponent, RefAttributes, SVGProps } from 'react'
+import type { ForwardRefExoticComponent, FunctionComponent, ReactNode, RefAttributes, SVGProps } from 'react'
 type Svg<P> = ForwardRefExoticComponent<Omit<SVGProps<SVGSVGElement>, keyof P> & P & RefAttributes<SVGSVGElement>>
 export type MarkOptions = { size?: number; color?: string; title?: string }
 export type Mark = Svg<MarkOptions>

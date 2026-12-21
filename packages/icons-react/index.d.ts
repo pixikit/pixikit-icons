@@ -1,8 +1,9 @@
-import type { ForwardRefExoticComponent, RefAttributes, SVGProps } from 'react'
+import type { ForwardRefExoticComponent, FunctionComponent, ReactNode, RefAttributes, SVGProps } from 'react'
 type Svg<P> = ForwardRefExoticComponent<Omit<SVGProps<SVGSVGElement>, keyof P> & P & RefAttributes<SVGSVGElement>>
 export type Corners = 'sharp' | 'soft' | 'round'
-export type IconOptions = { corners?: Corners; size?: number; color?: string; sparkColor?: string; strokeWidth?: number; title?: string }
+export type IconOptions = { corners?: Corners; size?: number | string; color?: string; sparkColor?: string; strokeWidth?: number; title?: string }
 export type Icon = Svg<IconOptions>
+export declare const IconDefaults: FunctionComponent<{ size?: number | string; children?: ReactNode }>
 export declare const AArrowDown: Icon
 export declare const AArrowUp: Icon
 export declare const ALargeSmall: Icon
