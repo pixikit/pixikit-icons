@@ -1,6 +1,6 @@
 # @pixikit/icons-brands
 
-552 brand marks as SVG files and React components.
+584 brand marks as SVG files and React components.
 
 ```bash
 npm install @pixikit/icons-brands

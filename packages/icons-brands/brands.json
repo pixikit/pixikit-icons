@@ -150,6 +150,12 @@
     "color": "#2E77BC"
   },
   {
+    "name": "amp",
+    "title": "Amp",
+    "category": "development",
+    "color": "#071C17"
+  },
+  {
     "name": "ana",
     "title": "ANA",
     "category": "travel",
@@ -516,6 +522,24 @@
     "color": "#D97757"
   },
   {
+    "name": "claudecode",
+    "title": "Claude Code",
+    "category": "development",
+    "color": "#D97757"
+  },
+  {
+    "name": "claudeduet",
+    "title": "Claude Duet",
+    "category": "technology",
+    "color": "#D97757"
+  },
+  {
+    "name": "cline",
+    "title": "Cline",
+    "category": "development",
+    "color": "#1C1C24"
+  },
+  {
     "name": "cloudflare",
     "title": "Cloudflare",
     "category": "technology",
@@ -550,6 +574,12 @@
     "title": "Commerzbank",
     "category": "finance",
     "color": "#FFCC33"
+  },
+  {
+    "name": "continue",
+    "title": "Continue",
+    "category": "development",
+    "color": "#000000"
   },
   {
     "name": "coop",
@@ -592,6 +622,12 @@
     "title": "CSS",
     "category": "development",
     "color": "#663399"
+  },
+  {
+    "name": "cursor",
+    "title": "Cursor",
+    "category": "development",
+    "color": "#26251E"
   },
   {
     "name": "cypress",
@@ -640,6 +676,12 @@
     "title": "DAZN",
     "category": "entertainment",
     "color": "#F8F8F5"
+  },
+  {
+    "name": "deepseek",
+    "title": "DeepSeek",
+    "category": "technology",
+    "color": "#4D6BFE"
   },
   {
     "name": "deezer",
@@ -846,6 +888,12 @@
     "color": "#47848F"
   },
   {
+    "name": "elevenlabs",
+    "title": "ElevenLabs",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
     "name": "emirates",
     "title": "Emirates",
     "category": "travel",
@@ -1020,6 +1068,12 @@
     "color": "#000000"
   },
   {
+    "name": "gemini",
+    "title": "Google Gemini",
+    "category": "technology",
+    "color": "#5684D1"
+  },
+  {
     "name": "generalelectric",
     "title": "General Electric",
     "category": "other",
@@ -1048,6 +1102,12 @@
     "title": "GitHub Actions",
     "category": "development",
     "color": "#2088FF"
+  },
+  {
+    "name": "githubcopilot",
+    "title": "GitHub Copilot",
+    "category": "development",
+    "color": "#000000"
   },
   {
     "name": "gitlab",
@@ -1110,6 +1170,12 @@
     "color": "#4285F4"
   },
   {
+    "name": "googleads",
+    "title": "Google Ads",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
     "name": "googlecalendar",
     "title": "Google Calendar",
     "category": "technology",
@@ -1164,6 +1230,12 @@
     "color": "#414141"
   },
   {
+    "name": "goose",
+    "title": "Goose",
+    "category": "development",
+    "color": "#101010"
+  },
+  {
     "name": "grab",
     "title": "Grab",
     "category": "travel",
@@ -1180,6 +1252,12 @@
     "title": "GraphQL",
     "category": "development",
     "color": "#E10098"
+  },
+  {
+    "name": "grok",
+    "title": "Grok",
+    "category": "technology",
+    "color": "#050505"
   },
   {
     "name": "groupon",
@@ -1222,6 +1300,18 @@
     "title": "Hermes",
     "category": "fashion",
     "color": "#0091CD"
+  },
+  {
+    "name": "hermesagent",
+    "title": "Hermes Agent",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "higgsfield",
+    "title": "Higgsfield",
+    "category": "technology",
+    "color": "#D1FE17"
   },
   {
     "name": "hilton",
@@ -1464,6 +1554,12 @@
     "color": "#000000"
   },
   {
+    "name": "junie",
+    "title": "Junie",
+    "category": "development",
+    "color": "#48E054"
+  },
+  {
     "name": "justeat",
     "title": "Just Eat",
     "category": "food",
@@ -1504,6 +1600,12 @@
     "title": "Kick",
     "category": "entertainment",
     "color": "#53FC18"
+  },
+  {
+    "name": "kimi",
+    "title": "Kimi",
+    "category": "technology",
+    "color": "#1783FF"
   },
   {
     "name": "klarna",
@@ -1644,6 +1746,12 @@
     "color": "#0055D4"
   },
   {
+    "name": "lmstudio",
+    "title": "LM Studio",
+    "category": "technology",
+    "color": "#6E7EF3"
+  },
+  {
     "name": "lucid",
     "title": "Lucid",
     "category": "automotive",
@@ -1684,6 +1792,12 @@
     "title": "MAN",
     "category": "automotive",
     "color": "#E40045"
+  },
+  {
+    "name": "manus",
+    "title": "Manus",
+    "category": "technology",
+    "color": "#34322D"
   },
   {
     "name": "markdown",
@@ -1734,6 +1848,12 @@
     "color": "#FF0000"
   },
   {
+    "name": "mcp",
+    "title": "Model Context Protocol",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
     "name": "mediamarkt",
     "title": "MediaMarkt",
     "category": "shopping",
@@ -1780,6 +1900,12 @@
     "title": "Misskey",
     "category": "social",
     "color": "#A1CA03"
+  },
+  {
+    "name": "mistral",
+    "title": "Mistral AI",
+    "category": "technology",
+    "color": "#FA520F"
   },
   {
     "name": "mistralai",
@@ -1858,6 +1984,12 @@
     "title": "N26",
     "category": "finance",
     "color": "#48AC98"
+  },
+  {
+    "name": "nanoclaw",
+    "title": "NanoClaw",
+    "category": "development",
+    "color": "#56EDD6"
   },
   {
     "name": "nasa",
@@ -2022,6 +2154,18 @@
     "color": "#6BA539"
   },
   {
+    "name": "openclaw",
+    "title": "OpenClaw",
+    "category": "development",
+    "color": "#FF4D4D"
+  },
+  {
+    "name": "opencode",
+    "title": "OpenCode",
+    "category": "development",
+    "color": "#1F1F1F"
+  },
+  {
     "name": "opensourceinitiative",
     "title": "Open Source Initiative",
     "category": "other",
@@ -2056,6 +2200,12 @@
     "title": "Pandora",
     "category": "fashion",
     "color": "#224099"
+  },
+  {
+    "name": "paperclip",
+    "title": "Paperclip",
+    "category": "technology",
+    "color": "#0A0A0A"
   },
   {
     "name": "paramountplus",
@@ -2262,6 +2412,12 @@
     "color": "#A22846"
   },
   {
+    "name": "raycast",
+    "title": "Raycast",
+    "category": "development",
+    "color": "#FF6363"
+  },
+  {
     "name": "razer",
     "title": "Razer",
     "category": "technology",
@@ -2320,6 +2476,12 @@
     "title": "Replit",
     "category": "development",
     "color": "#F26207"
+  },
+  {
+    "name": "resend",
+    "title": "Resend",
+    "category": "technology",
+    "color": "#000000"
   },
   {
     "name": "revolut",
@@ -2898,6 +3060,12 @@
     "color": "#9146FF"
   },
   {
+    "name": "twitter",
+    "title": "Twitter",
+    "category": "social",
+    "color": "#1D9BF0"
+  },
+  {
     "name": "typescript",
     "title": "TypeScript",
     "category": "development",
@@ -3102,6 +3270,12 @@
     "color": "#003057"
   },
   {
+    "name": "vscode",
+    "title": "Visual Studio Code",
+    "category": "development",
+    "color": "#007ACC"
+  },
+  {
     "name": "vscodium",
     "title": "VSCodium",
     "category": "development",
@@ -3112,6 +3286,12 @@
     "title": "Vue",
     "category": "development",
     "color": "#42B883"
+  },
+  {
+    "name": "warp",
+    "title": "Warp",
+    "category": "development",
+    "color": "#0868F9"
   },
   {
     "name": "warpcast",
@@ -3172,6 +3352,12 @@
     "title": "Wikipedia",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "windsurf",
+    "title": "Windsurf",
+    "category": "development",
+    "color": "#0B100F"
   },
   {
     "name": "wise",
@@ -3286,6 +3472,12 @@
     "title": "Zara",
     "category": "fashion",
     "color": "#000000"
+  },
+  {
+    "name": "zed",
+    "title": "Zed",
+    "category": "development",
+    "color": "#084CCF"
   },
   {
     "name": "zelle",

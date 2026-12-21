@@ -27,6 +27,7 @@ export declare const BrandAlipay: Mark
 export declare const BrandAmd: Mark
 export declare const BrandAmericanairlines: Mark
 export declare const BrandAmericanexpress: Mark
+export declare const BrandAmp: Mark
 export declare const BrandAna: Mark
 export declare const BrandAndroid: Mark
 export declare const BrandAndroidstudio: Mark
@@ -88,12 +89,16 @@ export declare const BrandChrysler: Mark
 export declare const BrandCisco: Mark
 export declare const BrandCitroen: Mark
 export declare const BrandClaude: Mark
+export declare const BrandClaudecode: Mark
+export declare const BrandClaudeduet: Mark
+export declare const BrandCline: Mark
 export declare const BrandCloudflare: Mark
 export declare const BrandClubhouse: Mark
 export declare const BrandCnn: Mark
 export declare const BrandCocacola: Mark
 export declare const BrandCoinbase: Mark
 export declare const BrandCommerzbank: Mark
+export declare const BrandContinue: Mark
 export declare const BrandCoop: Mark
 export declare const BrandCounterstrike: Mark
 export declare const BrandCoursera: Mark
@@ -101,6 +106,7 @@ export declare const BrandCplusplus: Mark
 export declare const BrandCreativecommons: Mark
 export declare const BrandCrunchyroll: Mark
 export declare const BrandCss: Mark
+export declare const BrandCursor: Mark
 export declare const BrandCypress: Mark
 export declare const BrandD3: Mark
 export declare const BrandDacia: Mark
@@ -109,6 +115,7 @@ export declare const BrandDailymotion: Mark
 export declare const BrandDart: Mark
 export declare const BrandDatadog: Mark
 export declare const BrandDazn: Mark
+export declare const BrandDeepseek: Mark
 export declare const BrandDeezer: Mark
 export declare const BrandDeliveroo: Mark
 export declare const BrandDell: Mark
@@ -143,6 +150,7 @@ export declare const BrandEclipseide: Mark
 export declare const BrandEdeka: Mark
 export declare const BrandEdx: Mark
 export declare const BrandElectron: Mark
+export declare const BrandElevenlabs: Mark
 export declare const BrandEmirates: Mark
 export declare const BrandEpicgames: Mark
 export declare const BrandEslint: Mark
@@ -172,11 +180,13 @@ export declare const BrandFord: Mark
 export declare const BrandFortnite: Mark
 export declare const BrandFujifilm: Mark
 export declare const BrandGarmin: Mark
+export declare const BrandGemini: Mark
 export declare const BrandGeneralelectric: Mark
 export declare const BrandGenius: Mark
 export declare const BrandGit: Mark
 export declare const BrandGithub: Mark
 export declare const BrandGithubactions: Mark
+export declare const BrandGithubcopilot: Mark
 export declare const BrandGitlab: Mark
 export declare const BrandGlovo: Mark
 export declare const BrandGmail: Mark
@@ -187,6 +197,7 @@ export declare const BrandGogdotcom: Mark
 export declare const BrandGojek: Mark
 export declare const BrandGoldmansachs: Mark
 export declare const BrandGoogle: Mark
+export declare const BrandGoogleads: Mark
 export declare const BrandGooglecalendar: Mark
 export declare const BrandGooglechrome: Mark
 export declare const BrandGooglecloud: Mark
@@ -196,9 +207,11 @@ export declare const BrandGooglemaps: Mark
 export declare const BrandGooglemeet: Mark
 export declare const BrandGooglepay: Mark
 export declare const BrandGoogleplay: Mark
+export declare const BrandGoose: Mark
 export declare const BrandGrab: Mark
 export declare const BrandGrafana: Mark
 export declare const BrandGraphql: Mark
+export declare const BrandGrok: Mark
 export declare const BrandGroupon: Mark
 export declare const BrandHackernews: Mark
 export declare const BrandHandm: Mark
@@ -206,6 +219,8 @@ export declare const BrandHashnode: Mark
 export declare const BrandHbo: Mark
 export declare const BrandHellofresh: Mark
 export declare const BrandHermes: Mark
+export declare const BrandHermesagent: Mark
+export declare const BrandHiggsfield: Mark
 export declare const BrandHilton: Mark
 export declare const BrandHiltonhotelsandresorts: Mark
 export declare const BrandHomebrew: Mark
@@ -246,6 +261,7 @@ export declare const BrandJohndeere: Mark
 export declare const BrandJordan: Mark
 export declare const BrandJquery: Mark
 export declare const BrandJson: Mark
+export declare const BrandJunie: Mark
 export declare const BrandJusteat: Mark
 export declare const BrandKakaotalk: Mark
 export declare const BrandKaufland: Mark
@@ -253,6 +269,7 @@ export declare const BrandKfc: Mark
 export declare const BrandKhanacademy: Mark
 export declare const BrandKia: Mark
 export declare const BrandKick: Mark
+export declare const BrandKimi: Mark
 export declare const BrandKlarna: Mark
 export declare const BrandKlm: Mark
 export declare const BrandKofi: Mark
@@ -276,6 +293,7 @@ export declare const BrandLinkedin: Mark
 export declare const BrandLinux: Mark
 export declare const BrandLinuxfoundation: Mark
 export declare const BrandListmonk: Mark
+export declare const BrandLmstudio: Mark
 export declare const BrandLucid: Mark
 export declare const BrandLufthansa: Mark
 export declare const BrandLyft: Mark
@@ -283,6 +301,7 @@ export declare const BrandMacos: Mark
 export declare const BrandMacys: Mark
 export declare const BrandMailchimp: Mark
 export declare const BrandMan: Mark
+export declare const BrandManus: Mark
 export declare const BrandMarkdown: Mark
 export declare const BrandMarriott: Mark
 export declare const BrandMaserati: Mark
@@ -291,6 +310,7 @@ export declare const BrandMastodon: Mark
 export declare const BrandMazda: Mark
 export declare const BrandMcdonalds: Mark
 export declare const BrandMclaren: Mark
+export declare const BrandMcp: Mark
 export declare const BrandMediamarkt: Mark
 export declare const BrandMedium: Mark
 export declare const BrandMessenger: Mark
@@ -299,6 +319,7 @@ export declare const BrandMewe: Mark
 export declare const BrandMini: Mark
 export declare const BrandMiro: Mark
 export declare const BrandMisskey: Mark
+export declare const BrandMistral: Mark
 export declare const BrandMistralai: Mark
 export declare const BrandMitsubishi: Mark
 export declare const BrandMlb: Mark
@@ -312,6 +333,7 @@ export declare const BrandMozilla: Mark
 export declare const BrandMui: Mark
 export declare const BrandMysql: Mark
 export declare const BrandN26: Mark
+export declare const BrandNanoclaw: Mark
 export declare const BrandNasa: Mark
 export declare const BrandNba: Mark
 export declare const BrandNeovim: Mark
@@ -339,12 +361,15 @@ export declare const BrandOnlyfans: Mark
 export declare const BrandOpel: Mark
 export declare const BrandOpenai: Mark
 export declare const BrandOpenapiinitiative: Mark
+export declare const BrandOpenclaw: Mark
+export declare const BrandOpencode: Mark
 export declare const BrandOpensourceinitiative: Mark
 export declare const BrandOpera: Mark
 export declare const BrandOrange: Mark
 export declare const BrandOtto: Mark
 export declare const BrandPanasonic: Mark
 export declare const BrandPandora: Mark
+export declare const BrandPaperclip: Mark
 export declare const BrandParamountplus: Mark
 export declare const BrandPatreon: Mark
 export declare const BrandPayoneer: Mark
@@ -379,6 +404,7 @@ export declare const BrandRailway: Mark
 export declare const BrandRakuten: Mark
 export declare const BrandRam: Mark
 export declare const BrandRaspberrypi: Mark
+export declare const BrandRaycast: Mark
 export declare const BrandRazer: Mark
 export declare const BrandReact: Mark
 export declare const BrandRedbull: Mark
@@ -389,6 +415,7 @@ export declare const BrandRemix: Mark
 export declare const BrandRenault: Mark
 export declare const BrandRender: Mark
 export declare const BrandReplit: Mark
+export declare const BrandResend: Mark
 export declare const BrandRevolut: Mark
 export declare const BrandRewe: Mark
 export declare const BrandRiotgames: Mark
@@ -485,6 +512,7 @@ export declare const BrandTui: Mark
 export declare const BrandTumblr: Mark
 export declare const BrandTurkishairlines: Mark
 export declare const BrandTwitch: Mark
+export declare const BrandTwitter: Mark
 export declare const BrandTypescript: Mark
 export declare const BrandUber: Mark
 export declare const BrandUbereats: Mark
@@ -519,8 +547,10 @@ export declare const BrandVk: Mark
 export declare const BrandVodafone: Mark
 export declare const BrandVolkswagen: Mark
 export declare const BrandVolvo: Mark
+export declare const BrandVscode: Mark
 export declare const BrandVscodium: Mark
 export declare const BrandVue: Mark
+export declare const BrandWarp: Mark
 export declare const BrandWarpcast: Mark
 export declare const BrandWebassembly: Mark
 export declare const BrandWebflow: Mark
@@ -531,6 +561,7 @@ export declare const BrandWesternunion: Mark
 export declare const BrandWhatsapp: Mark
 export declare const BrandWhop: Mark
 export declare const BrandWikipedia: Mark
+export declare const BrandWindsurf: Mark
 export declare const BrandWise: Mark
 export declare const BrandWix: Mark
 export declare const BrandWizzair: Mark
@@ -550,6 +581,7 @@ export declare const BrandYoutubetv: Mark
 export declare const BrandZalando: Mark
 export declare const BrandZapier: Mark
 export declare const BrandZara: Mark
+export declare const BrandZed: Mark
 export declare const BrandZelle: Mark
 export declare const BrandZendesk: Mark
 export declare const BrandZomato: Mark
