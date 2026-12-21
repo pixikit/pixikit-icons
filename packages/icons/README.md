@@ -1,6 +1,6 @@
 # @pixikit/icons
 
-3278 PixiKit interface icons as SVG files and sprites, in the stroke style.
+3279 PixiKit interface icons as SVG files and sprites, in the stroke style.
 
 ```bash
 npm install @pixikit/icons

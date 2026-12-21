@@ -1,7 +1,7 @@
 import type { ForwardRefExoticComponent, RefAttributes, SVGProps } from 'react'
 type Svg<P> = ForwardRefExoticComponent<Omit<SVGProps<SVGSVGElement>, keyof P> & P & RefAttributes<SVGSVGElement>>
 export type Corners = 'sharp' | 'soft' | 'round'
-export type IconOptions = { corners?: Corners; size?: number; color?: string; strokeWidth?: number; title?: string }
+export type IconOptions = { corners?: Corners; size?: number; color?: string; sparkColor?: string; strokeWidth?: number; title?: string }
 export type Icon = Svg<IconOptions>
 export declare const AArrowDown: Icon
 export declare const AArrowUp: Icon
@@ -33,6 +33,7 @@ export declare const AiBackground: Icon
 export declare const AiBeautify: Icon
 export declare const AiBook: Icon
 export declare const AiBrain: Icon
+export declare const AiBroom: Icon
 export declare const AiBrowser: Icon
 export declare const AiBrush: Icon
 export declare const AiCamera: Icon
@@ -3287,6 +3288,7 @@ export declare const AddGroup: Icon
 export declare const Contacts: Icon
 export declare const Contact: Icon
 export declare const ContactBook: Icon
+export declare const AiSweep: Icon
 export declare const AiWebBrowsing: Icon
 export declare const AiPaintbrush: Icon
 export declare const AiProgramming: Icon

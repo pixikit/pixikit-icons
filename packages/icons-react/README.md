@@ -1,6 +1,6 @@
 # @pixikit/icons-react
 
-3278 PixiKit interface icons as React components.
+3279 PixiKit interface icons as React components.
 
 ```bash
 npm install @pixikit/icons-react
@@ -19,6 +19,7 @@ import { Bell, MapPin } from '@pixikit/icons-react'
 | :-- | :-- | :-- |
 | `size` | `number` | `24` |
 | `color` | `string` | `currentColor` |
+| `sparkColor` | `string` | the `color`; colours the star of the AI icons |
 | `strokeWidth` | `number` | `1.5` |
 | `corners` | `'sharp' \| 'soft' \| 'round'` | `'round'` |
 | `title` | `string` | none; the icon is hidden from screen readers without one |
