@@ -1446,6 +1446,12 @@
     "color": "#4285F4"
   },
   {
+    "name": "googlebusinessprofile",
+    "title": "Google Business Profile",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
     "name": "googlecalendar",
     "title": "Google Calendar",
     "category": "technology",
