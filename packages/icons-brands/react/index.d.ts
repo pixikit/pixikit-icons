@@ -243,6 +243,7 @@ export declare const BrandGojek: Mark
 export declare const BrandGoldmansachs: Mark
 export declare const BrandGoogle: Mark
 export declare const BrandGoogleads: Mark
+export declare const BrandGooglebusinessprofile: Mark
 export declare const BrandGooglecalendar: Mark
 export declare const BrandGooglechrome: Mark
 export declare const BrandGooglecloud: Mark
