@@ -713,6 +713,10 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | zagrebackabanka | Zagrebačka banka | https://www.zaba.hr/home/zaba/static/img/favicon.svg | 21 Dec 2026 |
 | brands | googlebusinessprofile | Google Business Profile | FoPost platform logos | 23 Dec 2026 |
 | brands | googlecolor | Google | https://commons.wikimedia.org/wiki/File:Google_Favicon_2025.svg | 24 Dec 2026 |
+| brands | gmailcolor | Gmail | https://commons.wikimedia.org/wiki/File:Gmail_icon_(2026).svg | 24 Dec 2026 |
+| brands | googlecalendarcolor | Google Calendar | https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_(2020).svg | 24 Dec 2026 |
+| brands | googlechromecolor | Google Chrome | https://commons.wikimedia.org/wiki/File:Google_Chrome_icon_(February_2022).svg | 24 Dec 2026 |
+| brands | googledrivecolor | Google Drive | https://commons.wikimedia.org/wiki/File:Google_Drive_icon_(2026).svg | 24 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |

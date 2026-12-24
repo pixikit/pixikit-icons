@@ -1398,6 +1398,12 @@
     "color": "#EA4335"
   },
   {
+    "name": "gmailcolor",
+    "title": "Gmail",
+    "category": "technology",
+    "color": "#EA4335"
+  },
+  {
     "name": "gnu",
     "title": "GNU",
     "category": "other",
@@ -1458,7 +1464,19 @@
     "color": "#4285F4"
   },
   {
+    "name": "googlecalendarcolor",
+    "title": "Google Calendar",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
     "name": "googlechrome",
+    "title": "Google Chrome",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googlechromecolor",
     "title": "Google Chrome",
     "category": "technology",
     "color": "#4285F4"
@@ -1477,6 +1495,12 @@
   },
   {
     "name": "googledrive",
+    "title": "Google Drive",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
+    "name": "googledrivecolor",
     "title": "Google Drive",
     "category": "technology",
     "color": "#4285F4"
