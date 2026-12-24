@@ -247,6 +247,7 @@ export declare const BrandGooglebusinessprofile: Mark
 export declare const BrandGooglecalendar: Mark
 export declare const BrandGooglechrome: Mark
 export declare const BrandGooglecloud: Mark
+export declare const BrandGooglecolor: Mark
 export declare const BrandGoogledrive: Mark
 export declare const BrandGooglegemini: Mark
 export declare const BrandGooglemaps: Mark
