@@ -235,6 +235,7 @@ export declare const BrandGithubcopilot: Mark
 export declare const BrandGitlab: Mark
 export declare const BrandGlovo: Mark
 export declare const BrandGmail: Mark
+export declare const BrandGmailcolor: Mark
 export declare const BrandGnu: Mark
 export declare const BrandGo: Mark
 export declare const BrandGodotengine: Mark
@@ -245,10 +246,13 @@ export declare const BrandGoogle: Mark
 export declare const BrandGoogleads: Mark
 export declare const BrandGooglebusinessprofile: Mark
 export declare const BrandGooglecalendar: Mark
+export declare const BrandGooglecalendarcolor: Mark
 export declare const BrandGooglechrome: Mark
+export declare const BrandGooglechromecolor: Mark
 export declare const BrandGooglecloud: Mark
 export declare const BrandGooglecolor: Mark
 export declare const BrandGoogledrive: Mark
+export declare const BrandGoogledrivecolor: Mark
 export declare const BrandGooglegemini: Mark
 export declare const BrandGooglemaps: Mark
 export declare const BrandGooglemeet: Mark
