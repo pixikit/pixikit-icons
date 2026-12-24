@@ -1470,6 +1470,12 @@
     "color": "#4285F4"
   },
   {
+    "name": "googlecolor",
+    "title": "Google",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
     "name": "googledrive",
     "title": "Google Drive",
     "category": "technology",

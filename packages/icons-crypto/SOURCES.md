@@ -712,6 +712,7 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | volksbankenraiffeisenbanken | Volksbanken Raiffeisenbanken | https://www.vr.de/content/dam/vr/favicons/favicon.svg | 21 Dec 2026 |
 | brands | zagrebackabanka | Zagrebačka banka | https://www.zaba.hr/home/zaba/static/img/favicon.svg | 21 Dec 2026 |
 | brands | googlebusinessprofile | Google Business Profile | FoPost platform logos | 23 Dec 2026 |
+| brands | googlecolor | Google | https://commons.wikimedia.org/wiki/File:Google_Favicon_2025.svg | 24 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |
