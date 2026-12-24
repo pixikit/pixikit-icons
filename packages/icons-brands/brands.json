@@ -1518,9 +1518,21 @@
     "color": "#4285F4"
   },
   {
+    "name": "googlemapscolor",
+    "title": "Google Maps",
+    "category": "technology",
+    "color": "#4285F4"
+  },
+  {
     "name": "googlemeet",
     "title": "Google Meet",
     "category": "social",
+    "color": "#00897B"
+  },
+  {
+    "name": "googlemeetcolor",
+    "title": "Google Meet",
+    "category": "technology",
     "color": "#00897B"
   },
   {

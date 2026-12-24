@@ -717,6 +717,8 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | googlecalendarcolor | Google Calendar | https://commons.wikimedia.org/wiki/File:Google_Calendar_icon_(2020).svg | 24 Dec 2026 |
 | brands | googlechromecolor | Google Chrome | https://commons.wikimedia.org/wiki/File:Google_Chrome_icon_(February_2022).svg | 24 Dec 2026 |
 | brands | googledrivecolor | Google Drive | https://commons.wikimedia.org/wiki/File:Google_Drive_icon_(2026).svg | 24 Dec 2026 |
+| brands | googlemapscolor | Google Maps | https://commons.wikimedia.org/wiki/File:Google_Maps_icon_(2020).svg | 24 Dec 2026 |
+| brands | googlemeetcolor | Google Meet | https://commons.wikimedia.org/wiki/File:Google_Meet_icon_(2020).svg | 24 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |
