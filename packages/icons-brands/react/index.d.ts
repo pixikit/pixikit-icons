@@ -255,7 +255,9 @@ export declare const BrandGoogledrive: Mark
 export declare const BrandGoogledrivecolor: Mark
 export declare const BrandGooglegemini: Mark
 export declare const BrandGooglemaps: Mark
+export declare const BrandGooglemapscolor: Mark
 export declare const BrandGooglemeet: Mark
+export declare const BrandGooglemeetcolor: Mark
 export declare const BrandGooglepay: Mark
 export declare const BrandGoogleplay: Mark
 export declare const BrandGoose: Mark
