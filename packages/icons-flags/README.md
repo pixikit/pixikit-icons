@@ -1,6 +1,6 @@
 # @pixikit/icons-flags
 
-250 country flags as SVG files and React components.
+251 country flags as SVG files and React components.
 
 ```bash
 npm install @pixikit/icons-flags

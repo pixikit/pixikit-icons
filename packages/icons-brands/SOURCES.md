@@ -1185,7 +1185,7 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 
 # Flag sources
 
-The first 15 flags (at, be, ch, de, dk, fi, fr, ie, it, jp, nl, no, pl, se, ua) are drawn here from layers. Every other flag, in its 4:3 and its square drawing, comes from flag-icons 7.6.0 (https://github.com/lipis/flag-icons), fetched 6 Dec 2026, under the MIT License:
+The first 15 flags (at, be, ch, de, dk, fi, fr, ie, it, jp, nl, no, pl, se, ua) are drawn here from layers. The European Union flag (eu) is drawn here from its official construction. Every other flag, in its 4:3 and its square drawing, comes from flag-icons 7.6.0 (https://github.com/lipis/flag-icons), fetched 6 Dec 2026, under the MIT License:
 
 > The MIT License (MIT)
 >
