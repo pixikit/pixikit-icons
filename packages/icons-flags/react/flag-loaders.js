@@ -68,6 +68,7 @@ export const loaders = {
   er: () => import('./flags/er.js'),
   es: () => import('./flags/es.js'),
   et: () => import('./flags/et.js'),
+  eu: () => import('./flags/eu.js'),
   fi: () => import('./flags/fi.js'),
   fj: () => import('./flags/fj.js'),
   fk: () => import('./flags/fk.js'),
