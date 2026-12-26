@@ -719,6 +719,521 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | googledrivecolor | Google Drive | https://commons.wikimedia.org/wiki/File:Google_Drive_icon_(2026).svg | 24 Dec 2026 |
 | brands | googlemapscolor | Google Maps | https://commons.wikimedia.org/wiki/File:Google_Maps_icon_(2020).svg | 24 Dec 2026 |
 | brands | googlemeetcolor | Google Meet | https://commons.wikimedia.org/wiki/File:Google_Meet_icon_(2020).svg | 24 Dec 2026 |
+| brands | 365bank | 365.bank | https://enablebanking.com/brands/SK/365.Bank/ | 26 Dec 2026 |
+| brands | 3smoney | 3S Money | https://enablebanking.com/brands/LU/3s%20Money/ | 26 Dec 2026 |
+| brands | aarealbank | Aareal Bank | https://enablebanking.com/brands/DE/Aareal%20Bank/ | 26 Dec 2026 |
+| brands | aasensparebank | Aasen Sparebank | https://enablebanking.com/brands/NO/Aasen%20Sparebank/ | 26 Dec 2026 |
+| brands | admiralpay | ADMIRAL Pay | https://enablebanking.com/brands/IT/ADMIRAL%20Pay/ | 26 Dec 2026 |
+| brands | agrambanka | Agram banka | https://enablebanking.com/brands/HR/Agram%20Banka/ | 26 Dec 2026 |
+| brands | aib | AIB | https://enablebanking.com/brands/IE/AIB/ | 26 Dec 2026 |
+| brands | airplus | AirPlus | https://enablebanking.com/brands/SE/AirPlus/ | 26 Dec 2026 |
+| brands | airwallex | Airwallex | https://enablebanking.com/brands/SE/Airwallex/ | 26 Dec 2026 |
+| brands | aktivbank | Aktivbank | https://enablebanking.com/brands/DE/Aktivbank/ | 26 Dec 2026 |
+| brands | aliorbank | Alior Bank | https://enablebanking.com/brands/PL/Alior%20Bank/ | 26 Dec 2026 |
+| brands | alisabank | Alisa Bank | https://enablebanking.com/brands/DK/Alisa%20Bank/ | 26 Dec 2026 |
+| brands | allianz | Allianz | https://enablebanking.com/brands/BG/Allianz%20Bank%20Blugaria/ | 26 Dec 2026 |
+| brands | alphabank | Alpha Bank | https://enablebanking.com/brands/CY/Alpha%20Bank/ | 26 Dec 2026 |
+| brands | alxingbrucker | Alxing-Brucker Genossenschaftsbank | https://enablebanking.com/brands/DE/Alxing-Brucker%20Genossenschaftsbank/ | 26 Dec 2026 |
+| brands | anadibank | Anadi Bank | https://enablebanking.com/brands/AT/Anadi%20Bank/ | 26 Dec 2026 |
+| brands | andbank | Andbank | https://enablebanking.com/brands/LU/Andbank/ | 26 Dec 2026 |
+| brands | anpostmoney | An Post Money | https://enablebanking.com/brands/IE/An%20Post%20Money/ | 26 Dec 2026 |
+| brands | apothekerbank | Österreichische Ärzte- und Apothekerbank | https://enablebanking.com/brands/AT/%C3%96sterreichische%20%C3%84rzte-%20und%20Apothekerbank/ | 26 Dec 2026 |
+| brands | argenta | Argenta | https://enablebanking.com/brands/BE/Argenta/ | 26 Dec 2026 |
+| brands | arkea | Arkéa | https://enablebanking.com/brands/FR/Arkea%20Banque%20Privee/ | 26 Dec 2026 |
+| brands | arquiabanca | Arquia Banca | https://enablebanking.com/brands/ES/Arquia%20Bank/ | 26 Dec 2026 |
+| brands | artea | Artea | https://enablebanking.com/brands/LT/Artea/ | 26 Dec 2026 |
+| brands | askimogspydeberg | Askim & Spydeberg Sparebank | https://enablebanking.com/brands/NO/Askim%20og%20Spydeberg%20Sparebank/ | 26 Dec 2026 |
+| brands | atlanticoeuropa | ATLANTICO Europa | https://enablebanking.com/brands/PT/ATLANTICO%20Europa/ | 26 Dec 2026 |
+| brands | aurskogsparebank | Aurskog Sparebank | https://enablebanking.com/brands/NO/Aurskog%20Sparebank/ | 26 Dec 2026 |
+| brands | bacb | Bulgarian American Credit Bank | https://enablebanking.com/brands/BG/Bulgarian%20American%20Credit%20Bank/ | 26 Dec 2026 |
+| brands | bancaagricolapopolare | Banca Agricola Popolare di Sicilia | https://enablebanking.com/brands/IT/Banca%20Agricola%20Popolare%20di%20Sicilia/ | 26 Dec 2026 |
+| brands | bancaaidexa | Banca AideXa | https://enablebanking.com/brands/IT/Banca%20AideXa/ | 26 Dec 2026 |
+| brands | bancaakros | Banca Akros | https://enablebanking.com/brands/IT/Banca%20Akros/ | 26 Dec 2026 |
+| brands | bancaaletti | Banca Aletti | https://enablebanking.com/brands/IT/Banca%20Aletti/ | 26 Dec 2026 |
+| brands | bancacrs | Banca CRS | https://enablebanking.com/brands/IT/Banca%20Cassa%20di%20Risparmio%20di%20Savigliano/ | 26 Dec 2026 |
+| brands | bancadelfucino | Banca del Fucino | https://enablebanking.com/brands/IT/Banca%20del%20Fucino/ | 26 Dec 2026 |
+| brands | bancadelpiemonte | Banca del Piemonte | https://enablebanking.com/brands/IT/Banca%20del%20Piemonte/ | 26 Dec 2026 |
+| brands | bancadiasti | Banca di Asti | https://enablebanking.com/brands/IT/Cassa%20di%20Risparmio%20di%20Asti/ | 26 Dec 2026 |
+| brands | bancadibologna | Banca di Bologna | https://enablebanking.com/brands/IT/Banca%20di%20Bologna/ | 26 Dec 2026 |
+| brands | bancadiimola | Banca di Imola | https://enablebanking.com/brands/IT/Banca%20di%20Imola/ | 26 Dec 2026 |
+| brands | bancadipiacenza | Banca di Piacenza | https://enablebanking.com/brands/IT/Banca%20di%20Piacenza/ | 26 Dec 2026 |
+| brands | bancaetica | Banca Etica | https://enablebanking.com/brands/ES/Fiare%20Banca%20Etica/ | 26 Dec 2026 |
+| brands | bancafinnat | Banca Finnat | https://enablebanking.com/brands/IT/Banca%20Finnat%20Euramerica/ | 26 Dec 2026 |
+| brands | bancagenerali | Banca Generali | https://enablebanking.com/brands/IT/Banca%20Generali/ | 26 Dec 2026 |
+| brands | bancaifis | Banca Ifis | https://enablebanking.com/brands/IT/Banca%20Credifarma/ | 26 Dec 2026 |
+| brands | bancalombardoveneto | Credito Lombardo Veneto | https://enablebanking.com/brands/IT/Banca%20del%20Territorio%20Lombardo/ | 26 Dec 2026 |
+| brands | bancamarch | Banca March | https://enablebanking.com/brands/ES/Banca%20March/ | 26 Dec 2026 |
+| brands | bancapassadore | Banca Passadore | https://enablebanking.com/brands/IT/Banca%20Passadore/ | 26 Dec 2026 |
+| brands | bancapiu | Banca Più | https://enablebanking.com/brands/IT/Banca%20Pi%C3%B9/ | 26 Dec 2026 |
+| brands | bancaprofilo | Banca Profilo | https://enablebanking.com/brands/IT/Banca%20Profilo/ | 26 Dec 2026 |
+| brands | bancaprogetto | Banca Progetto | https://enablebanking.com/brands/IT/Banca%20Progetto/ | 26 Dec 2026 |
+| brands | bancapromos | Banca Promos | https://enablebanking.com/brands/IT/Banca%20Promos/ | 26 Dec 2026 |
+| brands | bancasantagiulia | Banca Santa Giulia | https://enablebanking.com/brands/IT/Banca%20Santa%20Giulia/ | 26 Dec 2026 |
+| brands | bancasella | Banca Sella | https://enablebanking.com/brands/IT/Banca%20Sella/ | 26 Dec 2026 |
+| brands | bancasistema | Banca Sistema | https://enablebanking.com/brands/IT/Banca%20Sistema/ | 26 Dec 2026 |
+| brands | bancastabiese | Banca Stabiese | https://enablebanking.com/brands/IT/Banca%20Stabiese/ | 26 Dec 2026 |
+| brands | bancatransilvania | Banca Transilvania | https://enablebanking.com/brands/RO/Banca%20Transilvania/ | 26 Dec 2026 |
+| brands | bancaubae | Banca UBAE | https://enablebanking.com/brands/IT/Banca%20Ubae/ | 26 Dec 2026 |
+| brands | bancavalsabbina | Banca Valsabbina | https://enablebanking.com/brands/IT/Banca%20Valsabbina/ | 26 Dec 2026 |
+| brands | bancawidiba | Banca Widiba | https://enablebanking.com/brands/IT/Banca%20Widiba/ | 26 Dec 2026 |
+| brands | bancoazzoaglio | Banco Azzoaglio | https://enablebanking.com/brands/IT/Banco%20Azzoaglio/ | 26 Dec 2026 |
+| brands | bancobni | Banco BNI Europa | https://enablebanking.com/brands/PT/Banco%20BNI%20Europa/ | 26 Dec 2026 |
+| brands | bancodesio | Banco Desio | https://enablebanking.com/brands/IT/Banco%20Desio/ | 26 Dec 2026 |
+| brands | bancodilucca | Banco di Lucca | https://enablebanking.com/brands/IT/Banco%20di%20Lucca/ | 26 Dec 2026 |
+| brands | bancodisardegna | Banco di Sardegna | https://enablebanking.com/brands/IT/Banco%20Di%20Sardegna/ | 26 Dec 2026 |
+| brands | bancomontepio | Banco Montepio | https://enablebanking.com/brands/PT/Caixa%20Econ%C3%B3mica%20Montepio%20Geral/ | 26 Dec 2026 |
+| brands | bancopichincha | Banco Pichincha | https://enablebanking.com/brands/ES/Banco%20Pichincha/ | 26 Dec 2026 |
+| brands | bancoposta | BancoPosta | https://enablebanking.com/brands/IT/BancoPosta/ | 26 Dec 2026 |
+| brands | bancosabadell | Banco Sabadell | https://enablebanking.com/brands/ES/Banco%20de%20Sabadell/ | 26 Dec 2026 |
+| brands | bank11 | Bank11 | https://enablebanking.com/brands/DE/Bank11/ | 26 Dec 2026 |
+| brands | bank1saar | Bank 1 Saar | https://enablebanking.com/brands/DE/Bank%201%20Saar/ | 26 Dec 2026 |
+| brands | bank99 | bank99 | https://enablebanking.com/brands/AT/bank99/ | 26 Dec 2026 |
+| brands | bankburgenland | Bank Burgenland | https://enablebanking.com/brands/AT/HYPO-Bank%20Burgenland/ | 26 Dec 2026 |
+| brands | bankdekremer | Bank de Kremer | https://enablebanking.com/brands/BE/Bank%20de%20Kremer/ | 26 Dec 2026 |
+| brands | bankhausbauer | Bankhaus Bauer | https://enablebanking.com/brands/DE/Bankhaus%20Bauer/ | 26 Dec 2026 |
+| brands | bankhaushafner | Bankhaus Anton Hafner | https://enablebanking.com/brands/DE/Bankhaus%20Anton%20Hafner/ | 26 Dec 2026 |
+| brands | bankhausmayer | Bankhaus E. Mayer | https://enablebanking.com/brands/DE/Bankhaus%20E.%20Mayer/ | 26 Dec 2026 |
+| brands | bankhausspangler | Bankhaus Spängler | https://enablebanking.com/brands/AT/Bankhaus%20Sp%C3%A4ngler/ | 26 Dec 2026 |
+| brands | bankhauswerhahn | Bankhaus Werhahn | https://enablebanking.com/brands/DE/Bankhaus%20Werhahn/ | 26 Dec 2026 |
+| brands | bankinter | Bankinter | https://enablebanking.com/brands/LU/Bankinter/ | 26 Dec 2026 |
+| brands | banknorwegian | Bank Norwegian | https://enablebanking.com/brands/SE/Bank%20Norwegian/ | 26 Dec 2026 |
+| brands | bankofcyprus | Bank of Cyprus | https://enablebanking.com/brands/CY/Bank%20of%20Cyprus/ | 26 Dec 2026 |
+| brands | bankofvalletta | Bank of Valletta | https://enablebanking.com/brands/MT/Bank%20Of%20Valetta/ | 26 Dec 2026 |
+| brands | bankvanbreda | Bank Van Breda | https://enablebanking.com/brands/BE/Bank%20Van%20Breda/ | 26 Dec 2026 |
+| brands | bankwinter | Bank Winter | https://enablebanking.com/brands/AT/Bank%20Winter/ | 26 Dec 2026 |
+| brands | banquechalus | Banque Chalus | https://enablebanking.com/brands/FR/Banque%20Chalus/ | 26 Dec 2026 |
+| brands | banquecph | Banque CPH | https://enablebanking.com/brands/BE/Banque%20CPH/ | 26 Dec 2026 |
+| brands | banquedeluxembourg | Banque de Luxembourg | https://enablebanking.com/brands/BE/Banque%20de%20Luxembourg/ | 26 Dec 2026 |
+| brands | banquepalatine | Banque Palatine | https://enablebanking.com/brands/FR/Banque%20Palatine/ | 26 Dec 2026 |
+| brands | banquepopulaire | Banque Populaire | https://enablebanking.com/brands/FR/Banque%20Populaire%20Banque%20de%20Savoie/ | 26 Dec 2026 |
+| brands | banquetransatlantique | Banque Transatlantique | https://enablebanking.com/brands/LU/Banque%20Transatlantique/ | 26 Dec 2026 |
+| brands | basisbank | Basisbank | https://enablebanking.com/brands/DK/Basisbank/ | 26 Dec 2026 |
+| brands | bbbank | BBBank | https://enablebanking.com/brands/DE/BBBank/ | 26 Dec 2026 |
+| brands | bbva | BBVA | https://enablebanking.com/brands/FR/BBVA/ | 26 Dec 2026 |
+| brands | bcc | BCC | https://enablebanking.com/brands/IT/Sicilbanca/ | 26 Dec 2026 |
+| brands | bdmbanca | BdM Banca | https://enablebanking.com/brands/IT/Bdm%20Banca/ | 26 Dec 2026 |
+| brands | belfius | Belfius | https://enablebanking.com/brands/BE/Belfius/ | 26 Dec 2026 |
+| brands | bensbergerbank | Bensberger Bank | https://enablebanking.com/brands/DE/Bensberger%20Bank/ | 26 Dec 2026 |
+| brands | beobank | Beobank | https://enablebanking.com/brands/BE/Beobank/ | 26 Dec 2026 |
+| brands | berenberg | Berenberg | https://enablebanking.com/brands/DE/Berenberg/ | 26 Dec 2026 |
+| brands | bergsparebank | Berg Sparebank | https://enablebanking.com/brands/NO/Berg%20Sparebank/ | 26 Dec 2026 |
+| brands | betri | Betri | https://enablebanking.com/brands/DK/Betri/ | 26 Dec 2026 |
+| brands | bibanca | Bibanca | https://enablebanking.com/brands/IT/Bibanca/ | 26 Dec 2026 |
+| brands | bibessen | Bank im Bistum Essen | https://enablebanking.com/brands/DE/Bank%20im%20Bistum%20Essen/ | 26 Dec 2026 |
+| brands | biensparebank | Bien Sparebank | https://enablebanking.com/brands/NO/Bien%20Sparebank/ | 26 Dec 2026 |
+| brands | big | Banco de Investimento Global | https://enablebanking.com/brands/ES/BiG/ | 26 Dec 2026 |
+| brands | bigbank | Bigbank | https://enablebanking.com/brands/LT/Bigbank/ | 26 Dec 2026 |
+| brands | bjugnsparebank | Bjugn Sparebank | https://enablebanking.com/brands/NO/Bjugn%20Sparebank/ | 26 Dec 2026 |
+| brands | blubanca | Blu Banca | https://enablebanking.com/brands/IT/Blu%20Banca/ | 26 Dec 2026 |
+| brands | bnbank | BN Bank | https://enablebanking.com/brands/NO/BN%20Bank/ | 26 Dec 2026 |
+| brands | bngbank | BNG Bank | https://enablebanking.com/brands/NL/BNG%20Bank/ | 26 Dec 2026 |
+| brands | bnpparibas | BNP Paribas | https://enablebanking.com/brands/AT/BNP%20Paribas%20CIB/ | 26 Dec 2026 |
+| brands | bpg | Banco Português de Gestão | https://enablebanking.com/brands/PT/BPG/ | 26 Dec 2026 |
+| brands | bpi | BPI | https://enablebanking.com/brands/PT/BPI/ | 26 Dec 2026 |
+| brands | bppb | Banca Popolare di Puglia e Basilicata | https://enablebanking.com/brands/IT/Banca%20Popolare%20di%20Puglia%20e%20Basilicata/ | 26 Dec 2026 |
+| brands | bremerlandesbank | Bremer Landesbank | https://enablebanking.com/brands/DE/Bremer%20LB/ | 26 Dec 2026 |
+| brands | broagersparekasse | Broager Sparekasse | https://enablebanking.com/brands/DK/Borbjerg%20Sparekasse/ | 26 Dec 2026 |
+| brands | btv | BTV Vier Länder Bank | https://enablebanking.com/brands/AT/BTV/ | 26 Dec 2026 |
+| brands | buddybank | buddybank | https://enablebanking.com/brands/IT/Buddy%20Bank/ | 26 Dec 2026 |
+| brands | buffettifinance | Buffetti Finance | https://enablebanking.com/brands/IT/Buffetti%20Finance/ | 26 Dec 2026 |
+| brands | bulderbank | Bulder Bank | https://enablebanking.com/brands/NO/Bulder/ | 26 Dec 2026 |
+| brands | bulgariandevelopmentbank | Bulgarian Development Bank | https://enablebanking.com/brands/BG/Bulgarian%20Development%20Bank/ | 26 Dec 2026 |
+| brands | bundesbank | Deutsche Bundesbank | https://enablebanking.com/brands/DE/Bundesbank/ | 26 Dec 2026 |
+| brands | c24 | C24 | https://enablebanking.com/brands/DE/C24/ | 26 Dec 2026 |
+| brands | caissedepargne | Caisse d'Epargne | https://enablebanking.com/brands/FR/Caisse%20d%27Epargne%20Aquitaine%20Poitou-Charentes/ | 26 Dec 2026 |
+| brands | caixabenicarlo | Caixa Benicarló | https://enablebanking.com/brands/ES/Caixa%20Benicarl%C3%B3/ | 26 Dec 2026 |
+| brands | caixageraldedepositos | Caixa Geral de Depósitos | https://enablebanking.com/brands/PT/Caixa%20Geral%20de%20Dep%C3%B3sitos/ | 26 Dec 2026 |
+| brands | caixaguissona | CaixaGuissona | https://enablebanking.com/brands/ES/Caixa%20Guissona/ | 26 Dec 2026 |
+| brands | caixalavall | Caixa Rural La Vall | https://enablebanking.com/brands/ES/Caixa%20Rural%20La%20Vall/ | 26 Dec 2026 |
+| brands | caixalmassora | Caixalmassora | https://enablebanking.com/brands/ES/Caixalmassora/ | 26 Dec 2026 |
+| brands | caixapopular | Caixa Popular | https://enablebanking.com/brands/ES/Caixa%20Popular/ | 26 Dec 2026 |
+| brands | caixarurallescoves | Caixa Rural les Coves | https://enablebanking.com/brands/ES/Caixa%20Rural%20les%20Coves/ | 26 Dec 2026 |
+| brands | caixavinaros | Caixa Vinaròs | https://enablebanking.com/brands/ES/Caixa%20Vinar%C3%B2s/ | 26 Dec 2026 |
+| brands | cajamar | Grupo Cajamar | https://enablebanking.com/brands/ES/Caixapetrer/ | 26 Dec 2026 |
+| brands | cajarural | Caja Rural | https://enablebanking.com/brands/ES/Banco%20Cooperativo%20Espa%C3%B1ol/ | 26 Dec 2026 |
+| brands | cajaruralcentral | Caja Rural Central | https://enablebanking.com/brands/ES/Caja%20Rural%20Central%20en%20Orihuela/ | 26 Dec 2026 |
+| brands | cajasiete | Cajasiete | https://enablebanking.com/brands/ES/Cajasieste/ | 26 Dec 2026 |
+| brands | cajaviva | Cajaviva | https://enablebanking.com/brands/ES/Caja%20Viva/ | 26 Dec 2026 |
+| brands | carifermo | Carifermo | https://enablebanking.com/brands/IT/Cassa%20di%20Risparmio%20di%20Fermo/ | 26 Dec 2026 |
+| brands | cassacentrale | Cassa Centrale | https://enablebanking.com/brands/IT/Cassa%20Rurale%20Val%20di%20Sole/ | 26 Dec 2026 |
+| brands | cassadiravenna | La Cassa di Ravenna | https://enablebanking.com/brands/IT/Cassa%20di%20Ravenna/ | 26 Dec 2026 |
+| brands | cassalombarda | Cassa Lombarda | https://enablebanking.com/brands/IT/Cassa%20Lombarda/ | 26 Dec 2026 |
+| brands | castellbank | Fürstlich Castell'sche Bank | https://enablebanking.com/brands/DE/F%C3%BCrstlich%20Castell%27sche%20Bank%20Credit-Casse/ | 26 Dec 2026 |
+| brands | cbc | CBC | https://enablebanking.com/brands/BE/CBC/ | 26 Dec 2026 |
+| brands | cbnk | CBNK | https://enablebanking.com/brands/ES/CBNK/ | 26 Dec 2026 |
+| brands | ccamcadaval | Caixa de Crédito Agrícola | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Leiria/ | 26 Dec 2026 |
+| brands | ccamleiria | Caixa de Crédito Agrícola de Leiria | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20Mutuo%20de%20Bombarral/ | 26 Dec 2026 |
+| brands | ccamlourinha | Caixa de Crédito Agrícola | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Mafra/ | 26 Dec 2026 |
+| brands | ccamtorresvedras | Caixa de Crédito Agrícola de Torres Vedras | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Torres%20Vedras/ | 26 Dec 2026 |
+| brands | ccbank | Central Cooperative Bank | https://enablebanking.com/brands/BG/Central%20Cooperative%20Bank/ | 26 Dec 2026 |
+| brands | ccf | CCF | https://enablebanking.com/brands/FR/Cr%C3%A9dit%20Commercial%20de%20France/ | 26 Dec 2026 |
+| brands | cecabank | Cecabank | https://enablebanking.com/brands/ES/ceca%20bank/ | 26 Dec 2026 |
+| brands | cemah | CEMAH | https://enablebanking.com/brands/PT/Caixa%20Econ%C3%B3mica%20da%20Miseric%C3%B3rdia%20de%20Angra%20do%20Hero%C3%ADsmo/ | 26 Dec 2026 |
+| brands | cetelem | Cetelem | https://enablebanking.com/brands/ES/Banco%20Cetelem/ | 26 Dec 2026 |
+| brands | chaabibank | Chaabi Bank | https://enablebanking.com/brands/IT/Banque%20Chaabi%20du%20Maroc/ | 26 Dec 2026 |
+| brands | cherrybank | Cherry Bank | https://enablebanking.com/brands/IT/Cherry%20Bank/ | 26 Dec 2026 |
+| brands | circlek | Circle K | https://enablebanking.com/brands/SE/Circle%20K%20EXTRA%20Mastercard/ | 26 Dec 2026 |
+| brands | civibank | CiviBank | https://enablebanking.com/brands/IT/Civibank/ | 26 Dec 2026 |
+| brands | cofidis | Cofidis | https://enablebanking.com/brands/PT/Cofidis/ | 26 Dec 2026 |
+| brands | colonya | Colonya Caixa Pollença | https://enablebanking.com/brands/ES/Colonya/ | 26 Dec 2026 |
+| brands | comdirect | comdirect | https://enablebanking.com/brands/DE/Comdirect/ | 26 Dec 2026 |
+| brands | connectpay | ConnectPay | https://enablebanking.com/brands/LT/ConnectPay/ | 26 Dec 2026 |
+| brands | coopbank | Coop Bank | https://enablebanking.com/brands/DK/Coop%20Bank/ | 26 Dec 2026 |
+| brands | creand | Creand | https://enablebanking.com/brands/LU/Banque%20de%20Patrimoines%20Priv%C3%A9s/ | 26 Dec 2026 |
+| brands | creatis | Creatis | https://enablebanking.com/brands/FR/Creatis/ | 26 Dec 2026 |
+| brands | crediabank | CrediaBank | https://enablebanking.com/brands/GR/Credia%20Bank/ | 26 Dec 2026 |
+| brands | creditcooperatif | Crédit Coopératif | https://enablebanking.com/brands/FR/Cr%C3%A9dit%20Coop%C3%A9ratif/ | 26 Dec 2026 |
+| brands | creditmunicipal | Crédit Municipal | https://enablebanking.com/brands/FR/Cr%C3%A9dit%20Municipal/ | 26 Dec 2026 |
+| brands | creditoagricola | Crédito Agrícola | https://enablebanking.com/brands/PT/Cr%C3%A9dito%20Agr%C3%ADcola/ | 26 Dec 2026 |
+| brands | creditoattivo | Banca Credito Attivo | https://enablebanking.com/brands/IT/Banca%20Credito%20Attivo/ | 26 Dec 2026 |
+| brands | creditopopolare | Banca di Credito Popolare | https://enablebanking.com/brands/IT/Banca%20di%20Credito%20Popolare/ | 26 Dec 2026 |
+| brands | creditosportivo | Istituto per il Credito Sportivo | https://enablebanking.com/brands/IT/Istituto%20per%20il%20Credito%20Sportivo%20e%20Culturale/ | 26 Dec 2026 |
+| brands | crelan | Crelan | https://enablebanking.com/brands/BE/Crelan/ | 26 Dec 2026 |
+| brands | crfossano | Cassa di Risparmio di Fossano | https://enablebanking.com/brands/IT/Cassa%20di%20Risparmio%20di%20Fossano/ | 26 Dec 2026 |
+| brands | croatiabanka | Croatia banka | https://enablebanking.com/brands/HR/Croatia%20Banka/ | 26 Dec 2026 |
+| brands | cronbank | Cronbank | https://enablebanking.com/brands/DE/Cronbank/ | 26 Dec 2026 |
+| brands | crorvieto | Cassa di Risparmio di Orvieto | https://enablebanking.com/brands/IT/Cassa%20di%20risparmio%20di%20Orvieto/ | 26 Dec 2026 |
+| brands | crvolterra | Cassa di Risparmio di Volterra | https://enablebanking.com/brands/IT/Cassa%20di%20Risparmio%20di%20Volterra/ | 26 Dec 2026 |
+| brands | csrbancaditalia | Cassa di Sovvenzioni e Risparmio | https://enablebanking.com/brands/IT/Cassa%20di%20Sovvenzioni%20e%20Risparmio/ | 26 Dec 2026 |
+| brands | culturabank | Cultura Bank | https://enablebanking.com/brands/NO/Cultura/ | 26 Dec 2026 |
+| brands | cvwprivatbank | CVW-Privatbank | https://enablebanking.com/brands/DE/CVW-Privatbank/ | 26 Dec 2026 |
+| brands | dbsbank | DBS Bank | https://enablebanking.com/brands/SI/DBS%20Bank/ | 26 Dec 2026 |
+| brands | dcommercebank | D Commerce Bank | https://enablebanking.com/brands/BG/D%20Commerce%20Bank/ | 26 Dec 2026 |
+| brands | denlillebikube | Den lille Bikube | https://enablebanking.com/brands/DK/Den%20Lille%20Bikube/ | 26 Dec 2026 |
+| brands | djurslandsbank | Djurslands Bank | https://enablebanking.com/brands/DK/Djurslands%20Bank/ | 26 Dec 2026 |
+| brands | dkb | DKB | https://enablebanking.com/brands/DE/DKB/ | 26 Dec 2026 |
+| brands | dkm | DKM Darlehnskasse Münster | https://enablebanking.com/brands/DE/DKM%20Darlehnskasse%20M%C3%BCnster/ | 26 Dec 2026 |
+| brands | dolomitenbank | Dolomitenbank | https://enablebanking.com/brands/AT/Dolomiten%20Bank/ | 26 Dec 2026 |
+| brands | donnerreuschel | Donner & Reuschel | https://enablebanking.com/brands/DE/Donner%20%26%20Reuschel/ | 26 Dec 2026 |
+| brands | dragsholmsparekasse | Dragsholm Sparekasse | https://enablebanking.com/brands/DK/Dragsholm%20Sparekasse/ | 26 Dec 2026 |
+| brands | drangedalsparebank | Drangedal Sparebank | https://enablebanking.com/brands/NO/Drangedal%20Sparebank/ | 26 Dec 2026 |
+| brands | ebs | EBS | https://enablebanking.com/brands/IE/EBS/ | 26 Dec 2026 |
+| brands | edekabank | Edekabank | https://enablebanking.com/brands/DE/Edekabank/ | 26 Dec 2026 |
+| brands | eika | Eika | https://enablebanking.com/brands/NO/Eika%20Digitalbank/ | 26 Dec 2026 |
+| brands | ekobanken | Ekobanken | https://enablebanking.com/brands/SE/Ekobanken%20Medlemsbank/ | 26 Dec 2026 |
+| brands | ellwangergeiger | Bankhaus Ellwanger & Geiger | https://enablebanking.com/brands/DE/Bankhaus%20Ellwanger%20%26%20Geiger/ | 26 Dec 2026 |
+| brands | epirusbank | Epirus Bank | https://enablebanking.com/brands/GR/Epirus%20Bank/ | 26 Dec 2026 |
+| brands | ersel | Ersel | https://enablebanking.com/brands/IT/Ersel/ | 26 Dec 2026 |
+| brands | esso | Esso | https://enablebanking.com/brands/NO/Esso%20Mastercard/ | 26 Dec 2026 |
+| brands | ethikbank | EthikBank | https://enablebanking.com/brands/DE/EthikBank/ | 26 Dec 2026 |
+| brands | etnedalsparebank | Etnedal Sparebank | https://enablebanking.com/brands/NO/Etnedal%20Sparebank/ | 26 Dec 2026 |
+| brands | eurobank | Eurobank | https://enablebanking.com/brands/CY/EurobankCY/ | 26 Dec 2026 |
+| brands | eurocajarural | Eurocaja Rural | https://enablebanking.com/brands/ES/Eurocaja%20Rural/ | 26 Dec 2026 |
+| brands | eurocard | Eurocard | https://enablebanking.com/brands/SE/Eurocard/ | 26 Dec 2026 |
+| brands | euromobiliare | Banca Euromobiliare | https://enablebanking.com/brands/IT/Banca%20Euromobiliare/ | 26 Dec 2026 |
+| brands | europabank | Europabank | https://enablebanking.com/brands/BE/Europabank/ | 26 Dec 2026 |
+| brands | evangelischebank | Evangelische Bank | https://enablebanking.com/brands/DE/Evangelische%20Bank/ | 26 Dec 2026 |
+| brands | evenordbank | evenord-bank | https://enablebanking.com/brands/DE/Evenord-Bank/ | 26 Dec 2026 |
+| brands | evjeoghornnes | Evje og Hornnes Sparebank | https://enablebanking.com/brands/NO/Evje%20og%20Hornnes%20Sparebank/ | 26 Dec 2026 |
+| brands | eximbancaromaneasca | Exim Banca Românească | https://enablebanking.com/brands/RO/Exim%20Banca%20Rom%C3%A2neasc%C4%83/ | 26 Dec 2026 |
+| brands | extrabanca | Extrabanca | https://enablebanking.com/brands/IT/Extrabanca/ | 26 Dec 2026 |
+| brands | facitbank | Facit Bank | https://enablebanking.com/brands/SE/Facit%20Bank/ | 26 Dec 2026 |
+| brands | faelleskassen | Fælleskassen | https://enablebanking.com/brands/DK/Andelskassen%20F%C3%A6lleskassen/ | 26 Dec 2026 |
+| brands | fanasparebank | Fana Sparebank | https://enablebanking.com/brands/NO/Fana%20Sparebank/ | 26 Dec 2026 |
+| brands | fanosparekasse | Fanø Sparekasse | https://enablebanking.com/brands/DK/Fan%C3%B8%20Sparekasse/ | 26 Dec 2026 |
+| brands | fasterandelskasse | Faster Andelskasse | https://enablebanking.com/brands/DK/Faster%20Andelskasse/ | 26 Dec 2026 |
+| brands | ferratumbank | Ferratum Bank | https://enablebanking.com/brands/EE/Ferratum%20Bank/ | 26 Dec 2026 |
+| brands | findomestic | Findomestic | https://enablebanking.com/brands/IT/Findomestic/ | 26 Dec 2026 |
+| brands | finnairplus | Finnair Plus | https://enablebanking.com/brands/SE/Finnair%20Plus%20Mastercard/ | 26 Dec 2026 |
+| brands | finom | Finom | https://enablebanking.com/brands/SK/Finom/ | 26 Dec 2026 |
+| brands | flekkefjordsparebank | Flekkefjord Sparebank | https://enablebanking.com/brands/NO/Flekkefjord%20Sparebank/ | 26 Dec 2026 |
+| brands | flessabank | Flessabank | https://enablebanking.com/brands/DE/Bankhaus%20Max%20Flessa/ | 26 Dec 2026 |
+| brands | folkesparekassen | Folkesparekassen | https://enablebanking.com/brands/DK/Folkesparekassen/ | 26 Dec 2026 |
+| brands | forbrugsforeningen | Forbrugsforeningen | https://enablebanking.com/brands/DK/Forbrugsforeningen/ | 26 Dec 2026 |
+| brands | forex | Forex | https://enablebanking.com/brands/SE/Forex%20Mastercard/ | 26 Dec 2026 |
+| brands | foroyabanki | Føroya Banki | https://enablebanking.com/brands/DK/F%C3%B8roya%20Banki/ | 26 Dec 2026 |
+| brands | frankfurterbankgesellschaft | Frankfurter Bankgesellschaft | https://enablebanking.com/brands/DE/Frankfurter%20Bankgesellschaft/ | 26 Dec 2026 |
+| brands | frorupandelskasse | Frørup Andelskasse | https://enablebanking.com/brands/DK/Fr%C3%B8rup%20Andelskasse/ | 26 Dec 2026 |
+| brands | froslevmollerup | Frøslev-Mollerup Sparekasse | https://enablebanking.com/brands/DK/Fr%C3%B8slev-Mollerup%20Sparekasse/ | 26 Dec 2026 |
+| brands | fuggerprivatbank | Fürst Fugger Privatbank | https://enablebanking.com/brands/DE/F%C3%BCrst%20Fugger%20Privatbank/ | 26 Dec 2026 |
+| brands | fynskebank | Fynske Bank | https://enablebanking.com/brands/DK/Fynske%20Bank/ | 26 Dec 2026 |
+| brands | fyrst | FYRST | https://enablebanking.com/brands/DE/FYRST/ | 26 Dec 2026 |
+| brands | gablersaliter | Gabler-Saliter Bank | https://enablebanking.com/brands/DE/Gabler-Saliter%20Bankgesch%C3%A4ft/ | 26 Dec 2026 |
+| brands | gebrmartin | Bankhaus Gebr. Martin | https://enablebanking.com/brands/DE/Bankhaus%20Gebr.%20Martin/ | 26 Dec 2026 |
+| brands | generalibank | Generali Bank | https://enablebanking.com/brands/AT/Generali%20Bank/ | 26 Dec 2026 |
+| brands | gildeskalsparebank | Gildeskål Sparebank | https://enablebanking.com/brands/NO/Gildesk%C3%A5l%20Sparebank/ | 26 Dec 2026 |
+| brands | globecard | GlobeCard | https://enablebanking.com/brands/NO/GlobeCard%20Mastercard/ | 26 Dec 2026 |
+| brands | glsbank | GLS Bank | https://enablebanking.com/brands/DE/GLS%20Gemeinschaftsbank/ | 26 Dec 2026 |
+| brands | gorenjskabanka | Gorenjska banka | https://enablebanking.com/brands/SI/Gorenjska%20banka/ | 26 Dec 2026 |
+| brands | granitbank | Gránit Bank | https://enablebanking.com/brands/HU/Gr%C3%A1nit%20Bank/ | 26 Dec 2026 |
+| brands | grenkebank | GRENKE Bank | https://enablebanking.com/brands/DE/GRENKE%20BANK/ | 26 Dec 2026 |
+| brands | grongsparebank | Grong Sparebank | https://enablebanking.com/brands/NO/Grong%20Sparebank/ | 26 Dec 2026 |
+| brands | gronlandsbanken | GrønlandsBANKEN | https://enablebanking.com/brands/DK/Gr%C3%B8nlandsBANKEN/ | 26 Dec 2026 |
+| brands | gruesparebank | Grue Sparebank | https://enablebanking.com/brands/NO/Grue%20Sparebank/ | 26 Dec 2026 |
+| brands | guberbanca | Guber Banca | https://enablebanking.com/brands/IT/Guber%20Banca/ | 26 Dec 2026 |
+| brands | haltdalensparebank | Haltdalen Sparebank | https://enablebanking.com/brands/NO/Haltdalen%20Sparebank/ | 26 Dec 2026 |
+| brands | haugesundsparebank | Haugesund Sparebank | https://enablebanking.com/brands/NO/Haugesund%20Sparebank/ | 26 Dec 2026 |
+| brands | hausbank | Hausbank | https://enablebanking.com/brands/DE/Hausbank%20M%C3%BCnchen/ | 26 Dec 2026 |
+| brands | hegrasparebank | Hegra Sparebank | https://enablebanking.com/brands/NO/Hegra%20Sparebank/ | 26 Dec 2026 |
+| brands | hoernerbank | Hoerner Bank | https://enablebanking.com/brands/DE/Hoerner%20Bank/ | 26 Dec 2026 |
+| brands | holandogsetskog | Høland og Setskog Sparebank | https://enablebanking.com/brands/NO/H%C3%B8land%20og%20Setskog%20Sparebank/ | 26 Dec 2026 |
+| brands | holvi | Holvi | https://enablebanking.com/brands/DE/Holvi/ | 26 Dec 2026 |
+| brands | hpb | HPB | https://enablebanking.com/brands/HR/HPB/ | 26 Dec 2026 |
+| brands | hvidbjergbank | Hvidbjerg Bank | https://enablebanking.com/brands/DK/Hvidbjerg%20Bank/ | 26 Dec 2026 |
+| brands | hype | Hype | https://enablebanking.com/brands/IT/HYPE/ | 26 Dec 2026 |
+| brands | hypoooe | HYPO Oberösterreich | https://enablebanking.com/brands/AT/HYPO%20OOE | 26 Dec 2026 |
+| brands | hypotirol | Hypo Tirol | https://enablebanking.com/brands/IT/Hypo%20Tirol%20Bank/ | 26 Dec 2026 |
+| brands | hypovorarlberg | Hypo Vorarlberg | https://enablebanking.com/brands/AT/Hypo%20Vorarlberg/ | 26 Dec 2026 |
+| brands | ibanfirst | iBanFirst | https://enablebanking.com/brands/BE/iBanFirst/ | 26 Dec 2026 |
+| brands | ibankbg | iBank | https://enablebanking.com/brands/BG/ibank/ | 26 Dec 2026 |
+| brands | ibbodensee | Internationales Bankhaus Bodensee | https://enablebanking.com/brands/DE/Internationales%20Bankhaus%20Bodensee/ | 26 Dec 2026 |
+| brands | iblbanca | IBL Banca | https://enablebanking.com/brands/IT/IBL%20Banca/ | 26 Dec 2026 |
+| brands | ibm | IBM | https://enablebanking.com/brands/DE/IBM%20Deutschland%20Kreditbank/ | 26 Dec 2026 |
+| brands | icabanken | ICA Banken | https://enablebanking.com/brands/SE/ICA%20Banken/ | 26 Dec 2026 |
+| brands | iconto | iConto | https://enablebanking.com/brands/IT/IConto/ | 26 Dec 2026 |
+| brands | igeadigitalbank | Igea Digital Bank | https://enablebanking.com/brands/IT/Igea%20Digital%20Bank/ | 26 Dec 2026 |
+| brands | ikanobank | Ikano Bank | https://enablebanking.com/brands/DE/Ikano%20Bank/ | 26 Dec 2026 |
+| brands | illimity | illimity | https://enablebanking.com/brands/IT/illimity%20Bank/ | 26 Dec 2026 |
+| brands | imagin | imagin | https://enablebanking.com/brands/ES/imagin/ | 26 Dec 2026 |
+| brands | imprebanca | Imprebanca | https://enablebanking.com/brands/IT/Imprebanca/ | 26 Dec 2026 |
+| brands | indo | Indó | https://enablebanking.com/brands/IS/Indo/ | 26 Dec 2026 |
+| brands | ingo | INGO | https://enablebanking.com/brands/SE/INGO%20Mastercard/ | 26 Dec 2026 |
+| brands | intesasanpaolo | Intesa Sanpaolo | https://enablebanking.com/brands/BE/Intesa%20Sanpaolo%20Wealth%20Management/ | 26 Dec 2026 |
+| brands | inversis | Inversis | https://enablebanking.com/brands/ES/Banco%20Inversis/ | 26 Dec 2026 |
+| brands | isbank | İşbank | https://enablebanking.com/brands/DE/Isbank/ | 26 Dec 2026 |
+| brands | isybank | isybank | https://enablebanking.com/brands/IT/Isybank/ | 26 Dec 2026 |
+| brands | jaerensparebank | Jæren Sparebank | https://enablebanking.com/brands/NO/J%C3%A6ren%20Sparebank/ | 26 Dec 2026 |
+| brands | jakmedlemsbank | JAK Medlemsbank | https://enablebanking.com/brands/SE/JAK%20Medlemsbank/ | 26 Dec 2026 |
+| brands | jbf | Jbf | https://enablebanking.com/brands/NO/Jbf/ | 26 Dec 2026 |
+| brands | jsafrasarasin | J. Safra Sarasin | https://enablebanking.com/brands/LU/Banque%20J.%20Safra%20Sarasin/ | 26 Dec 2026 |
+| brands | jtdirektbank | J&T Direktbank | https://enablebanking.com/brands/DE/J%26T%20Direktbank/ | 26 Dec 2026 |
+| brands | juliusbaer | Julius Bär | https://enablebanking.com/brands/LU/Julius%20Baer/ | 26 Dec 2026 |
+| brands | juni | Juni | https://enablebanking.com/brands/SK/Juni/ | 26 Dec 2026 |
+| brands | jutlanderbank | Jutlander Bank | https://enablebanking.com/brands/DK/Jutlander%20Bank/ | 26 Dec 2026 |
+| brands | jyskebank | Jyske Bank | https://enablebanking.com/brands/DK/Jyske%20Mastercard/ | 26 Dec 2026 |
+| brands | kdbank | KD-Bank | https://enablebanking.com/brands/DE/Bank%20f%C3%BCr%20Kirche%20und%20Diakonie%20-%20KD-Bank/ | 26 Dec 2026 |
+| brands | keytradebank | Keytrade Bank | https://enablebanking.com/brands/BE/Keytrade%20Bank/ | 26 Dec 2026 |
+| brands | khbank | K&H | https://enablebanking.com/brands/HU/K%26H/ | 26 Dec 2026 |
+| brands | klpbanken | KLP Banken | https://enablebanking.com/brands/NO/KLP%20Banken/ | 26 Dec 2026 |
+| brands | kontist | Kontist | https://enablebanking.com/brands/DE/Kontist/ | 26 Dec 2026 |
+| brands | kreditbanken | Kreditbanken | https://enablebanking.com/brands/DK/Kreditbanken/ | 26 Dec 2026 |
+| brands | kurhessischelandbank | Kurhessische Landbank | https://enablebanking.com/brands/DE/Kurhessische%20Landbank/ | 26 Dec 2026 |
+| brands | kutxabank | Kutxabank | https://enablebanking.com/brands/ES/Kutxabank/ | 26 Dec 2026 |
+| brands | kvika | Kvika | https://enablebanking.com/brands/IS/Kvika/ | 26 Dec 2026 |
+| brands | kvinesdalsparebank | Kvinesdal Sparebank | https://enablebanking.com/brands/NO/Kvinesdal%20Sparebank/ | 26 Dec 2026 |
+| brands | labanquepostale | La Banque Postale | https://enablebanking.com/brands/FR/La%20Banque%20Postale/ | 26 Dec 2026 |
+| brands | laboralkutxa | Laboral Kutxa | https://enablebanking.com/brands/ES/Laboral%20Kutxa/ | 26 Dec 2026 |
+| brands | laegernesbank | Lægernes Bank | https://enablebanking.com/brands/DK/L%C3%A6gernes%20Bank/ | 26 Dec 2026 |
+| brands | landkreditt | Landkreditt Bank | https://enablebanking.com/brands/NO/Landkreditt%20Bank/ | 26 Dec 2026 |
+| brands | lanogspar | Lån & Spar Bank | https://enablebanking.com/brands/DK/L%C3%A5n%20%26%20Spar%20Bank/ | 26 Dec 2026 |
+| brands | lazard | Lazard | https://enablebanking.com/brands/FR/Lazard%20Fr%C3%A8res%20Banque/ | 26 Dec 2026 |
+| brands | lbbw | LBBW | https://enablebanking.com/brands/DE/Landesbank%20Baden-W%C3%BCrttemberg/ | 26 Dec 2026 |
+| brands | lcl | LCL | https://enablebanking.com/brands/FR/LCL/ | 26 Dec 2026 |
+| brands | levobank | levoBank | https://enablebanking.com/brands/DE/levoBank/ | 26 Dec 2026 |
+| brands | lexware | Lexware | https://enablebanking.com/brands/DE/Haufe-Lexware/ | 26 Dec 2026 |
+| brands | librabank | Libra Internet Bank | https://enablebanking.com/brands/RO/Libra%20Internet%20Bank/ | 26 Dec 2026 |
+| brands | ligabank | LIGA Bank | https://enablebanking.com/brands/DE/LIGA%20Bank/ | 26 Dec 2026 |
+| brands | lillesandssparebank | Lillesands Sparebank | https://enablebanking.com/brands/NO/Lillesands%20Sparebank/ | 26 Dec 2026 |
+| brands | lillestrombanken | LillestrømBanken | https://enablebanking.com/brands/NO/Lillestr%C3%B8m%20Sparebank/ | 26 Dec 2026 |
+| brands | lispay | LisPay | https://enablebanking.com/brands/IT/LIS%20Pay/ | 26 Dec 2026 |
+| brands | lku | LKU | https://enablebanking.com/brands/LT/LKU/ | 26 Dec 2026 |
+| brands | lollandsbank | Lollands Bank | https://enablebanking.com/brands/DK/Lollands%20Bank/ | 26 Dec 2026 |
+| brands | lomervarde | LO Mervärde | https://enablebanking.com/brands/SE/LO%20Merv%C3%A4rde%20Mastercard/ | 26 Dec 2026 |
+| brands | lon | LON | https://enablebanking.com/brands/SI/LON/ | 26 Dec 2026 |
+| brands | louvrebanqueprivee | Louvre Banque Privée | https://enablebanking.com/brands/FR/Louvre%20Banque%20Priv%C3%A9e/ | 26 Dec 2026 |
+| brands | luminor | Luminor | https://enablebanking.com/brands/LT/Luminor/ | 26 Dec 2026 |
+| brands | lustersparebank | Luster Sparebank | https://enablebanking.com/brands/NO/Luster%20Sparebank/ | 26 Dec 2026 |
+| brands | magnetbank | MagNet Bank | https://enablebanking.com/brands/HU/MagNet%20Bank/ | 26 Dec 2026 |
+| brands | magnetiqbank | Magnetiq Bank | https://enablebanking.com/brands/LV/Magnetiq%20Bank/ | 26 Dec 2026 |
+| brands | majbank | Maj Bank | https://enablebanking.com/brands/DK/Maj%20Bank/ | 26 Dec 2026 |
+| brands | manobank | mano.bank | https://enablebanking.com/brands/LT/Mano%20Bank/ | 26 Dec 2026 |
+| brands | marcardstein | Marcard, Stein & Co | https://enablebanking.com/brands/DE/Marcard%2C%20Stein%20%26%20Co%20Bankiers/ | 26 Dec 2026 |
+| brands | marchfelderbank | Marchfelder Bank | https://enablebanking.com/brands/AT/Marchfelder%20Bank/ | 26 Dec 2026 |
+| brands | marginalenbank | Marginalen Bank | https://enablebanking.com/brands/SE/Marginalen%20Bank/ | 26 Dec 2026 |
+| brands | maritimemerchantbank | Maritime & Merchant Bank | https://enablebanking.com/brands/NO/Maritime%20og%20Merchant%20Bank/ | 26 Dec 2026 |
+| brands | markerogeidsberg | Marker og Eidsberg Sparebank | https://enablebanking.com/brands/NO/Marker%20og%20Eidsberg%20Sparebank/ | 26 Dec 2026 |
+| brands | mbank | mBank | https://enablebanking.com/brands/SK/mBank/ | 26 Dec 2026 |
+| brands | mediobanca | Mediobanca | https://enablebanking.com/brands/IT/Mediobanca%20Premier/ | 26 Dec 2026 |
+| brands | mediocreditotrentino | Mediocredito Trentino Alto Adige | https://enablebanking.com/brands/IT/Mediocredito%20Trentino%20Alto%20Adige/ | 26 Dec 2026 |
+| brands | melhusbanken | Melhusbanken | https://enablebanking.com/brands/NO/Melhus%20Sparebank/ | 26 Dec 2026 |
+| brands | merckfinck | Merck Finck | https://enablebanking.com/brands/DE/Merck%20Finck/ | 26 Dec 2026 |
+| brands | merkurandelskasse | Merkur Andelskasse | https://enablebanking.com/brands/DK/Merkur%20Andelskasse/ | 26 Dec 2026 |
+| brands | merkurprivatbank | Merkur Privatbank | https://enablebanking.com/brands/DE/MERKUR%20PRIVATBANK/ | 26 Dec 2026 |
+| brands | milleis | Milleis Banque | https://enablebanking.com/brands/FR/Milleis%20Banque/ | 26 Dec 2026 |
+| brands | mkbmittelstand | MKB Mittelstandskreditbank | https://enablebanking.com/brands/DE/MKB%20Mittelstandskreditbank/ | 26 Dec 2026 |
+| brands | mlp | MLP | https://enablebanking.com/brands/DE/MLP%20Finanzdienstleistungen/ | 26 Dec 2026 |
+| brands | mmwarburg | M.M.Warburg & CO | https://enablebanking.com/brands/DE/M.M.%20Warburg%20%26%20CO/ | 26 Dec 2026 |
+| brands | monabanq | Monabanq | https://enablebanking.com/brands/FR/Monabanq/ | 26 Dec 2026 |
+| brands | moneynet | Moneynet | https://enablebanking.com/brands/IT/Moneynet/ | 26 Dec 2026 |
+| brands | monsbank | Møns Bank | https://enablebanking.com/brands/DK/M%C3%B8ns%20Bank/ | 26 Dec 2026 |
+| brands | mooney | Mooney | https://enablebanking.com/brands/IT/Mooney/ | 26 Dec 2026 |
+| brands | morabanc | MoraBanc | https://enablebanking.com/brands/ES/MoraBanc/ | 26 Dec 2026 |
+| brands | moregolf | MoreGolf Mastercard | https://enablebanking.com/brands/SE/Moregolf%20Mastercard/ | 26 Dec 2026 |
+| brands | morrowbank | Morrow Bank | https://enablebanking.com/brands/NO/Morrow%20Bank/ | 26 Dec 2026 |
+| brands | mufg | MUFG | https://enablebanking.com/brands/DE/MUFG%20Bank/ | 26 Dec 2026 |
+| brands | mybank | MyBank | https://enablebanking.com/brands/NO/MyBank/ | 26 Dec 2026 |
+| brands | myinvestor | MyInvestor | https://enablebanking.com/brands/ES/MyInvestor%20Banco/ | 26 Dec 2026 |
+| brands | naeringsbanken | Næringsbanken | https://enablebanking.com/brands/NO/N%C3%A6ringsbanken/ | 26 Dec 2026 |
+| brands | nagelmackers | Nagelmackers | https://enablebanking.com/brands/BE/Nagelmackers/ | 26 Dec 2026 |
+| brands | nationalbank | National-Bank | https://enablebanking.com/brands/DE/National-Bank/ | 26 Dec 2026 |
+| brands | nationalenederlanden | Nationale-Nederlanden | https://enablebanking.com/brands/NL/NN%20Bank/ | 26 Dec 2026 |
+| brands | nestbank | Nest Bank | https://enablebanking.com/brands/PL/Nest%20Bank/ | 26 Dec 2026 |
+| brands | nexentbank | Nexent Bank | https://enablebanking.com/brands/NL/Nexent%20Bank/ | 26 Dec 2026 |
+| brands | nexi | Nexi | https://enablebanking.com/brands/IT/Nexi/ | 26 Dec 2026 |
+| brands | nidarossparebank | Nidaros Sparebank | https://enablebanking.com/brands/NO/Nidaros%20Sparebank/ | 26 Dec 2026 |
+| brands | nk | NK Nyckeln | https://enablebanking.com/brands/SE/NK%20Nyckeln%20Mastercard/ | 26 Dec 2026 |
+| brands | nordiccorporatebank | Nordic Corporate Bank | https://enablebanking.com/brands/NO/Nordic%20Corporate%20Bank/ | 26 Dec 2026 |
+| brands | nordlb | NORD/LB | https://enablebanking.com/brands/DE/NORD/LB/ | 26 Dec 2026 |
+| brands | nordoyarsparikassi | Norðoya Sparikassi | https://enablebanking.com/brands/DK/Nordoyar%20Sparikassi/ | 26 Dec 2026 |
+| brands | numia | Numia | https://enablebanking.com/brands/IT/Numia/ | 26 Dec 2026 |
+| brands | oberbank | Oberbank | https://enablebanking.com/brands/DE/Oberbank/ | 26 Dec 2026 |
+| brands | obosbanken | OBOS-banken | https://enablebanking.com/brands/NO/OBOS-Banken/ | 26 Dec 2026 |
+| brands | odalsparebank | Odal Sparebank | https://enablebanking.com/brands/NO/Odal%20Sparebank/ | 26 Dec 2026 |
+| brands | oddobhf | ODDO BHF | https://enablebanking.com/brands/DE/ODDO%20BHF%20Bank/ | 26 Dec 2026 |
+| brands | oikosandelskasse | Oikos Andelskasse | https://enablebanking.com/brands/DK/Oikos%20Andelskasse/ | 26 Dec 2026 |
+| brands | okq8 | OKQ8 | https://enablebanking.com/brands/SE/OKQ8%20Bank/ | 26 Dec 2026 |
+| brands | olb | OLB | https://enablebanking.com/brands/DE/OLB%20Bank/ | 26 Dec 2026 |
+| brands | omasp | Oma Säästöpankki | https://enablebanking.com/brands/FI/Oma%20S%C3%A4%C3%A4st%C3%B6pankki/ | 26 Dec 2026 |
+| brands | openbank | Openbank | https://enablebanking.com/brands/ES/Openbank/ | 26 Dec 2026 |
+| brands | opfinancial | OP | https://enablebanking.com/brands/FI/OP%20Corporate%20Gold%20Card/ | 26 Dec 2026 |
+| brands | oppdalsbanken | Oppdalsbanken | https://enablebanking.com/brands/NO/Oppdalsbanken/ | 26 Dec 2026 |
+| brands | optimabank | Optima bank | https://enablebanking.com/brands/GR/Optima%20bank/ | 26 Dec 2026 |
+| brands | orklasparebank | Orkla Sparebank | https://enablebanking.com/brands/NO/Orkla%20Sparebank/ | 26 Dec 2026 |
+| brands | orlandsparebank | Ørland Sparebank | https://enablebanking.com/brands/NO/%C3%98rland%20Sparebank/ | 26 Dec 2026 |
+| brands | orskogsparebank | Ørskog Sparebank | https://enablebanking.com/brands/NO/%C3%98rskog%20Sparebank/ | 26 Dec 2026 |
+| brands | oslofjordsparebank | Oslofjord Sparebank | https://enablebanking.com/brands/NO/Oslofjord%20Sparebank/ | 26 Dec 2026 |
+| brands | ostreagdersparebank | Østre Agder Sparebank | https://enablebanking.com/brands/NO/%C3%98stre%20Agder%20Sparebank/ | 26 Dec 2026 |
+| brands | otpbank | OTP Bank | https://enablebanking.com/brands/HR/OTP%20banka/ | 26 Dec 2026 |
+| brands | ottomschroder | Otto M. Schröder Bank | https://enablebanking.com/brands/DE/Otto%20M.%20Schr%C3%B6der%20Bank/ | 26 Dec 2026 |
+| brands | paretobank | Pareto Bank | https://enablebanking.com/brands/NO/Pareto%20Bank/ | 26 Dec 2026 |
+| brands | paxbank | Pax-Bank | https://enablebanking.com/brands/DE/Pax-Bank%20f%C3%BCr%20Kirche%20und%20Caritas/ | 26 Dec 2026 |
+| brands | paysera | Paysera | https://enablebanking.com/brands/EE/Paysera/ | 26 Dec 2026 |
+| brands | piraeusbank | Piraeus Bank | https://enablebanking.com/brands/GR/Piraeus%20Bank/ | 26 Dec 2026 |
+| brands | pleo | Pleo | https://enablebanking.com/brands/AT/Pleo/ | 26 Dec 2026 |
+| brands | plusguldkort | PlusGuldkort | https://enablebanking.com/brands/DK/PlusGuldkort/ | 26 Dec 2026 |
+| brands | popolarecassinate | Banca Popolare del Cassinate | https://enablebanking.com/brands/IT/Banca%20Popolare%20del%20Cassinate/ | 26 Dec 2026 |
+| brands | popolarecortona | Banca Popolare di Cortona | https://enablebanking.com/brands/IT/Banca%20Popolare%20di%20Cortona/ | 26 Dec 2026 |
+| brands | popolarefondi | Banca Popolare di Fondi | https://enablebanking.com/brands/IT/Banca%20Popolare%20di%20Fondi/ | 26 Dec 2026 |
+| brands | popolarefrusinate | Banca Popolare del Frusinate | https://enablebanking.com/brands/IT/Banca%20Popolare%20Del%20Frusinate/ | 26 Dec 2026 |
+| brands | popolarelajatico | Banca Popolare di Lajatico | https://enablebanking.com/brands/IT/Banca%20Popolare%20di%20Lajatico/ | 26 Dec 2026 |
+| brands | popolarelazio | Banca Popolare del Lazio | https://enablebanking.com/brands/IT/Banca%20Popolare%20Del%20Lazio/ | 26 Dec 2026 |
+| brands | popolarepugliese | Banca Popolare Pugliese | https://enablebanking.com/brands/IT/Banca%20Popolare%20Pugliese/ | 26 Dec 2026 |
+| brands | poppankki | POP Pankki | https://enablebanking.com/brands/FI/POP%20Pankki/ | 26 Dec 2026 |
+| brands | postepay | Postepay | https://enablebanking.com/brands/IT/Postepay/ | 26 Dec 2026 |
+| brands | postluxembourg | POST Luxembourg | https://enablebanking.com/brands/LU/Post%20Luxembourg/ | 26 Dec 2026 |
+| brands | postovabanka | Poštová banka | https://enablebanking.com/brands/SK/Po%C5%A1tov%C3%A1%20banka/ | 26 Dec 2026 |
+| brands | praderbank | Prader Bank | https://enablebanking.com/brands/IT/Prader%20Bank/ | 26 Dec 2026 |
+| brands | primorskahranilnica | Primorska hranilnica | https://enablebanking.com/brands/SI/Primorska%20hranilnica%20Vipava/ | 26 Dec 2026 |
+| brands | procreditbank | ProCredit Bank | https://enablebanking.com/brands/BG/ProCredit%20Bank/ | 26 Dec 2026 |
+| brands | promervarde | PRO Mervärde | https://enablebanking.com/brands/SE/PRO%20Merv%C3%A4rde%20Mastercard/ | 26 Dec 2026 |
+| brands | psdbank | PSD Bank | https://enablebanking.com/brands/DE/PSD%20Bank%20West/ | 26 Dec 2026 |
+| brands | rabobank | Rabobank | https://enablebanking.com/brands/NL/Rabobank/ | 26 Dec 2026 |
+| brands | rautenschlein | Bankhaus Rautenschlein | https://enablebanking.com/brands/DE/Bankhaus%20Rautenschlein/ | 26 Dec 2026 |
+| brands | rbsinternational | RBS International | https://enablebanking.com/brands/LU/RBS%20International/ | 26 Dec 2026 |
+| brands | regiobank | RegioBank | https://enablebanking.com/brands/NL/Regio%20Bank/ | 26 Dec 2026 |
+| brands | remember | re:member | https://enablebanking.com/brands/NO/re%3Amember/ | 26 Dec 2026 |
+| brands | renta4banco | Renta 4 Banco | https://enablebanking.com/brands/ES/Renta%204%20Banco/ | 26 Dec 2026 |
+| brands | resursbank | Resurs Bank | https://enablebanking.com/brands/NO/Resurs%20Bank/ | 26 Dec 2026 |
+| brands | rietumubanka | Rietumu Banka | https://enablebanking.com/brands/LV/Rietumu%20Banka/ | 26 Dec 2026 |
+| brands | rindalsparebank | Rindal Sparebank | https://enablebanking.com/brands/NO/Rindal%20Sparebank/ | 26 Dec 2026 |
+| brands | ringkjobinglandbobank | Ringkjøbing Landbobank | https://enablebanking.com/brands/DK/Ringkj%C3%B8bing%20Landbobank/ | 26 Dec 2026 |
+| brands | risesparekasse | Rise Sparekasse | https://enablebanking.com/brands/DK/Rise%20Fleml%C3%B8se%20Sparekasse/ | 26 Dec 2026 |
+| brands | rogalandsparebank | Rogaland Sparebank | https://enablebanking.com/brands/NO/Rogaland%20Sparebank/ | 26 Dec 2026 |
+| brands | romerikesparebank | Romerike Sparebank | https://enablebanking.com/brands/NO/Romerike%20Sparebank/ | 26 Dec 2026 |
+| brands | rorosbanken | RørosBanken | https://enablebanking.com/brands/NO/R%C3%B8rosBanken/ | 26 Dec 2026 |
+| brands | rsbbank | RSB Retail+Service Bank | https://enablebanking.com/brands/DE/RSB%20Retail%2BService%20Bank/ | 26 Dec 2026 |
+| brands | ruralnostra | Ruralnostra | https://enablebanking.com/brands/ES/Ruralnostra/ | 26 Dec 2026 |
+| brands | saab | Saab | https://enablebanking.com/brands/SE/SaabKortet%20Mastercard/ | 26 Dec 2026 |
+| brands | saarlb | SaarLB | https://enablebanking.com/brands/DE/Landesbank%20Saar/ | 26 Dec 2026 |
+| brands | saastopankki | Säästöpankki | https://enablebanking.com/brands/FI/S%C3%A4%C3%A4st%C3%B6pankki/ | 26 Dec 2026 |
+| brands | samoborskabanka | Samoborska banka | https://enablebanking.com/brands/HR/Samoborska%20Banka/ | 26 Dec 2026 |
+| brands | sanfelice1893 | Sanfelice 1893 | https://enablebanking.com/brands/IT/Sanfelice%201893%20Banca%20Popolare/ | 26 Dec 2026 |
+| brands | sas | SAS | https://enablebanking.com/brands/NO/SAS%20EuroBonus%20Mastercard/ | 26 Dec 2026 |
+| brands | sbab | SBAB | https://enablebanking.com/brands/SE/SBAB%20Bank/ | 26 Dec 2026 |
+| brands | scandic | Scandic | https://enablebanking.com/brands/SE/Scandic%20Mastercard/ | 26 Dec 2026 |
+| brands | schelhammercapital | Schelhammer Capital | https://enablebanking.com/brands/AT/Schelhammer%20Capital/ | 26 Dec 2026 |
+| brands | selbusparebank | Selbu Sparebank | https://enablebanking.com/brands/NO/Selbu%20Sparebank/ | 26 Dec 2026 |
+| brands | selfbank | Self Bank | https://enablebanking.com/brands/ES/Self%20Bank/ | 26 Dec 2026 |
+| brands | shine | Shine | https://enablebanking.com/brands/FR/Shine/ | 26 Dec 2026 |
+| brands | signetbank | Signet Bank | https://enablebanking.com/brands/LV/Signet%20Bank/ | 26 Dec 2026 |
+| brands | sj | SJ | https://enablebanking.com/brands/SE/SJ%20Prio%20Mastercard/ | 26 Dec 2026 |
+| brands | skagerraksparebank | Skagerrak Sparebank | https://enablebanking.com/brands/NO/Skagerrak%20Sparebank/ | 26 Dec 2026 |
+| brands | skandia | Skandia | https://enablebanking.com/brands/SE/Skandia/ | 26 Dec 2026 |
+| brands | skjernbank | Skjern Bank | https://enablebanking.com/brands/DK/Skjern%20Bank/ | 26 Dec 2026 |
+| brands | skudenesaakra | Skudenes & Aakra Sparebank | https://enablebanking.com/brands/NO/Skudenes%20%26%20Aakra%20Sparebank/ | 26 Dec 2026 |
+| brands | skuesparebank | Skue Sparebank | https://enablebanking.com/brands/NO/H%C3%B8nefoss%20Sparebank/ | 26 Dec 2026 |
+| brands | smartbank | Smart Bank | https://enablebanking.com/brands/IT/Smart%20Bank/ | 26 Dec 2026 |
+| brands | snappi | Snappi | https://enablebanking.com/brands/GR/Snappi/ | 26 Dec 2026 |
+| brands | snsbank | SNS Bank | https://enablebanking.com/brands/NL/SNS%20Bank/ | 26 Dec 2026 |
+| brands | sogneoggreipstad | Søgne og Greipstad Sparebank | https://enablebanking.com/brands/NO/S%C3%B8gne%20og%20Greipstad%20Sparebank/ | 26 Dec 2026 |
+| brands | sognsparebank | Sogn Sparebank | https://enablebanking.com/brands/NO/Vik%20Sparebank/ | 26 Dec 2026 |
+| brands | soknedalsparebank | Soknedal Sparebank | https://enablebanking.com/brands/NO/Soknedal%20Sparebank/ | 26 Dec 2026 |
+| brands | solutionbank | Solution Bank | https://enablebanking.com/brands/IT/Solution%20Bank/ | 26 Dec 2026 |
+| brands | sonderhahorsted | Sønderhå-Hørsted Sparekasse | https://enablebanking.com/brands/DK/S%C3%B8nderh%C3%A5-H%C3%B8rsted%20Sparekasse/ | 26 Dec 2026 |
+| brands | sozialbank | Bank für Sozialwirtschaft | https://enablebanking.com/brands/DE/Bank%20f%C3%BCr%20Sozialwirtschaft/ | 26 Dec 2026 |
+| brands | sparbanken | Sparbanken | https://enablebanking.com/brands/SE/Bjurs%C3%A5s%20Sparbank/ | 26 Dec 2026 |
+| brands | sparbankensyd | Sparbanken Syd | https://enablebanking.com/brands/SE/Sparbanken%20Syd/ | 26 Dec 2026 |
+| brands | spardabank | Sparda-Bank | https://enablebanking.com/brands/DE/Sparda-Bank%20Ostbayern/ | 26 Dec 2026 |
+| brands | sparebank68nord | Sparebank 68° Nord | https://enablebanking.com/brands/NO/Sparebank%2068%20Nord/ | 26 Dec 2026 |
+| brands | sparebankendin | Sparebanken DIN | https://enablebanking.com/brands/NO/Sparebanken%20DIN/ | 26 Dec 2026 |
+| brands | sparebankenmore | Sparebanken Møre | https://enablebanking.com/brands/NO/Sparebanken%20M%C3%B8re/ | 26 Dec 2026 |
+| brands | sparebankennarvik | Sparebanken Narvik | https://enablebanking.com/brands/NO/Sparebanken%20Narvik/ | 26 Dec 2026 |
+| brands | sparebankennorge | Sparebanken Norge | https://enablebanking.com/brands/NO/Sparebanken%20Norge/ | 26 Dec 2026 |
+| brands | sparebankenost | Sparebanken Øst | https://enablebanking.com/brands/NO/Sparebanken%20%C3%98st/ | 26 Dec 2026 |
+| brands | sparebankenvest | Sparebanken Vest | https://enablebanking.com/brands/NO/Sparebanken%20Vest/ | 26 Dec 2026 |
+| brands | sparekassendanmark | Sparekassen Danmark | https://enablebanking.com/brands/DK/Sparekassen%20Danmark/ | 26 Dec 2026 |
+| brands | sparekassendjursland | Sparekassen Djursland | https://enablebanking.com/brands/DK/Sparekassen%20Djursland/ | 26 Dec 2026 |
+| brands | sparekassenkronjylland | Sparekassen Kronjylland | https://enablebanking.com/brands/DK/Sparekassen%20Kronjylland/ | 26 Dec 2026 |
+| brands | sparekassensjaellandfyn | Sparekassen Sjælland-Fyn | https://enablebanking.com/brands/DK/Sparekassen%20Sj%C3%A6lland-Fyn/ | 26 Dec 2026 |
+| brands | sparekassenvendsyssel | Sparekassen Vendsyssel | https://enablebanking.com/brands/DK/Dronninglund%20Sparekasse/ | 26 Dec 2026 |
+| brands | spareskillingsbanken | Spareskillingsbanken | https://enablebanking.com/brands/NO/Spareskillingsbanken/ | 26 Dec 2026 |
+| brands | sparkassebolzano | Sparkasse Bolzano | https://enablebanking.com/brands/IT/Cassa%20di%20Risparmio%20di%20Bolzano/ | 26 Dec 2026 |
+| brands | sparnord | Spar Nord | https://enablebanking.com/brands/DK/Spar%20Nord%20Bank/ | 26 Dec 2026 |
+| brands | stadilsparekasse | Stadil Sparekasse | https://enablebanking.com/brands/DK/Stadil%20Sparekasse/ | 26 Dec 2026 |
+| brands | stadsbygdsparebank | Stadsbygd Sparebank | https://enablebanking.com/brands/NO/Stadsbygd%20Sparebank/ | 26 Dec 2026 |
+| brands | steylerbank | Steyler Ethik Bank | https://enablebanking.com/brands/DE/Steyler%20Bank/ | 26 Dec 2026 |
+| brands | stgallerkantonalbank | St.Galler Kantonalbank | https://enablebanking.com/brands/DE/St.%20Galler%20Kantonalbank/ | 26 Dec 2026 |
+| brands | storebrand | Storebrand | https://enablebanking.com/brands/NO/Storebrand/ | 26 Dec 2026 |
+| brands | strawberry | Strawberry | https://enablebanking.com/brands/NO/Strawberry%20Mastercard/ | 26 Dec 2026 |
+| brands | strommensparebank | Strømmen Sparebank | https://enablebanking.com/brands/NO/Str%C3%B8mmen%20Sparebank/ | 26 Dec 2026 |
+| brands | suduroyarsparikassi | Suðuroyar Sparikassi | https://enablebanking.com/brands/DK/Su%C3%B0uroyar%20Sparikassi/ | 26 Dec 2026 |
+| brands | sudwestbank | Südwestbank | https://enablebanking.com/brands/DE/S%C3%BCdwestbank/ | 26 Dec 2026 |
+| brands | surnadalsparebank | Surnadal Sparebank | https://enablebanking.com/brands/NO/Surnadal%20Sparebank/ | 26 Dec 2026 |
+| brands | sveabank | Svea Bank | https://enablebanking.com/brands/SE/Svea%20Bank/ | 26 Dec 2026 |
+| brands | swan | Swan | https://enablebanking.com/brands/SI/Swan/ | 26 Dec 2026 |
+| brands | swissquote | Swissquote | https://enablebanking.com/brands/LU/Swissquote%20Bank%20Europe/ | 26 Dec 2026 |
+| brands | sydbank | Sydbank | https://enablebanking.com/brands/DK/Sydbank/ | 26 Dec 2026 |
+| brands | sydjysksparekasse | Sydjysk Sparekasse | https://enablebanking.com/brands/DK/Sydjysk%20Sparekasse/ | 26 Dec 2026 |
+| brands | tatrabanka | Tatra banka | https://enablebanking.com/brands/SK/Tatra%20banka/ | 26 Dec 2026 |
+| brands | tbibank | tbi bank | https://enablebanking.com/brands/BG/tbi%20bank/ | 26 Dec 2026 |
+| brands | tindesparebank | Tinde Sparebank | https://enablebanking.com/brands/NO/Tinde%20Sparebank/ | 26 Dec 2026 |
+| brands | tinnsparebank | Tinn Sparebank | https://enablebanking.com/brands/NO/Tinn%20Sparebank/ | 26 Dec 2026 |
+| brands | tokudabank | Tokuda Bank | https://enablebanking.com/brands/BG/Tokuda%20Bank/ | 26 Dec 2026 |
+| brands | tolgaossparebank | Tolga-Os Sparebank | https://enablebanking.com/brands/NO/Tolga-Os%20Sparebank/ | 26 Dec 2026 |
+| brands | tomorrow | Tomorrow | https://enablebanking.com/brands/DE/Tomorrow/ | 26 Dec 2026 |
+| brands | traderepublic | Trade Republic | https://enablebanking.com/brands/LT/Trade%20Republic/ | 26 Dec 2026 |
+| brands | trogstadsparebank | Trøgstad Sparebank | https://enablebanking.com/brands/NO/Tr%C3%B8gstad%20Sparebank/ | 26 Dec 2026 |
+| brands | trondelagsparebank | Trøndelag Sparebank | https://enablebanking.com/brands/NO/Tr%C3%B8ndelag%20Sparebank/ | 26 Dec 2026 |
+| brands | tychebank | Tyche Bank | https://enablebanking.com/brands/IT/Tyche%20Bank/ | 26 Dec 2026 |
+| brands | tysnessparebank | Tysnes Sparebank | https://enablebanking.com/brands/NO/Tysnes%20Sparebank/ | 26 Dec 2026 |
+| brands | ubb | UBB | https://enablebanking.com/brands/BG/United%20Bulgarian%20Bank/ | 26 Dec 2026 |
+| brands | ubp | Union Bancaire Privée | https://enablebanking.com/brands/LU/Union%20Bancaire%20Priv%C3%A9e/ | 26 Dec 2026 |
+| brands | ubs | UBS | https://enablebanking.com/brands/IT/UBS/ | 26 Dec 2026 |
+| brands | umweltbank | UmweltBank | https://enablebanking.com/brands/DE/UmweltBank/ | 26 Dec 2026 |
+| brands | unicre | Unicre | https://enablebanking.com/brands/PT/Unicre/ | 26 Dec 2026 |
+| brands | unicredit | UniCredit | https://enablebanking.com/brands/SI/UniCredit%20Bank/ | 26 Dec 2026 |
+| brands | unionbank | Union-Bank | https://enablebanking.com/brands/DE/Union-Bank/ | 26 Dec 2026 |
+| brands | unipol | Unipol | https://enablebanking.com/brands/IT/UnipolPay/ | 26 Dec 2026 |
+| brands | urbo | Urbo | https://enablebanking.com/brands/LT/Urbo/ | 26 Dec 2026 |
+| brands | vakifbank | VakıfBank | https://enablebanking.com/brands/DE/VakifBank%20International/ | 26 Dec 2026 |
+| brands | valdressparebank | Valdres Sparebank | https://enablebanking.com/brands/NO/Valdres%20Sparebank/ | 26 Dec 2026 |
+| brands | vallesparebank | Valle Sparebank | https://enablebanking.com/brands/NO/Valle%20Sparebank/ | 26 Dec 2026 |
+| brands | vanlanschotkempen | Van Lanschot Kempen | https://enablebanking.com/brands/BE/Van%20Lanschot/ | 26 Dec 2026 |
+| brands | vdkbank | vdk bank | https://enablebanking.com/brands/BE/vdk%20bank/ | 26 Dec 2026 |
+| brands | vestjyskbank | Vestjysk Bank | https://enablebanking.com/brands/DK/Vestjysk%20Bank/ | 26 Dec 2026 |
+| brands | vietinbank | VietinBank | https://enablebanking.com/brands/DE/VietinBank/ | 26 Dec 2026 |
+| brands | vivacom | Viva.com | https://enablebanking.com/brands/SE/Viva.com/ | 26 Dec 2026 |
+| brands | volksbankbozen | Volksbank Banca Popolare dell'Alto Adige | https://enablebanking.com/brands/IT/Banca%20Popolare%20Dell%27Alto%20Adige/ | 26 Dec 2026 |
+| brands | volkswagenbank | Volkswagen Bank | https://enablebanking.com/brands/IT/Volkswagen%20Bank/ | 26 Dec 2026 |
+| brands | vosssparebank | Voss Sparebank | https://enablebanking.com/brands/NO/Voss%20Sparebank/ | 26 Dec 2026 |
+| brands | walletmastercard | Wallet Mastercard Mastercard | https://enablebanking.com/brands/SE/Wallet%20Mastercard/ | 26 Dec 2026 |
+| brands | wamo | Wamo | https://enablebanking.com/brands/SE/Wamo/ | 26 Dec 2026 |
+| brands | webank | Webank | https://enablebanking.com/brands/IT/Webank/ | 26 Dec 2026 |
+| brands | weberbank | Weberbank | https://enablebanking.com/brands/DE/Weberbank/ | 26 Dec 2026 |
+| brands | wizink | WiZink | https://enablebanking.com/brands/ES/WiZink/ | 26 Dec 2026 |
+| brands | yap | YAP | https://enablebanking.com/brands/IT/YAP/ | 26 Dec 2026 |
+| brands | ziklobank | Ziklo Bank | https://enablebanking.com/brands/SE/Ziklo%20Bank/ | 26 Dec 2026 |
+| brands | ziraatbank | Ziraat Bank | https://enablebanking.com/brands/DE/Ziraat%20Bank/ | 26 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |

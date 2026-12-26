@@ -1,9 +1,33 @@
 [
   {
+    "name": "365bank",
+    "title": "365.bank",
+    "category": "finance",
+    "color": "#75D8CC"
+  },
+  {
     "name": "3m",
     "title": "3M",
     "category": "other",
     "color": "#FF0000"
+  },
+  {
+    "name": "3smoney",
+    "title": "3S Money",
+    "category": "finance",
+    "color": "#E39725"
+  },
+  {
+    "name": "aarealbank",
+    "title": "Aareal Bank",
+    "category": "finance",
+    "color": "#0C2548"
+  },
+  {
+    "name": "aasensparebank",
+    "title": "Aasen Sparebank",
+    "category": "finance",
+    "color": "#87BC21"
   },
   {
     "name": "abanca",
@@ -60,6 +84,12 @@
     "color": "#000000"
   },
   {
+    "name": "admiralpay",
+    "title": "ADMIRAL Pay",
+    "category": "finance",
+    "color": "#002156"
+  },
+  {
     "name": "adyen",
     "title": "Adyen",
     "category": "finance",
@@ -76,6 +106,18 @@
     "title": "Afterpay",
     "category": "finance",
     "color": "#B2FCE4"
+  },
+  {
+    "name": "agrambanka",
+    "title": "Agram banka",
+    "category": "finance",
+    "color": "#0A79BE"
+  },
+  {
+    "name": "aib",
+    "title": "AIB",
+    "category": "finance",
+    "color": "#7F2B7B"
   },
   {
     "name": "airasia",
@@ -126,16 +168,34 @@
     "color": "#DA0E29"
   },
   {
+    "name": "airplus",
+    "title": "AirPlus",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "airtable",
     "title": "Airtable",
     "category": "technology",
     "color": "#18BFFF"
   },
   {
+    "name": "airwallex",
+    "title": "Airwallex",
+    "category": "finance",
+    "color": "#F15747"
+  },
+  {
     "name": "aktia",
     "title": "Aktia",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "aktivbank",
+    "title": "Aktivbank",
+    "category": "finance",
+    "color": "#004F85"
   },
   {
     "name": "alandsbanken",
@@ -168,10 +228,40 @@
     "color": "#FF4747"
   },
   {
+    "name": "aliorbank",
+    "title": "Alior Bank",
+    "category": "finance",
+    "color": "#7A0035"
+  },
+  {
     "name": "alipay",
     "title": "Alipay",
     "category": "finance",
     "color": "#1677FF"
+  },
+  {
+    "name": "alisabank",
+    "title": "Alisa Bank",
+    "category": "finance",
+    "color": "#163B29"
+  },
+  {
+    "name": "allianz",
+    "title": "Allianz",
+    "category": "finance",
+    "color": "#125B9E"
+  },
+  {
+    "name": "alphabank",
+    "title": "Alpha Bank",
+    "category": "finance",
+    "color": "#12527A"
+  },
+  {
+    "name": "alxingbrucker",
+    "title": "Alxing-Brucker Genossenschaftsbank",
+    "category": "finance",
+    "color": "#48679D"
   },
   {
     "name": "amd",
@@ -204,6 +294,18 @@
     "color": "#13448F"
   },
   {
+    "name": "anadibank",
+    "title": "Anadi Bank",
+    "category": "finance",
+    "color": "#002E63"
+  },
+  {
+    "name": "andbank",
+    "title": "Andbank",
+    "category": "finance",
+    "color": "#19161A"
+  },
+  {
     "name": "android",
     "title": "Android",
     "category": "technology",
@@ -220,6 +322,12 @@
     "title": "Angular",
     "category": "development",
     "color": "#0F0F11"
+  },
+  {
+    "name": "anpostmoney",
+    "title": "An Post Money",
+    "category": "finance",
+    "color": "#FFC845"
   },
   {
     "name": "ansible",
@@ -244,6 +352,12 @@
     "title": "apoBank",
     "category": "finance",
     "color": "#012169"
+  },
+  {
+    "name": "apothekerbank",
+    "title": "Österreichische Ärzte- und Apothekerbank",
+    "category": "finance",
+    "color": "#D40D28"
   },
   {
     "name": "apple",
@@ -282,16 +396,40 @@
     "color": "#00878F"
   },
   {
+    "name": "argenta",
+    "title": "Argenta",
+    "category": "finance",
+    "color": "#00A160"
+  },
+  {
     "name": "arionbank",
     "title": "Arion Bank",
     "category": "finance",
     "color": "#005AB4"
   },
   {
+    "name": "arkea",
+    "title": "Arkéa",
+    "category": "finance",
+    "color": "#FF0000"
+  },
+  {
     "name": "arm",
     "title": "Arm",
     "category": "technology",
     "color": "#0091BD"
+  },
+  {
+    "name": "arquiabanca",
+    "title": "Arquia Banca",
+    "category": "finance",
+    "color": "#E5A92F"
+  },
+  {
+    "name": "artea",
+    "title": "Artea",
+    "category": "finance",
+    "color": "#071844"
   },
   {
     "name": "asana",
@@ -304,6 +442,12 @@
     "title": "ASDA",
     "category": "shopping",
     "color": "#68A51C"
+  },
+  {
+    "name": "askimogspydeberg",
+    "title": "Askim & Spydeberg Sparebank",
+    "category": "finance",
+    "color": "#84BD00"
   },
   {
     "name": "asnbank",
@@ -328,6 +472,12 @@
     "title": "ASUS",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "atlanticoeuropa",
+    "title": "ATLANTICO Europa",
+    "category": "finance",
+    "color": "#03A2BB"
   },
   {
     "name": "atlassian",
@@ -360,6 +510,12 @@
     "color": "#FFA200"
   },
   {
+    "name": "aurskogsparebank",
+    "title": "Aurskog Sparebank",
+    "category": "finance",
+    "color": "#006857"
+  },
+  {
     "name": "avanza",
     "title": "Avanza",
     "category": "finance",
@@ -372,10 +528,208 @@
     "color": "#00008F"
   },
   {
+    "name": "bacb",
+    "title": "Bulgarian American Credit Bank",
+    "category": "finance",
+    "color": "#00788A"
+  },
+  {
+    "name": "bancaagricolapopolare",
+    "title": "Banca Agricola Popolare di Sicilia",
+    "category": "finance",
+    "color": "#009863"
+  },
+  {
+    "name": "bancaaidexa",
+    "title": "Banca AideXa",
+    "category": "finance",
+    "color": "#345C45"
+  },
+  {
+    "name": "bancaakros",
+    "title": "Banca Akros",
+    "category": "finance",
+    "color": "#00664C"
+  },
+  {
+    "name": "bancaaletti",
+    "title": "Banca Aletti",
+    "category": "finance",
+    "color": "#2C3150"
+  },
+  {
+    "name": "bancacrs",
+    "title": "Banca CRS",
+    "category": "finance",
+    "color": "#00468E"
+  },
+  {
+    "name": "bancadelfucino",
+    "title": "Banca del Fucino",
+    "category": "finance",
+    "color": "#005191"
+  },
+  {
+    "name": "bancadelpiemonte",
+    "title": "Banca del Piemonte",
+    "category": "finance",
+    "color": "#27AAE2"
+  },
+  {
+    "name": "bancadiasti",
+    "title": "Banca di Asti",
+    "category": "finance",
+    "color": "#9E1831"
+  },
+  {
+    "name": "bancadibologna",
+    "title": "Banca di Bologna",
+    "category": "finance",
+    "color": "#E4342D"
+  },
+  {
+    "name": "bancadiimola",
+    "title": "Banca di Imola",
+    "category": "finance",
+    "color": "#071239"
+  },
+  {
+    "name": "bancadipiacenza",
+    "title": "Banca di Piacenza",
+    "category": "finance",
+    "color": "#012E43"
+  },
+  {
+    "name": "bancaetica",
+    "title": "Banca Etica",
+    "category": "finance",
+    "color": "#003085"
+  },
+  {
+    "name": "bancafinnat",
+    "title": "Banca Finnat",
+    "category": "finance",
+    "color": "#BA0109"
+  },
+  {
+    "name": "bancagenerali",
+    "title": "Banca Generali",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bancaifis",
+    "title": "Banca Ifis",
+    "category": "finance",
+    "color": "#4EB1E6"
+  },
+  {
+    "name": "bancalombardoveneto",
+    "title": "Credito Lombardo Veneto",
+    "category": "finance",
+    "color": "#13367B"
+  },
+  {
+    "name": "bancamarch",
+    "title": "Banca March",
+    "category": "finance",
+    "color": "#007A6B"
+  },
+  {
     "name": "bancamediolanum",
     "title": "Banca Mediolanum",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "bancapassadore",
+    "title": "Banca Passadore",
+    "category": "finance",
+    "color": "#8A2749"
+  },
+  {
+    "name": "bancapiu",
+    "title": "Banca Più",
+    "category": "finance",
+    "color": "#94BE0F"
+  },
+  {
+    "name": "bancaprofilo",
+    "title": "Banca Profilo",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bancaprogetto",
+    "title": "Banca Progetto",
+    "category": "finance",
+    "color": "#717070"
+  },
+  {
+    "name": "bancapromos",
+    "title": "Banca Promos",
+    "category": "finance",
+    "color": "#0E5197"
+  },
+  {
+    "name": "bancasantagiulia",
+    "title": "Banca Santa Giulia",
+    "category": "finance",
+    "color": "#B32A36"
+  },
+  {
+    "name": "bancasella",
+    "title": "Banca Sella",
+    "category": "finance",
+    "color": "#0033CC"
+  },
+  {
+    "name": "bancasistema",
+    "title": "Banca Sistema",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bancastabiese",
+    "title": "Banca Stabiese",
+    "category": "finance",
+    "color": "#C0CAD5"
+  },
+  {
+    "name": "bancatransilvania",
+    "title": "Banca Transilvania",
+    "category": "finance",
+    "color": "#FFF0BD"
+  },
+  {
+    "name": "bancaubae",
+    "title": "Banca UBAE",
+    "category": "finance",
+    "color": "#999999"
+  },
+  {
+    "name": "bancavalsabbina",
+    "title": "Banca Valsabbina",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bancawidiba",
+    "title": "Banca Widiba",
+    "category": "finance",
+    "color": "#D13E66"
+  },
+  {
+    "name": "bancoazzoaglio",
+    "title": "Banco Azzoaglio",
+    "category": "finance",
+    "color": "#003DA4"
+  },
+  {
+    "name": "bancobni",
+    "title": "Banco BNI Europa",
+    "category": "finance",
+    "color": "#FF3B32"
   },
   {
     "name": "bancobpm",
@@ -384,10 +738,124 @@
     "color": "#042F5F"
   },
   {
+    "name": "bancodesio",
+    "title": "Banco Desio",
+    "category": "finance",
+    "color": "#E32C29"
+  },
+  {
+    "name": "bancodilucca",
+    "title": "Banco di Lucca",
+    "category": "finance",
+    "color": "#E0E1E3"
+  },
+  {
+    "name": "bancodisardegna",
+    "title": "Banco di Sardegna",
+    "category": "finance",
+    "color": "#005C44"
+  },
+  {
+    "name": "bancomontepio",
+    "title": "Banco Montepio",
+    "category": "finance",
+    "color": "#FFD31A"
+  },
+  {
+    "name": "bancopichincha",
+    "title": "Banco Pichincha",
+    "category": "finance",
+    "color": "#FFDD00"
+  },
+  {
+    "name": "bancoposta",
+    "title": "BancoPosta",
+    "category": "finance",
+    "color": "#005BAB"
+  },
+  {
+    "name": "bancosabadell",
+    "title": "Banco Sabadell",
+    "category": "finance",
+    "color": "#0082C9"
+  },
+  {
     "name": "bandcamp",
     "title": "Bandcamp",
     "category": "entertainment",
     "color": "#408294"
+  },
+  {
+    "name": "bank11",
+    "title": "Bank11",
+    "category": "finance",
+    "color": "#D32D57"
+  },
+  {
+    "name": "bank1saar",
+    "title": "Bank 1 Saar",
+    "category": "finance",
+    "color": "#0072BB"
+  },
+  {
+    "name": "bank99",
+    "title": "bank99",
+    "category": "finance",
+    "color": "#FFDD00"
+  },
+  {
+    "name": "bankburgenland",
+    "title": "Bank Burgenland",
+    "category": "finance",
+    "color": "#0064BE"
+  },
+  {
+    "name": "bankdekremer",
+    "title": "Bank de Kremer",
+    "category": "finance",
+    "color": "#15576B"
+  },
+  {
+    "name": "bankhausbauer",
+    "title": "Bankhaus Bauer",
+    "category": "finance",
+    "color": "#D1CBA5"
+  },
+  {
+    "name": "bankhaushafner",
+    "title": "Bankhaus Anton Hafner",
+    "category": "finance",
+    "color": "#1A171B"
+  },
+  {
+    "name": "bankhausmayer",
+    "title": "Bankhaus E. Mayer",
+    "category": "finance",
+    "color": "#0D9160"
+  },
+  {
+    "name": "bankhausspangler",
+    "title": "Bankhaus Spängler",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bankhauswerhahn",
+    "title": "Bankhaus Werhahn",
+    "category": "finance",
+    "color": "#D30134"
+  },
+  {
+    "name": "bankinter",
+    "title": "Bankinter",
+    "category": "finance",
+    "color": "#F06E23"
+  },
+  {
+    "name": "banknorwegian",
+    "title": "Bank Norwegian",
+    "category": "finance",
+    "color": "#D61E3E"
   },
   {
     "name": "bankofamerica",
@@ -396,10 +864,22 @@
     "color": "#012169"
   },
   {
+    "name": "bankofcyprus",
+    "title": "Bank of Cyprus",
+    "category": "finance",
+    "color": "#006174"
+  },
+  {
     "name": "bankofireland",
     "title": "Bank of Ireland",
     "category": "finance",
     "color": "#0000FF"
+  },
+  {
+    "name": "bankofvalletta",
+    "title": "Bank of Valletta",
+    "category": "finance",
+    "color": "#831D5A"
   },
   {
     "name": "bankpekao",
@@ -408,10 +888,64 @@
     "color": "#D71921"
   },
   {
+    "name": "bankvanbreda",
+    "title": "Bank Van Breda",
+    "category": "finance",
+    "color": "#8C9396"
+  },
+  {
+    "name": "bankwinter",
+    "title": "Bank Winter",
+    "category": "finance",
+    "color": "#024067"
+  },
+  {
+    "name": "banquechalus",
+    "title": "Banque Chalus",
+    "category": "finance",
+    "color": "#282525"
+  },
+  {
+    "name": "banquecph",
+    "title": "Banque CPH",
+    "category": "finance",
+    "color": "#239CD2"
+  },
+  {
+    "name": "banquedeluxembourg",
+    "title": "Banque de Luxembourg",
+    "category": "finance",
+    "color": "#C1A57C"
+  },
+  {
+    "name": "banquepalatine",
+    "title": "Banque Palatine",
+    "category": "finance",
+    "color": "#1E1E1E"
+  },
+  {
+    "name": "banquepopulaire",
+    "title": "Banque Populaire",
+    "category": "finance",
+    "color": "#1A2C6D"
+  },
+  {
+    "name": "banquetransatlantique",
+    "title": "Banque Transatlantique",
+    "category": "finance",
+    "color": "#24546A"
+  },
+  {
     "name": "barclays",
     "title": "Barclays",
     "category": "finance",
     "color": "#00AEEF"
+  },
+  {
+    "name": "basisbank",
+    "title": "Basisbank",
+    "category": "finance",
+    "color": "#001F3D"
   },
   {
     "name": "battledotnet",
@@ -426,10 +960,34 @@
     "color": "#990000"
   },
   {
+    "name": "bbbank",
+    "title": "BBBank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "bbva",
+    "title": "BBVA",
+    "category": "finance",
+    "color": "#083161"
+  },
+  {
+    "name": "bcc",
+    "title": "BCC",
+    "category": "finance",
+    "color": "#00843D"
+  },
+  {
     "name": "bcr",
     "title": "BCR",
     "category": "finance",
     "color": "#2870ED"
+  },
+  {
+    "name": "bdmbanca",
+    "title": "BdM Banca",
+    "category": "finance",
+    "color": "#007D57"
   },
   {
     "name": "beatsbydre",
@@ -438,16 +996,82 @@
     "color": "#E01F3D"
   },
   {
+    "name": "belfius",
+    "title": "Belfius",
+    "category": "finance",
+    "color": "#AA0024"
+  },
+  {
+    "name": "bensbergerbank",
+    "title": "Bensberger Bank",
+    "category": "finance",
+    "color": "#1137AA"
+  },
+  {
     "name": "bentley",
     "title": "Bentley",
     "category": "automotive",
     "color": "#333333"
   },
   {
+    "name": "beobank",
+    "title": "Beobank",
+    "category": "finance",
+    "color": "#5B2483"
+  },
+  {
     "name": "bereal",
     "title": "BeReal",
     "category": "social",
     "color": "#000000"
+  },
+  {
+    "name": "berenberg",
+    "title": "Berenberg",
+    "category": "finance",
+    "color": "#262626"
+  },
+  {
+    "name": "bergsparebank",
+    "title": "Berg Sparebank",
+    "category": "finance",
+    "color": "#004834"
+  },
+  {
+    "name": "betri",
+    "title": "Betri",
+    "category": "finance",
+    "color": "#00B140"
+  },
+  {
+    "name": "bibanca",
+    "title": "Bibanca",
+    "category": "finance",
+    "color": "#D64D8A"
+  },
+  {
+    "name": "bibessen",
+    "title": "Bank im Bistum Essen",
+    "category": "finance",
+    "color": "#002F65"
+  },
+  {
+    "name": "biensparebank",
+    "title": "Bien Sparebank",
+    "category": "finance",
+    "color": "#F59D2D"
+  },
+  {
+    "name": "big",
+    "title": "Banco de Investimento Global",
+    "category": "finance",
+    "color": "#E85A26"
+  },
+  {
+    "name": "bigbank",
+    "title": "Bigbank",
+    "category": "finance",
+    "color": "#129C9C"
   },
   {
     "name": "bigcommerce",
@@ -474,6 +1098,12 @@
     "color": "#0052CC"
   },
   {
+    "name": "bjugnsparebank",
+    "title": "Bjugn Sparebank",
+    "category": "finance",
+    "color": "#13B1C6"
+  },
+  {
     "name": "bksbank",
     "title": "BKS Bank",
     "category": "finance",
@@ -486,6 +1116,12 @@
     "color": "#E87D0D"
   },
   {
+    "name": "blubanca",
+    "title": "Blu Banca",
+    "category": "finance",
+    "color": "#0070CF"
+  },
+  {
     "name": "bluesky",
     "title": "Bluesky",
     "category": "social",
@@ -496,6 +1132,24 @@
     "title": "BMW",
     "category": "automotive",
     "color": "#0066B1"
+  },
+  {
+    "name": "bnbank",
+    "title": "BN Bank",
+    "category": "finance",
+    "color": "#DC0428"
+  },
+  {
+    "name": "bngbank",
+    "title": "BNG Bank",
+    "category": "finance",
+    "color": "#505860"
+  },
+  {
+    "name": "bnpparibas",
+    "title": "BNP Paribas",
+    "category": "finance",
+    "color": "#007F50"
   },
   {
     "name": "boeing",
@@ -540,10 +1194,34 @@
     "color": "#005157"
   },
   {
+    "name": "bpg",
+    "title": "Banco Português de Gestão",
+    "category": "finance",
+    "color": "#0F82FF"
+  },
+  {
+    "name": "bpi",
+    "title": "BPI",
+    "category": "finance",
+    "color": "#DF2B1C"
+  },
+  {
+    "name": "bppb",
+    "title": "Banca Popolare di Puglia e Basilicata",
+    "category": "finance",
+    "color": "#3DA2DC"
+  },
+  {
     "name": "brave",
     "title": "Brave",
     "category": "technology",
     "color": "#FB542B"
+  },
+  {
+    "name": "bremerlandesbank",
+    "title": "Bremer Landesbank",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "britishairways",
@@ -552,16 +1230,58 @@
     "color": "#2E5C99"
   },
   {
+    "name": "broagersparekasse",
+    "title": "Broager Sparekasse",
+    "category": "finance",
+    "color": "#990000"
+  },
+  {
+    "name": "btv",
+    "title": "BTV Vier Länder Bank",
+    "category": "finance",
+    "color": "#E20320"
+  },
+  {
+    "name": "buddybank",
+    "title": "buddybank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "buffettifinance",
+    "title": "Buffetti Finance",
+    "category": "finance",
+    "color": "#004684"
+  },
+  {
     "name": "bugatti",
     "title": "Bugatti",
     "category": "automotive",
     "color": "#000000"
   },
   {
+    "name": "bulderbank",
+    "title": "Bulder Bank",
+    "category": "finance",
+    "color": "#FF4D5B"
+  },
+  {
+    "name": "bulgariandevelopmentbank",
+    "title": "Bulgarian Development Bank",
+    "category": "finance",
+    "color": "#414099"
+  },
+  {
     "name": "bun",
     "title": "Bun",
     "category": "development",
     "color": "#000000"
+  },
+  {
+    "name": "bundesbank",
+    "title": "Deutsche Bundesbank",
+    "category": "finance",
+    "color": "#0066A5"
   },
   {
     "name": "bunq",
@@ -588,16 +1308,112 @@
     "color": "#A8B9CC"
   },
   {
+    "name": "c24",
+    "title": "C24",
+    "category": "finance",
+    "color": "#002646"
+  },
+  {
     "name": "cadillac",
     "title": "Cadillac",
     "category": "automotive",
     "color": "#000000"
   },
   {
+    "name": "caissedepargne",
+    "title": "Caisse d'Epargne",
+    "category": "finance",
+    "color": "#CF3733"
+  },
+  {
     "name": "caixabank",
     "title": "CaixaBank",
     "category": "finance",
     "color": "#007EAE"
+  },
+  {
+    "name": "caixabenicarlo",
+    "title": "Caixa Benicarló",
+    "category": "finance",
+    "color": "#79A12E"
+  },
+  {
+    "name": "caixageraldedepositos",
+    "title": "Caixa Geral de Depósitos",
+    "category": "finance",
+    "color": "#0372CE"
+  },
+  {
+    "name": "caixaguissona",
+    "title": "CaixaGuissona",
+    "category": "finance",
+    "color": "#FFA400"
+  },
+  {
+    "name": "caixalavall",
+    "title": "Caixa Rural La Vall",
+    "category": "finance",
+    "color": "#016143"
+  },
+  {
+    "name": "caixalmassora",
+    "title": "Caixalmassora",
+    "category": "finance",
+    "color": "#62BE01"
+  },
+  {
+    "name": "caixapopular",
+    "title": "Caixa Popular",
+    "category": "finance",
+    "color": "#00754A"
+  },
+  {
+    "name": "caixarurallescoves",
+    "title": "Caixa Rural les Coves",
+    "category": "finance",
+    "color": "#005D40"
+  },
+  {
+    "name": "caixavinaros",
+    "title": "Caixa Vinaròs",
+    "category": "finance",
+    "color": "#F90304"
+  },
+  {
+    "name": "cajamar",
+    "title": "Grupo Cajamar",
+    "category": "finance",
+    "color": "#008196"
+  },
+  {
+    "name": "cajarural",
+    "title": "Caja Rural",
+    "category": "finance",
+    "color": "#FECB01"
+  },
+  {
+    "name": "cajaruralcentral",
+    "title": "Caja Rural Central",
+    "category": "finance",
+    "color": "#7CC100"
+  },
+  {
+    "name": "cajasiete",
+    "title": "Cajasiete",
+    "category": "finance",
+    "color": "#7DFF00"
+  },
+  {
+    "name": "cajaviva",
+    "title": "Cajaviva",
+    "category": "finance",
+    "color": "#008C69"
+  },
+  {
+    "name": "carifermo",
+    "title": "Carifermo",
+    "category": "finance",
+    "color": "#20945B"
   },
   {
     "name": "carlsberggroup",
@@ -618,16 +1434,112 @@
     "color": "#00C244"
   },
   {
+    "name": "cassacentrale",
+    "title": "Cassa Centrale",
+    "category": "finance",
+    "color": "#005366"
+  },
+  {
+    "name": "cassadiravenna",
+    "title": "La Cassa di Ravenna",
+    "category": "finance",
+    "color": "#016B2D"
+  },
+  {
+    "name": "cassalombarda",
+    "title": "Cassa Lombarda",
+    "category": "finance",
+    "color": "#005433"
+  },
+  {
+    "name": "castellbank",
+    "title": "Fürstlich Castell'sche Bank",
+    "category": "finance",
+    "color": "#D0043C"
+  },
+  {
     "name": "caterpillar",
     "title": "Caterpillar",
     "category": "other",
     "color": "#FFCD11"
   },
   {
+    "name": "cbc",
+    "title": "CBC",
+    "category": "finance",
+    "color": "#00AEEF"
+  },
+  {
+    "name": "cbnk",
+    "title": "CBNK",
+    "category": "finance",
+    "color": "#2D3F51"
+  },
+  {
+    "name": "ccamcadaval",
+    "title": "Caixa de Crédito Agrícola",
+    "category": "finance",
+    "color": "#9C301E"
+  },
+  {
+    "name": "ccamleiria",
+    "title": "Caixa de Crédito Agrícola de Leiria",
+    "category": "finance",
+    "color": "#124AA4"
+  },
+  {
+    "name": "ccamlourinha",
+    "title": "Caixa de Crédito Agrícola",
+    "category": "finance",
+    "color": "#3F8141"
+  },
+  {
+    "name": "ccamtorresvedras",
+    "title": "Caixa de Crédito Agrícola de Torres Vedras",
+    "category": "finance",
+    "color": "#004B2D"
+  },
+  {
+    "name": "ccbank",
+    "title": "Central Cooperative Bank",
+    "category": "finance",
+    "color": "#00529B"
+  },
+  {
+    "name": "ccf",
+    "title": "CCF",
+    "category": "finance",
+    "color": "#003565"
+  },
+  {
+    "name": "cecabank",
+    "title": "Cecabank",
+    "category": "finance",
+    "color": "#00395D"
+  },
+  {
     "name": "cecbank",
     "title": "CEC Bank",
     "category": "finance",
     "color": "#113D10"
+  },
+  {
+    "name": "cemah",
+    "title": "CEMAH",
+    "category": "finance",
+    "color": "#9CB9D7"
+  },
+  {
+    "name": "cetelem",
+    "title": "Cetelem",
+    "category": "finance",
+    "color": "#1C7C35"
+  },
+  {
+    "name": "chaabibank",
+    "title": "Chaabi Bank",
+    "category": "finance",
+    "color": "#391507"
   },
   {
     "name": "chakraui",
@@ -640,6 +1552,12 @@
     "title": "Chase",
     "category": "finance",
     "color": "#117ACA"
+  },
+  {
+    "name": "cherrybank",
+    "title": "Cherry Bank",
+    "category": "finance",
+    "color": "#FC2438"
   },
   {
     "name": "chevrolet",
@@ -660,6 +1578,12 @@
     "color": "#007C82"
   },
   {
+    "name": "circlek",
+    "title": "Circle K",
+    "category": "shopping",
+    "color": "#D61A0C"
+  },
+  {
     "name": "cisco",
     "title": "Cisco",
     "category": "technology",
@@ -676,6 +1600,12 @@
     "title": "Citroën",
     "category": "automotive",
     "color": "#DA291C"
+  },
+  {
+    "name": "civibank",
+    "title": "CiviBank",
+    "category": "finance",
+    "color": "#E63027"
   },
   {
     "name": "claude",
@@ -726,16 +1656,40 @@
     "color": "#D00013"
   },
   {
+    "name": "cofidis",
+    "title": "Cofidis",
+    "category": "finance",
+    "color": "#F80031"
+  },
+  {
     "name": "coinbase",
     "title": "Coinbase",
     "category": "finance",
     "color": "#0052FF"
   },
   {
+    "name": "colonya",
+    "title": "Colonya Caixa Pollença",
+    "category": "finance",
+    "color": "#1C1D4B"
+  },
+  {
+    "name": "comdirect",
+    "title": "comdirect",
+    "category": "finance",
+    "color": "#231F20"
+  },
+  {
     "name": "commerzbank",
     "title": "Commerzbank",
     "category": "finance",
     "color": "#FFCC33"
+  },
+  {
+    "name": "connectpay",
+    "title": "ConnectPay",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "consorsbank",
@@ -754,6 +1708,12 @@
     "title": "Co-op",
     "category": "shopping",
     "color": "#00B1E7"
+  },
+  {
+    "name": "coopbank",
+    "title": "Coop Bank",
+    "category": "finance",
+    "color": "#A32428"
   },
   {
     "name": "cooppank",
@@ -780,6 +1740,18 @@
     "color": "#00599C"
   },
   {
+    "name": "creand",
+    "title": "Creand",
+    "category": "finance",
+    "color": "#369125"
+  },
+  {
+    "name": "creatis",
+    "title": "Creatis",
+    "category": "finance",
+    "color": "#F9B233"
+  },
+  {
     "name": "creativecommons",
     "title": "Creative Commons",
     "category": "other",
@@ -792,10 +1764,28 @@
     "color": "#00421E"
   },
   {
+    "name": "crediabank",
+    "title": "CrediaBank",
+    "category": "finance",
+    "color": "#001EBA"
+  },
+  {
     "name": "creditagricole",
     "title": "Crédit Agricole",
     "category": "finance",
     "color": "#006F4E"
+  },
+  {
+    "name": "creditcooperatif",
+    "title": "Crédit Coopératif",
+    "category": "finance",
+    "color": "#646567"
+  },
+  {
+    "name": "creditmunicipal",
+    "title": "Crédit Municipal",
+    "category": "finance",
+    "color": "#D23641"
   },
   {
     "name": "creditmutuel",
@@ -804,10 +1794,70 @@
     "color": "#000000"
   },
   {
+    "name": "creditoagricola",
+    "title": "Crédito Agrícola",
+    "category": "finance",
+    "color": "#00975A"
+  },
+  {
+    "name": "creditoattivo",
+    "title": "Banca Credito Attivo",
+    "category": "finance",
+    "color": "#CDDAE9"
+  },
+  {
+    "name": "creditopopolare",
+    "title": "Banca di Credito Popolare",
+    "category": "finance",
+    "color": "#DA2128"
+  },
+  {
+    "name": "creditosportivo",
+    "title": "Istituto per il Credito Sportivo",
+    "category": "finance",
+    "color": "#607480"
+  },
+  {
+    "name": "crelan",
+    "title": "Crelan",
+    "category": "finance",
+    "color": "#C4D600"
+  },
+  {
+    "name": "crfossano",
+    "title": "Cassa di Risparmio di Fossano",
+    "category": "finance",
+    "color": "#B2D34B"
+  },
+  {
+    "name": "croatiabanka",
+    "title": "Croatia banka",
+    "category": "finance",
+    "color": "#E4011E"
+  },
+  {
+    "name": "cronbank",
+    "title": "Cronbank",
+    "category": "finance",
+    "color": "#DF0029"
+  },
+  {
+    "name": "crorvieto",
+    "title": "Cassa di Risparmio di Orvieto",
+    "category": "finance",
+    "color": "#08825F"
+  },
+  {
     "name": "crunchyroll",
     "title": "Crunchyroll",
     "category": "entertainment",
     "color": "#FF5E00"
+  },
+  {
+    "name": "crvolterra",
+    "title": "Cassa di Risparmio di Volterra",
+    "category": "finance",
+    "color": "#558F26"
   },
   {
     "name": "csob",
@@ -816,16 +1866,34 @@
     "color": "#0097DB"
   },
   {
+    "name": "csrbancaditalia",
+    "title": "Cassa di Sovvenzioni e Risparmio",
+    "category": "finance",
+    "color": "#E5EEF3"
+  },
+  {
     "name": "css",
     "title": "CSS",
     "category": "development",
     "color": "#663399"
   },
   {
+    "name": "culturabank",
+    "title": "Cultura Bank",
+    "category": "finance",
+    "color": "#718F40"
+  },
+  {
     "name": "cursor",
     "title": "Cursor",
     "category": "development",
     "color": "#26251E"
+  },
+  {
+    "name": "cvwprivatbank",
+    "title": "CVW-Privatbank",
+    "category": "finance",
+    "color": "#78BE20"
   },
   {
     "name": "cypress",
@@ -882,6 +1950,18 @@
     "color": "#F8F8F5"
   },
   {
+    "name": "dbsbank",
+    "title": "DBS Bank",
+    "category": "finance",
+    "color": "#E7792B"
+  },
+  {
+    "name": "dcommercebank",
+    "title": "D Commerce Bank",
+    "category": "finance",
+    "color": "#184286"
+  },
+  {
     "name": "deepseek",
     "title": "DeepSeek",
     "category": "technology",
@@ -916,6 +1996,12 @@
     "title": "Delta",
     "category": "travel",
     "color": "#003366"
+  },
+  {
+    "name": "denlillebikube",
+    "title": "Den lille Bikube",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "deno",
@@ -996,6 +2082,24 @@
     "color": "#000000"
   },
   {
+    "name": "djurslandsbank",
+    "title": "Djurslands Bank",
+    "category": "finance",
+    "color": "#005B67"
+  },
+  {
+    "name": "dkb",
+    "title": "DKB",
+    "category": "finance",
+    "color": "#148DEA"
+  },
+  {
+    "name": "dkm",
+    "title": "DKM Darlehnskasse Münster",
+    "category": "finance",
+    "color": "#485150"
+  },
+  {
     "name": "dm",
     "title": "dm",
     "category": "shopping",
@@ -1014,6 +2118,18 @@
     "color": "#2496ED"
   },
   {
+    "name": "dolomitenbank",
+    "title": "Dolomitenbank",
+    "category": "finance",
+    "color": "#F49213"
+  },
+  {
+    "name": "donnerreuschel",
+    "title": "Donner & Reuschel",
+    "category": "finance",
+    "color": "#124777"
+  },
+  {
     "name": "doordash",
     "title": "DoorDash",
     "category": "food",
@@ -1030,6 +2146,18 @@
     "title": ".NET",
     "category": "development",
     "color": "#512BD4"
+  },
+  {
+    "name": "dragsholmsparekasse",
+    "title": "Dragsholm Sparekasse",
+    "category": "finance",
+    "color": "#696A6C"
+  },
+  {
+    "name": "drangedalsparebank",
+    "title": "Drangedal Sparebank",
+    "category": "finance",
+    "color": "#00605A"
   },
   {
     "name": "dribbble",
@@ -1098,6 +2226,12 @@
     "color": "#E53238"
   },
   {
+    "name": "ebs",
+    "title": "EBS",
+    "category": "finance",
+    "color": "#E2222A"
+  },
+  {
     "name": "eclipseide",
     "title": "Eclipse IDE",
     "category": "other",
@@ -1110,10 +2244,28 @@
     "color": "#1B66B3"
   },
   {
+    "name": "edekabank",
+    "title": "Edekabank",
+    "category": "finance",
+    "color": "#004B69"
+  },
+  {
     "name": "edx",
     "title": "edX",
     "category": "other",
     "color": "#02262B"
+  },
+  {
+    "name": "eika",
+    "title": "Eika",
+    "category": "finance",
+    "color": "#89BD23"
+  },
+  {
+    "name": "ekobanken",
+    "title": "Ekobanken",
+    "category": "finance",
+    "color": "#92278F"
   },
   {
     "name": "electron",
@@ -1128,6 +2280,12 @@
     "color": "#000000"
   },
   {
+    "name": "ellwangergeiger",
+    "title": "Bankhaus Ellwanger & Geiger",
+    "category": "finance",
+    "color": "#EFDFBA"
+  },
+  {
     "name": "emirates",
     "title": "Emirates",
     "category": "travel",
@@ -1138,6 +2296,18 @@
     "title": "Epic Games",
     "category": "entertainment",
     "color": "#313131"
+  },
+  {
+    "name": "epirusbank",
+    "title": "Epirus Bank",
+    "category": "finance",
+    "color": "#243974"
+  },
+  {
+    "name": "ersel",
+    "title": "Ersel",
+    "category": "finance",
+    "color": "#E94E1B"
   },
   {
     "name": "erstebank",
@@ -1152,10 +2322,28 @@
     "color": "#4B32C3"
   },
   {
+    "name": "esso",
+    "title": "Esso",
+    "category": "shopping",
+    "color": "#0E52A5"
+  },
+  {
+    "name": "ethikbank",
+    "title": "EthikBank",
+    "category": "finance",
+    "color": "#FBB900"
+  },
+  {
     "name": "etihadairways",
     "title": "Etihad Airways",
     "category": "travel",
     "color": "#BD8B13"
+  },
+  {
+    "name": "etnedalsparebank",
+    "title": "Etnedal Sparebank",
+    "category": "finance",
+    "color": "#A5A9AC"
   },
   {
     "name": "etsy",
@@ -1164,10 +2352,64 @@
     "color": "#F16521"
   },
   {
+    "name": "eurobank",
+    "title": "Eurobank",
+    "category": "finance",
+    "color": "#E53238"
+  },
+  {
+    "name": "eurocajarural",
+    "title": "Eurocaja Rural",
+    "category": "finance",
+    "color": "#02835E"
+  },
+  {
+    "name": "eurocard",
+    "title": "Eurocard",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "euromobiliare",
+    "title": "Banca Euromobiliare",
+    "category": "finance",
+    "color": "#003053"
+  },
+  {
+    "name": "europabank",
+    "title": "Europabank",
+    "category": "finance",
+    "color": "#FFF22D"
+  },
+  {
+    "name": "evangelischebank",
+    "title": "Evangelische Bank",
+    "category": "finance",
+    "color": "#5A2973"
+  },
+  {
+    "name": "evenordbank",
+    "title": "evenord-bank",
+    "category": "finance",
+    "color": "#616B6D"
+  },
+  {
     "name": "evernote",
     "title": "Evernote",
     "category": "technology",
     "color": "#00A82D"
+  },
+  {
+    "name": "evjeoghornnes",
+    "title": "Evje og Hornnes Sparebank",
+    "category": "finance",
+    "color": "#84BC26"
+  },
+  {
+    "name": "eximbancaromaneasca",
+    "title": "Exim Banca Românească",
+    "category": "finance",
+    "color": "#005CAB"
   },
   {
     "name": "expedia",
@@ -1182,6 +2424,12 @@
     "color": "#0A0A0A"
   },
   {
+    "name": "extrabanca",
+    "title": "Extrabanca",
+    "category": "finance",
+    "color": "#D31145"
+  },
+  {
     "name": "f1",
     "title": "F1",
     "category": "sports",
@@ -1194,16 +2442,46 @@
     "color": "#1877F2"
   },
   {
+    "name": "facitbank",
+    "title": "Facit Bank",
+    "category": "finance",
+    "color": "#B3DFF5"
+  },
+  {
+    "name": "faelleskassen",
+    "title": "Fælleskassen",
+    "category": "finance",
+    "color": "#436B7D"
+  },
+  {
+    "name": "fanasparebank",
+    "title": "Fana Sparebank",
+    "category": "finance",
+    "color": "#FF8500"
+  },
+  {
     "name": "fandango",
     "title": "Fandango",
     "category": "entertainment",
     "color": "#FF7300"
   },
   {
+    "name": "fanosparekasse",
+    "title": "Fanø Sparekasse",
+    "category": "finance",
+    "color": "#231F20"
+  },
+  {
     "name": "fastapi",
     "title": "FastAPI",
     "category": "development",
     "color": "#009688"
+  },
+  {
+    "name": "fasterandelskasse",
+    "title": "Faster Andelskasse",
+    "category": "finance",
+    "color": "#7BC043"
   },
   {
     "name": "fedex",
@@ -1216,6 +2494,12 @@
     "title": "Ferrari",
     "category": "automotive",
     "color": "#D40000"
+  },
+  {
+    "name": "ferratumbank",
+    "title": "Ferratum Bank",
+    "category": "finance",
+    "color": "#48A9C9"
   },
   {
     "name": "fiat",
@@ -1248,6 +2532,12 @@
     "color": "#002D62"
   },
   {
+    "name": "findomestic",
+    "title": "Findomestic",
+    "category": "finance",
+    "color": "#0C9832"
+  },
+  {
     "name": "finductive",
     "title": "Finductive",
     "category": "finance",
@@ -1258,6 +2548,18 @@
     "title": "Fineco",
     "category": "finance",
     "color": "#00549F"
+  },
+  {
+    "name": "finnairplus",
+    "title": "Finnair Plus",
+    "category": "travel",
+    "color": "#0B1560"
+  },
+  {
+    "name": "finom",
+    "title": "Finom",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "firebase",
@@ -1284,6 +2586,18 @@
     "color": "#3BABC3"
   },
   {
+    "name": "flekkefjordsparebank",
+    "title": "Flekkefjord Sparebank",
+    "category": "finance",
+    "color": "#004489"
+  },
+  {
+    "name": "flessabank",
+    "title": "Flessabank",
+    "category": "finance",
+    "color": "#006AB3"
+  },
+  {
     "name": "flutter",
     "title": "Flutter",
     "category": "development",
@@ -1296,16 +2610,40 @@
     "color": "#E1A925"
   },
   {
+    "name": "folkesparekassen",
+    "title": "Folkesparekassen",
+    "category": "finance",
+    "color": "#931C5C"
+  },
+  {
     "name": "foodpanda",
     "title": "foodpanda",
     "category": "food",
     "color": "#D70F64"
   },
   {
+    "name": "forbrugsforeningen",
+    "title": "Forbrugsforeningen",
+    "category": "finance",
+    "color": "#6B97CC"
+  },
+  {
     "name": "ford",
     "title": "Ford",
     "category": "automotive",
     "color": "#00274E"
+  },
+  {
+    "name": "forex",
+    "title": "Forex",
+    "category": "finance",
+    "color": "#EFC932"
+  },
+  {
+    "name": "foroyabanki",
+    "title": "Føroya Banki",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "fortnite",
@@ -1320,16 +2658,64 @@
     "color": "#88C648"
   },
   {
+    "name": "frankfurterbankgesellschaft",
+    "title": "Frankfurter Bankgesellschaft",
+    "category": "finance",
+    "color": "#074C85"
+  },
+  {
+    "name": "frorupandelskasse",
+    "title": "Frørup Andelskasse",
+    "category": "finance",
+    "color": "#00A723"
+  },
+  {
+    "name": "froslevmollerup",
+    "title": "Frøslev-Mollerup Sparekasse",
+    "category": "finance",
+    "color": "#009E57"
+  },
+  {
+    "name": "fuggerprivatbank",
+    "title": "Fürst Fugger Privatbank",
+    "category": "finance",
+    "color": "#003460"
+  },
+  {
     "name": "fujifilm",
     "title": "Fujifilm",
     "category": "technology",
     "color": "#FB0020"
   },
   {
+    "name": "fynskebank",
+    "title": "Fynske Bank",
+    "category": "finance",
+    "color": "#7FB2B5"
+  },
+  {
+    "name": "fyrst",
+    "title": "FYRST",
+    "category": "finance",
+    "color": "#1A1919"
+  },
+  {
+    "name": "gablersaliter",
+    "title": "Gabler-Saliter Bank",
+    "category": "finance",
+    "color": "#B6935E"
+  },
+  {
     "name": "garmin",
     "title": "Garmin",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "gebrmartin",
+    "title": "Bankhaus Gebr. Martin",
+    "category": "finance",
+    "color": "#18252E"
   },
   {
     "name": "gemini",
@@ -1344,6 +2730,12 @@
     "color": "#0870D8"
   },
   {
+    "name": "generalibank",
+    "title": "Generali Bank",
+    "category": "finance",
+    "color": "#87888A"
+  },
+  {
     "name": "genius",
     "title": "Genius",
     "category": "entertainment",
@@ -1354,6 +2746,12 @@
     "title": "Genome",
     "category": "finance",
     "color": "#5F4AE5"
+  },
+  {
+    "name": "gildeskalsparebank",
+    "title": "Gildeskål Sparebank",
+    "category": "finance",
+    "color": "#437321"
   },
   {
     "name": "git",
@@ -1386,10 +2784,22 @@
     "color": "#E24329"
   },
   {
+    "name": "globecard",
+    "title": "GlobeCard",
+    "category": "finance",
+    "color": "#666666"
+  },
+  {
     "name": "glovo",
     "title": "Glovo",
     "category": "food",
     "color": "#F2CC38"
+  },
+  {
+    "name": "glsbank",
+    "title": "GLS Bank",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "gmail",
@@ -1554,6 +2964,12 @@
     "color": "#101010"
   },
   {
+    "name": "gorenjskabanka",
+    "title": "Gorenjska banka",
+    "category": "finance",
+    "color": "#D6AD68"
+  },
+  {
     "name": "grab",
     "title": "Grab",
     "category": "travel",
@@ -1566,10 +2982,22 @@
     "color": "#F46800"
   },
   {
+    "name": "granitbank",
+    "title": "Gránit Bank",
+    "category": "finance",
+    "color": "#695FFF"
+  },
+  {
     "name": "graphql",
     "title": "GraphQL",
     "category": "development",
     "color": "#E10098"
+  },
+  {
+    "name": "grenkebank",
+    "title": "GRENKE Bank",
+    "category": "finance",
+    "color": "#40637E"
   },
   {
     "name": "grok",
@@ -1578,16 +3006,46 @@
     "color": "#050505"
   },
   {
+    "name": "grongsparebank",
+    "title": "Grong Sparebank",
+    "category": "finance",
+    "color": "#817672"
+  },
+  {
+    "name": "gronlandsbanken",
+    "title": "GrønlandsBANKEN",
+    "category": "finance",
+    "color": "#1E5099"
+  },
+  {
     "name": "groupon",
     "title": "Groupon",
     "category": "shopping",
     "color": "#53A318"
   },
   {
+    "name": "gruesparebank",
+    "title": "Grue Sparebank",
+    "category": "finance",
+    "color": "#006F51"
+  },
+  {
+    "name": "guberbanca",
+    "title": "Guber Banca",
+    "category": "finance",
+    "color": "#5973F6"
+  },
+  {
     "name": "hackernews",
     "title": "Hacker News",
     "category": "development",
     "color": "#FF6600"
+  },
+  {
+    "name": "haltdalensparebank",
+    "title": "Haltdalen Sparebank",
+    "category": "finance",
+    "color": "#00684B"
   },
   {
     "name": "handelsbanken",
@@ -1608,10 +3066,28 @@
     "color": "#2962FF"
   },
   {
+    "name": "haugesundsparebank",
+    "title": "Haugesund Sparebank",
+    "category": "finance",
+    "color": "#2E47E5"
+  },
+  {
+    "name": "hausbank",
+    "title": "Hausbank",
+    "category": "finance",
+    "color": "#6B7276"
+  },
+  {
     "name": "hbo",
     "title": "HBO",
     "category": "entertainment",
     "color": "#000000"
+  },
+  {
+    "name": "hegrasparebank",
+    "title": "Hegra Sparebank",
+    "category": "finance",
+    "color": "#255892"
   },
   {
     "name": "hellobank",
@@ -1656,6 +3132,24 @@
     "color": "#1E4380"
   },
   {
+    "name": "hoernerbank",
+    "title": "Hoerner Bank",
+    "category": "finance",
+    "color": "#E8C1BD"
+  },
+  {
+    "name": "holandogsetskog",
+    "title": "Høland og Setskog Sparebank",
+    "category": "finance",
+    "color": "#065D1E"
+  },
+  {
+    "name": "holvi",
+    "title": "Holvi",
+    "category": "finance",
+    "color": "#23282D"
+  },
+  {
     "name": "homebrew",
     "title": "Homebrew",
     "category": "development",
@@ -1678,6 +3172,12 @@
     "title": "HP",
     "category": "technology",
     "color": "#0096D6"
+  },
+  {
+    "name": "hpb",
+    "title": "HPB",
+    "category": "finance",
+    "color": "#EC1C24"
   },
   {
     "name": "hsbc",
@@ -1710,10 +3210,34 @@
     "color": "#FFD21E"
   },
   {
+    "name": "hvidbjergbank",
+    "title": "Hvidbjerg Bank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "hype",
+    "title": "Hype",
+    "category": "finance",
+    "color": "#163CFF"
+  },
+  {
     "name": "hyponoe",
     "title": "HYPO NOE",
     "category": "finance",
     "color": "#003874"
+  },
+  {
+    "name": "hypoooe",
+    "title": "HYPO Oberösterreich",
+    "category": "finance",
+    "color": "#0078C0"
+  },
+  {
+    "name": "hypotirol",
+    "title": "Hypo Tirol",
+    "category": "finance",
+    "color": "#1A3374"
   },
   {
     "name": "hypovereinsbank",
@@ -1722,10 +3246,34 @@
     "color": "#000000"
   },
   {
+    "name": "hypovorarlberg",
+    "title": "Hypo Vorarlberg",
+    "category": "finance",
+    "color": "#135192"
+  },
+  {
     "name": "hyundai",
     "title": "Hyundai",
     "category": "automotive",
     "color": "#002C5E"
+  },
+  {
+    "name": "ibanfirst",
+    "title": "iBanFirst",
+    "category": "finance",
+    "color": "#8F40FF"
+  },
+  {
+    "name": "ibankbg",
+    "title": "iBank",
+    "category": "finance",
+    "color": "#231F20"
+  },
+  {
+    "name": "ibbodensee",
+    "title": "Internationales Bankhaus Bodensee",
+    "category": "finance",
+    "color": "#326EAA"
   },
   {
     "name": "ibercaja",
@@ -1740,10 +3288,40 @@
     "color": "#D7192D"
   },
   {
+    "name": "iblbanca",
+    "title": "IBL Banca",
+    "category": "finance",
+    "color": "#004982"
+  },
+  {
+    "name": "ibm",
+    "title": "IBM",
+    "category": "technology",
+    "color": "#000000"
+  },
+  {
+    "name": "icabanken",
+    "title": "ICA Banken",
+    "category": "finance",
+    "color": "#EB1F07"
+  },
+  {
     "name": "icloud",
     "title": "iCloud",
     "category": "technology",
     "color": "#3693F3"
+  },
+  {
+    "name": "iconto",
+    "title": "iConto",
+    "category": "finance",
+    "color": "#C2CE03"
+  },
+  {
+    "name": "igeadigitalbank",
+    "title": "Igea Digital Bank",
+    "category": "finance",
+    "color": "#DEDD34"
   },
   {
     "name": "iheartradio",
@@ -1752,16 +3330,46 @@
     "color": "#C6002B"
   },
   {
+    "name": "ikanobank",
+    "title": "Ikano Bank",
+    "category": "finance",
+    "color": "#ED1C24"
+  },
+  {
     "name": "ikea",
     "title": "IKEA",
     "category": "shopping",
     "color": "#0058A3"
   },
   {
+    "name": "illimity",
+    "title": "illimity",
+    "category": "finance",
+    "color": "#FF00FF"
+  },
+  {
+    "name": "imagin",
+    "title": "imagin",
+    "category": "finance",
+    "color": "#1A1A1A"
+  },
+  {
     "name": "imdb",
     "title": "IMDb",
     "category": "entertainment",
     "color": "#F5C518"
+  },
+  {
+    "name": "imprebanca",
+    "title": "Imprebanca",
+    "category": "finance",
+    "color": "#0D5894"
+  },
+  {
+    "name": "indo",
+    "title": "Indó",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "infiniti",
@@ -1774,6 +3382,12 @@
     "title": "ING",
     "category": "finance",
     "color": "#000066"
+  },
+  {
+    "name": "ingo",
+    "title": "INGO",
+    "category": "shopping",
+    "color": "#FF7000"
   },
   {
     "name": "insomnia",
@@ -1812,10 +3426,28 @@
     "color": "#6AFDEF"
   },
   {
+    "name": "intesasanpaolo",
+    "title": "Intesa Sanpaolo",
+    "category": "finance",
+    "color": "#E04511"
+  },
+  {
+    "name": "inversis",
+    "title": "Inversis",
+    "category": "finance",
+    "color": "#0D6993"
+  },
+  {
     "name": "ios",
     "title": "iOS",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "isbank",
+    "title": "İşbank",
+    "category": "finance",
+    "color": "#003D7E"
   },
   {
     "name": "islandsbanki",
@@ -1830,6 +3462,12 @@
     "color": "#009DE0"
   },
   {
+    "name": "isybank",
+    "title": "isybank",
+    "category": "finance",
+    "color": "#1B99FB"
+  },
+  {
     "name": "itchdotio",
     "title": "Itch.io",
     "category": "entertainment",
@@ -1842,6 +3480,18 @@
     "color": "#1554FF"
   },
   {
+    "name": "jaerensparebank",
+    "title": "Jæren Sparebank",
+    "category": "finance",
+    "color": "#5FB1BD"
+  },
+  {
+    "name": "jakmedlemsbank",
+    "title": "JAK Medlemsbank",
+    "category": "finance",
+    "color": "#0E6946"
+  },
+  {
     "name": "japanairlines",
     "title": "Japan Airlines",
     "category": "travel",
@@ -1852,6 +3502,12 @@
     "title": "JavaScript",
     "category": "development",
     "color": "#F7DF1E"
+  },
+  {
+    "name": "jbf",
+    "title": "Jbf",
+    "category": "finance",
+    "color": "#03656F"
   },
   {
     "name": "jbl",
@@ -1914,9 +3570,33 @@
     "color": "#0769AD"
   },
   {
+    "name": "jsafrasarasin",
+    "title": "J. Safra Sarasin",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "json",
     "title": "JSON",
     "category": "development",
+    "color": "#000000"
+  },
+  {
+    "name": "jtdirektbank",
+    "title": "J&T Direktbank",
+    "category": "finance",
+    "color": "#919294"
+  },
+  {
+    "name": "juliusbaer",
+    "title": "Julius Bär",
+    "category": "finance",
+    "color": "#004896"
+  },
+  {
+    "name": "juni",
+    "title": "Juni",
+    "category": "finance",
     "color": "#000000"
   },
   {
@@ -1930,6 +3610,18 @@
     "title": "Just Eat",
     "category": "food",
     "color": "#FF8000"
+  },
+  {
+    "name": "jutlanderbank",
+    "title": "Jutlander Bank",
+    "category": "finance",
+    "color": "#C52C08"
+  },
+  {
+    "name": "jyskebank",
+    "title": "Jyske Bank",
+    "category": "finance",
+    "color": "#006140"
   },
   {
     "name": "kakaotalk",
@@ -1950,6 +3642,18 @@
     "color": "#0097DB"
   },
   {
+    "name": "kdbank",
+    "title": "KD-Bank",
+    "category": "finance",
+    "color": "#B0B70F"
+  },
+  {
+    "name": "keytradebank",
+    "title": "Keytrade Bank",
+    "category": "finance",
+    "color": "#00A0D0"
+  },
+  {
     "name": "kfc",
     "title": "KFC",
     "category": "food",
@@ -1960,6 +3664,12 @@
     "title": "Khan Academy",
     "category": "other",
     "color": "#14BF96"
+  },
+  {
+    "name": "khbank",
+    "title": "K&H",
+    "category": "finance",
+    "color": "#00AEEF"
   },
   {
     "name": "kia",
@@ -1992,6 +3702,12 @@
     "color": "#00A1DE"
   },
   {
+    "name": "klpbanken",
+    "title": "KLP Banken",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "knab",
     "title": "Knab",
     "category": "finance",
@@ -2010,10 +3726,22 @@
     "color": "#E60028"
   },
   {
+    "name": "kontist",
+    "title": "Kontist",
+    "category": "finance",
+    "color": "#5A2FB1"
+  },
+  {
     "name": "kotlin",
     "title": "Kotlin",
     "category": "development",
     "color": "#7F52FF"
+  },
+  {
+    "name": "kreditbanken",
+    "title": "Kreditbanken",
+    "category": "finance",
+    "color": "#00AB67"
   },
   {
     "name": "ktm",
@@ -2028,16 +3756,70 @@
     "color": "#326CE5"
   },
   {
+    "name": "kurhessischelandbank",
+    "title": "Kurhessische Landbank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "kutxabank",
+    "title": "Kutxabank",
+    "category": "finance",
+    "color": "#0D0D0D"
+  },
+  {
+    "name": "kvika",
+    "title": "Kvika",
+    "category": "finance",
+    "color": "#A18357"
+  },
+  {
+    "name": "kvinesdalsparebank",
+    "title": "Kvinesdal Sparebank",
+    "category": "finance",
+    "color": "#F26522"
+  },
+  {
+    "name": "labanquepostale",
+    "title": "La Banque Postale",
+    "category": "finance",
+    "color": "#39A8E5"
+  },
+  {
+    "name": "laboralkutxa",
+    "title": "Laboral Kutxa",
+    "category": "finance",
+    "color": "#4D2B4F"
+  },
+  {
+    "name": "laegernesbank",
+    "title": "Lægernes Bank",
+    "category": "finance",
+    "color": "#1B3B5F"
+  },
+  {
     "name": "lamborghini",
     "title": "Lamborghini",
     "category": "automotive",
     "color": "#B6A272"
   },
   {
+    "name": "landkreditt",
+    "title": "Landkreditt Bank",
+    "category": "finance",
+    "color": "#F4A200"
+  },
+  {
     "name": "landsbankinn",
     "title": "Landsbankinn",
     "category": "finance",
     "color": "#FF0000"
+  },
+  {
+    "name": "lanogspar",
+    "title": "Lån & Spar Bank",
+    "category": "finance",
+    "color": "#0F0815"
   },
   {
     "name": "lansforsakringar",
@@ -2056,6 +3838,24 @@
     "title": "Last.fm",
     "category": "entertainment",
     "color": "#D51007"
+  },
+  {
+    "name": "lazard",
+    "title": "Lazard",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "lbbw",
+    "title": "LBBW",
+    "category": "finance",
+    "color": "#123250"
+  },
+  {
+    "name": "lcl",
+    "title": "LCL",
+    "category": "finance",
+    "color": "#272E80"
   },
   {
     "name": "leagueoflegends",
@@ -2094,6 +3894,18 @@
     "color": "#202830"
   },
   {
+    "name": "levobank",
+    "title": "levoBank",
+    "category": "finance",
+    "color": "#1961B5"
+  },
+  {
+    "name": "lexware",
+    "title": "Lexware",
+    "category": "finance",
+    "color": "#FF4554"
+  },
+  {
     "name": "lg",
     "title": "LG",
     "category": "technology",
@@ -2112,10 +3924,34 @@
     "color": "#202020"
   },
   {
+    "name": "librabank",
+    "title": "Libra Internet Bank",
+    "category": "finance",
+    "color": "#231F20"
+  },
+  {
     "name": "lidl",
     "title": "Lidl",
     "category": "shopping",
     "color": "#0050AA"
+  },
+  {
+    "name": "ligabank",
+    "title": "LIGA Bank",
+    "category": "finance",
+    "color": "#00549E"
+  },
+  {
+    "name": "lillesandssparebank",
+    "title": "Lillesands Sparebank",
+    "category": "finance",
+    "color": "#6A6D71"
+  },
+  {
+    "name": "lillestrombanken",
+    "title": "LillestrømBanken",
+    "category": "finance",
+    "color": "#E9292F"
   },
   {
     "name": "line",
@@ -2148,10 +3984,22 @@
     "color": "#003778"
   },
   {
+    "name": "lispay",
+    "title": "LisPay",
+    "category": "finance",
+    "color": "#0047BB"
+  },
+  {
     "name": "listmonk",
     "title": "listmonk",
     "category": "development",
     "color": "#0055D4"
+  },
+  {
+    "name": "lku",
+    "title": "LKU",
+    "category": "finance",
+    "color": "#93C844"
   },
   {
     "name": "llb",
@@ -2166,6 +4014,30 @@
     "color": "#6E7EF3"
   },
   {
+    "name": "lollandsbank",
+    "title": "Lollands Bank",
+    "category": "finance",
+    "color": "#009844"
+  },
+  {
+    "name": "lomervarde",
+    "title": "LO Mervärde",
+    "category": "finance",
+    "color": "#D1111B"
+  },
+  {
+    "name": "lon",
+    "title": "LON",
+    "category": "finance",
+    "color": "#5EA39A"
+  },
+  {
+    "name": "louvrebanqueprivee",
+    "title": "Louvre Banque Privée",
+    "category": "finance",
+    "color": "#490921"
+  },
+  {
     "name": "lucid",
     "title": "Lucid",
     "category": "automotive",
@@ -2178,10 +4050,22 @@
     "color": "#05164D"
   },
   {
+    "name": "luminor",
+    "title": "Luminor",
+    "category": "finance",
+    "color": "#481335"
+  },
+  {
     "name": "lunar",
     "title": "Lunar",
     "category": "finance",
     "color": "#12100B"
+  },
+  {
+    "name": "lustersparebank",
+    "title": "Luster Sparebank",
+    "category": "finance",
+    "color": "#0082A4"
   },
   {
     "name": "lydia",
@@ -2208,10 +4092,28 @@
     "color": "#E21A2C"
   },
   {
+    "name": "magnetbank",
+    "title": "MagNet Bank",
+    "category": "finance",
+    "color": "#76B703"
+  },
+  {
+    "name": "magnetiqbank",
+    "title": "Magnetiq Bank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "mailchimp",
     "title": "MailChimp",
     "category": "technology",
     "color": "#FFE01B"
+  },
+  {
+    "name": "majbank",
+    "title": "Maj Bank",
+    "category": "finance",
+    "color": "#435050"
   },
   {
     "name": "man",
@@ -2220,16 +4122,52 @@
     "color": "#E40045"
   },
   {
+    "name": "manobank",
+    "title": "mano.bank",
+    "category": "finance",
+    "color": "#3333CC"
+  },
+  {
     "name": "manus",
     "title": "Manus",
     "category": "technology",
     "color": "#34322D"
   },
   {
+    "name": "marcardstein",
+    "title": "Marcard, Stein & Co",
+    "category": "finance",
+    "color": "#660B2B"
+  },
+  {
+    "name": "marchfelderbank",
+    "title": "Marchfelder Bank",
+    "category": "finance",
+    "color": "#6B9A27"
+  },
+  {
+    "name": "marginalenbank",
+    "title": "Marginalen Bank",
+    "category": "finance",
+    "color": "#E31937"
+  },
+  {
+    "name": "maritimemerchantbank",
+    "title": "Maritime & Merchant Bank",
+    "category": "finance",
+    "color": "#03314D"
+  },
+  {
     "name": "markdown",
     "title": "Markdown",
     "category": "development",
     "color": "#000000"
+  },
+  {
+    "name": "markerogeidsberg",
+    "title": "Marker og Eidsberg Sparebank",
+    "category": "finance",
+    "color": "#11684E"
   },
   {
     "name": "marriott",
@@ -2262,6 +4200,12 @@
     "color": "#101010"
   },
   {
+    "name": "mbank",
+    "title": "mBank",
+    "category": "finance",
+    "color": "#EE2722"
+  },
+  {
     "name": "mbhbank",
     "title": "MBH Bank",
     "category": "finance",
@@ -2292,10 +4236,46 @@
     "color": "#DF0000"
   },
   {
+    "name": "mediobanca",
+    "title": "Mediobanca",
+    "category": "finance",
+    "color": "#1F2742"
+  },
+  {
+    "name": "mediocreditotrentino",
+    "title": "Mediocredito Trentino Alto Adige",
+    "category": "finance",
+    "color": "#950030"
+  },
+  {
     "name": "medium",
     "title": "Medium",
     "category": "social",
     "color": "#000000"
+  },
+  {
+    "name": "melhusbanken",
+    "title": "Melhusbanken",
+    "category": "finance",
+    "color": "#00764F"
+  },
+  {
+    "name": "merckfinck",
+    "title": "Merck Finck",
+    "category": "finance",
+    "color": "#008A94"
+  },
+  {
+    "name": "merkurandelskasse",
+    "title": "Merkur Andelskasse",
+    "category": "finance",
+    "color": "#CC3366"
+  },
+  {
+    "name": "merkurprivatbank",
+    "title": "Merkur Privatbank",
+    "category": "finance",
+    "color": "#88898C"
   },
   {
     "name": "messenger",
@@ -2314,6 +4294,12 @@
     "title": "MeWe",
     "category": "social",
     "color": "#17377F"
+  },
+  {
+    "name": "milleis",
+    "title": "Milleis Banque",
+    "category": "finance",
+    "color": "#3E3939"
   },
   {
     "name": "millenniumbcp",
@@ -2358,10 +4344,34 @@
     "color": "#E60012"
   },
   {
+    "name": "mkbmittelstand",
+    "title": "MKB Mittelstandskreditbank",
+    "category": "finance",
+    "color": "#C5007B"
+  },
+  {
     "name": "mlb",
     "title": "MLB",
     "category": "sports",
     "color": "#041E42"
+  },
+  {
+    "name": "mlp",
+    "title": "MLP",
+    "category": "finance",
+    "color": "#BEB6AA"
+  },
+  {
+    "name": "mmwarburg",
+    "title": "M.M.Warburg & CO",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "monabanq",
+    "title": "Monabanq",
+    "category": "finance",
+    "color": "#424242"
   },
   {
     "name": "moneygram",
@@ -2370,10 +4380,22 @@
     "color": "#DA291C"
   },
   {
+    "name": "moneynet",
+    "title": "Moneynet",
+    "category": "finance",
+    "color": "#A90A2E"
+  },
+  {
     "name": "mongodb",
     "title": "MongoDB",
     "category": "development",
     "color": "#47A248"
+  },
+  {
+    "name": "monsbank",
+    "title": "Møns Bank",
+    "category": "finance",
+    "color": "#004C92"
   },
   {
     "name": "monster",
@@ -2394,10 +4416,34 @@
     "color": "#14233C"
   },
   {
+    "name": "mooney",
+    "title": "Mooney",
+    "category": "finance",
+    "color": "#4F4F4F"
+  },
+  {
+    "name": "morabanc",
+    "title": "MoraBanc",
+    "category": "finance",
+    "color": "#05457B"
+  },
+  {
+    "name": "moregolf",
+    "title": "MoreGolf Mastercard",
+    "category": "finance",
+    "color": "#091D2F"
+  },
+  {
     "name": "morrisons",
     "title": "Morrisons",
     "category": "shopping",
     "color": "#007531"
+  },
+  {
+    "name": "morrowbank",
+    "title": "Morrow Bank",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "motorola",
@@ -2412,10 +4458,28 @@
     "color": "#161616"
   },
   {
+    "name": "mufg",
+    "title": "MUFG",
+    "category": "finance",
+    "color": "#E60000"
+  },
+  {
     "name": "mui",
     "title": "MUI",
     "category": "development",
     "color": "#007FFF"
+  },
+  {
+    "name": "mybank",
+    "title": "MyBank",
+    "category": "finance",
+    "color": "#263793"
+  },
+  {
+    "name": "myinvestor",
+    "title": "MyInvestor",
+    "category": "finance",
+    "color": "#DC2741"
   },
   {
     "name": "mysql",
@@ -2430,6 +4494,18 @@
     "color": "#48AC98"
   },
   {
+    "name": "naeringsbanken",
+    "title": "Næringsbanken",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "nagelmackers",
+    "title": "Nagelmackers",
+    "category": "finance",
+    "color": "#187A57"
+  },
+  {
     "name": "nanoclaw",
     "title": "NanoClaw",
     "category": "development",
@@ -2442,10 +4518,22 @@
     "color": "#E03C31"
   },
   {
+    "name": "nationalbank",
+    "title": "National-Bank",
+    "category": "finance",
+    "color": "#019E48"
+  },
+  {
     "name": "nationalbankofgreece",
     "title": "National Bank of Greece",
     "category": "finance",
     "color": "#003841"
+  },
+  {
+    "name": "nationalenederlanden",
+    "title": "Nationale-Nederlanden",
+    "category": "finance",
+    "color": "#F09220"
   },
   {
     "name": "nba",
@@ -2458,6 +4546,12 @@
     "title": "Neovim",
     "category": "development",
     "color": "#57A143"
+  },
+  {
+    "name": "nestbank",
+    "title": "Nest Bank",
+    "category": "finance",
+    "color": "#16161E"
   },
   {
     "name": "nestjs",
@@ -2490,6 +4584,18 @@
     "color": "#000000"
   },
   {
+    "name": "nexentbank",
+    "title": "Nexent Bank",
+    "category": "finance",
+    "color": "#3DDCB6"
+  },
+  {
+    "name": "nexi",
+    "title": "Nexi",
+    "category": "finance",
+    "color": "#2C31A9"
+  },
+  {
     "name": "nextjs",
     "title": "Next.js",
     "category": "development",
@@ -2508,6 +4614,12 @@
     "color": "#000000"
   },
   {
+    "name": "nidarossparebank",
+    "title": "Nidaros Sparebank",
+    "category": "finance",
+    "color": "#F6931E"
+  },
+  {
     "name": "nike",
     "title": "Nike",
     "category": "fashion",
@@ -2524,6 +4636,12 @@
     "title": "Nissan",
     "category": "automotive",
     "color": "#C3002F"
+  },
+  {
+    "name": "nk",
+    "title": "NK Nyckeln",
+    "category": "shopping",
+    "color": "#000000"
   },
   {
     "name": "nlb",
@@ -2548,6 +4666,24 @@
     "title": "Nordea",
     "category": "finance",
     "color": "#0000A0"
+  },
+  {
+    "name": "nordiccorporatebank",
+    "title": "Nordic Corporate Bank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "nordlb",
+    "title": "NORD/LB",
+    "category": "finance",
+    "color": "#0F1D44"
+  },
+  {
+    "name": "nordoyarsparikassi",
+    "title": "Norðoya Sparikassi",
+    "category": "finance",
+    "color": "#B5272D"
   },
   {
     "name": "norisbank",
@@ -2586,6 +4722,12 @@
     "color": "#820AD1"
   },
   {
+    "name": "numia",
+    "title": "Numia",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "nuxt",
     "title": "Nuxt",
     "category": "development",
@@ -2602,6 +4744,54 @@
     "title": "Nykredit",
     "category": "finance",
     "color": "#0F1E82"
+  },
+  {
+    "name": "oberbank",
+    "title": "Oberbank",
+    "category": "finance",
+    "color": "#C90000"
+  },
+  {
+    "name": "obosbanken",
+    "title": "OBOS-banken",
+    "category": "finance",
+    "color": "#0D4FA7"
+  },
+  {
+    "name": "odalsparebank",
+    "title": "Odal Sparebank",
+    "category": "finance",
+    "color": "#006537"
+  },
+  {
+    "name": "oddobhf",
+    "title": "ODDO BHF",
+    "category": "finance",
+    "color": "#E6272F"
+  },
+  {
+    "name": "oikosandelskasse",
+    "title": "Oikos Andelskasse",
+    "category": "finance",
+    "color": "#48665A"
+  },
+  {
+    "name": "okq8",
+    "title": "OKQ8",
+    "category": "shopping",
+    "color": "#FFC61E"
+  },
+  {
+    "name": "olb",
+    "title": "OLB",
+    "category": "finance",
+    "color": "#005F3D"
+  },
+  {
+    "name": "omasp",
+    "title": "Oma Säästöpankki",
+    "category": "finance",
+    "color": "#1DCA7A"
   },
   {
     "name": "oneplus",
@@ -2634,6 +4824,12 @@
     "color": "#6BA539"
   },
   {
+    "name": "openbank",
+    "title": "Openbank",
+    "category": "finance",
+    "color": "#FF0049"
+  },
+  {
     "name": "openclaw",
     "title": "OpenClaw",
     "category": "development",
@@ -2658,16 +4854,76 @@
     "color": "#FF1B2D"
   },
   {
+    "name": "opfinancial",
+    "title": "OP",
+    "category": "finance",
+    "color": "#FF6A10"
+  },
+  {
+    "name": "oppdalsbanken",
+    "title": "Oppdalsbanken",
+    "category": "finance",
+    "color": "#00759F"
+  },
+  {
+    "name": "optimabank",
+    "title": "Optima bank",
+    "category": "finance",
+    "color": "#FF7D00"
+  },
+  {
     "name": "orange",
     "title": "Orange",
     "category": "technology",
     "color": "#FF7900"
   },
   {
+    "name": "orklasparebank",
+    "title": "Orkla Sparebank",
+    "category": "finance",
+    "color": "#1B5630"
+  },
+  {
+    "name": "orlandsparebank",
+    "title": "Ørland Sparebank",
+    "category": "finance",
+    "color": "#3CA82D"
+  },
+  {
+    "name": "orskogsparebank",
+    "title": "Ørskog Sparebank",
+    "category": "finance",
+    "color": "#68A331"
+  },
+  {
+    "name": "oslofjordsparebank",
+    "title": "Oslofjord Sparebank",
+    "category": "finance",
+    "color": "#004751"
+  },
+  {
+    "name": "ostreagdersparebank",
+    "title": "Østre Agder Sparebank",
+    "category": "finance",
+    "color": "#006EB9"
+  },
+  {
+    "name": "otpbank",
+    "title": "OTP Bank",
+    "category": "finance",
+    "color": "#006648"
+  },
+  {
     "name": "otto",
     "title": "Otto",
     "category": "shopping",
     "color": "#D4021D"
+  },
+  {
+    "name": "ottomschroder",
+    "title": "Otto M. Schröder Bank",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "panasonic",
@@ -2694,10 +4950,22 @@
     "color": "#0064FF"
   },
   {
+    "name": "paretobank",
+    "title": "Pareto Bank",
+    "category": "finance",
+    "color": "#14215A"
+  },
+  {
     "name": "patreon",
     "title": "Patreon",
     "category": "social",
     "color": "#000000"
+  },
+  {
+    "name": "paxbank",
+    "title": "Pax-Bank",
+    "category": "finance",
+    "color": "#231F20"
   },
   {
     "name": "payoneer",
@@ -2710,6 +4978,12 @@
     "title": "PayPal",
     "category": "finance",
     "color": "#002991"
+  },
+  {
+    "name": "paysera",
+    "title": "Paysera",
+    "category": "finance",
+    "color": "#3399FF"
   },
   {
     "name": "pbz",
@@ -2748,6 +5022,12 @@
     "color": "#BD081C"
   },
   {
+    "name": "piraeusbank",
+    "title": "Piraeus Bank",
+    "category": "finance",
+    "color": "#0D1B70"
+  },
+  {
     "name": "pkobankpolski",
     "title": "PKO Bank Polski",
     "category": "finance",
@@ -2758,6 +5038,18 @@
     "title": "PlayStation",
     "category": "entertainment",
     "color": "#0070D1"
+  },
+  {
+    "name": "pleo",
+    "title": "Pleo",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "plusguldkort",
+    "title": "PlusGuldkort",
+    "category": "finance",
+    "color": "#C1952E"
   },
   {
     "name": "pnpm",
@@ -2776,6 +5068,54 @@
     "title": "Polestar",
     "category": "automotive",
     "color": "#000000"
+  },
+  {
+    "name": "popolarecassinate",
+    "title": "Banca Popolare del Cassinate",
+    "category": "finance",
+    "color": "#8B0325"
+  },
+  {
+    "name": "popolarecortona",
+    "title": "Banca Popolare di Cortona",
+    "category": "finance",
+    "color": "#223C7D"
+  },
+  {
+    "name": "popolarefondi",
+    "title": "Banca Popolare di Fondi",
+    "category": "finance",
+    "color": "#118665"
+  },
+  {
+    "name": "popolarefrusinate",
+    "title": "Banca Popolare del Frusinate",
+    "category": "finance",
+    "color": "#047056"
+  },
+  {
+    "name": "popolarelajatico",
+    "title": "Banca Popolare di Lajatico",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "popolarelazio",
+    "title": "Banca Popolare del Lazio",
+    "category": "finance",
+    "color": "#0033A1"
+  },
+  {
+    "name": "popolarepugliese",
+    "title": "Banca Popolare Pugliese",
+    "category": "finance",
+    "color": "#A13D0F"
+  },
+  {
+    "name": "poppankki",
+    "title": "POP Pankki",
+    "category": "finance",
+    "color": "#009932"
   },
   {
     "name": "porsche",
@@ -2802,16 +5142,40 @@
     "color": "#ECD708"
   },
   {
+    "name": "postepay",
+    "title": "Postepay",
+    "category": "finance",
+    "color": "#FCE523"
+  },
+  {
     "name": "postgresql",
     "title": "PostgreSQL",
     "category": "development",
     "color": "#4169E1"
   },
   {
+    "name": "postluxembourg",
+    "title": "POST Luxembourg",
+    "category": "finance",
+    "color": "#FFEC00"
+  },
+  {
     "name": "postman",
     "title": "Postman",
     "category": "development",
     "color": "#FF6C37"
+  },
+  {
+    "name": "postovabanka",
+    "title": "Poštová banka",
+    "category": "finance",
+    "color": "#DB433A"
+  },
+  {
+    "name": "praderbank",
+    "title": "Prader Bank",
+    "category": "finance",
+    "color": "#393E4C"
   },
   {
     "name": "premierleague",
@@ -2832,10 +5196,28 @@
     "color": "#F7B93E"
   },
   {
+    "name": "primorskahranilnica",
+    "title": "Primorska hranilnica",
+    "category": "finance",
+    "color": "#2F3740"
+  },
+  {
     "name": "prisma",
     "title": "Prisma",
     "category": "development",
     "color": "#2D3748"
+  },
+  {
+    "name": "procreditbank",
+    "title": "ProCredit Bank",
+    "category": "finance",
+    "color": "#015A9D"
+  },
+  {
+    "name": "promervarde",
+    "title": "PRO Mervärde",
+    "category": "finance",
+    "color": "#0C7061"
   },
   {
     "name": "prometheus",
@@ -2854,6 +5236,12 @@
     "title": "Proton Mail",
     "category": "technology",
     "color": "#6D4AFF"
+  },
+  {
+    "name": "psdbank",
+    "title": "PSD Bank",
+    "category": "finance",
+    "color": "#019966"
   },
   {
     "name": "pubg",
@@ -2904,6 +5292,12 @@
     "color": "#B92B27"
   },
   {
+    "name": "rabobank",
+    "title": "Rabobank",
+    "category": "finance",
+    "color": "#000099"
+  },
+  {
     "name": "radixui",
     "title": "Radix UI",
     "category": "development",
@@ -2940,6 +5334,12 @@
     "color": "#A22846"
   },
   {
+    "name": "rautenschlein",
+    "title": "Bankhaus Rautenschlein",
+    "category": "finance",
+    "color": "#9C6900"
+  },
+  {
     "name": "raycast",
     "title": "Raycast",
     "category": "development",
@@ -2950,6 +5350,12 @@
     "title": "Razer",
     "category": "technology",
     "color": "#00FF00"
+  },
+  {
+    "name": "rbsinternational",
+    "title": "RBS International",
+    "category": "finance",
+    "color": "#3C1053"
   },
   {
     "name": "react",
@@ -2982,6 +5388,18 @@
     "color": "#E41D1B"
   },
   {
+    "name": "regiobank",
+    "title": "RegioBank",
+    "category": "finance",
+    "color": "#CA031A"
+  },
+  {
+    "name": "remember",
+    "title": "re:member",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "remix",
     "title": "Remix",
     "category": "development",
@@ -3000,6 +5418,12 @@
     "color": "#000000"
   },
   {
+    "name": "renta4banco",
+    "title": "Renta 4 Banco",
+    "category": "finance",
+    "color": "#3B3B3B"
+  },
+  {
     "name": "replit",
     "title": "Replit",
     "category": "development",
@@ -3010,6 +5434,12 @@
     "title": "Resend",
     "category": "technology",
     "color": "#000000"
+  },
+  {
+    "name": "resursbank",
+    "title": "Resurs Bank",
+    "category": "finance",
+    "color": "#E1BE03"
   },
   {
     "name": "revolut",
@@ -3024,10 +5454,34 @@
     "color": "#CC071E"
   },
   {
+    "name": "rietumubanka",
+    "title": "Rietumu Banka",
+    "category": "finance",
+    "color": "#0000B9"
+  },
+  {
+    "name": "rindalsparebank",
+    "title": "Rindal Sparebank",
+    "category": "finance",
+    "color": "#A3A207"
+  },
+  {
+    "name": "ringkjobinglandbobank",
+    "title": "Ringkjøbing Landbobank",
+    "category": "finance",
+    "color": "#F07E14"
+  },
+  {
     "name": "riotgames",
     "title": "Riot Games",
     "category": "entertainment",
     "color": "#EB0029"
+  },
+  {
+    "name": "risesparekasse",
+    "title": "Rise Sparekasse",
+    "category": "finance",
+    "color": "#53C996"
   },
   {
     "name": "robinhood",
@@ -3042,10 +5496,28 @@
     "color": "#000000"
   },
   {
+    "name": "rogalandsparebank",
+    "title": "Rogaland Sparebank",
+    "category": "finance",
+    "color": "#333333"
+  },
+  {
     "name": "rollsroyce",
     "title": "Rolls-Royce",
     "category": "automotive",
     "color": "#281432"
+  },
+  {
+    "name": "romerikesparebank",
+    "title": "Romerike Sparebank",
+    "category": "finance",
+    "color": "#6CB86E"
+  },
+  {
+    "name": "rorosbanken",
+    "title": "RørosBanken",
+    "category": "finance",
+    "color": "#87C54D"
   },
   {
     "name": "rossmann",
@@ -3066,6 +5538,12 @@
     "color": "#FA320A"
   },
   {
+    "name": "rsbbank",
+    "title": "RSB Retail+Service Bank",
+    "category": "finance",
+    "color": "#B10035"
+  },
+  {
     "name": "ruby",
     "title": "Ruby",
     "category": "development",
@@ -3076,6 +5554,12 @@
     "title": "Ruby on Rails",
     "category": "development",
     "color": "#D30001"
+  },
+  {
+    "name": "ruralnostra",
+    "title": "Ruralnostra",
+    "category": "finance",
+    "color": "#BED401"
   },
   {
     "name": "rust",
@@ -3096,10 +5580,34 @@
     "color": "#C4D600"
   },
   {
+    "name": "saab",
+    "title": "Saab",
+    "category": "automotive",
+    "color": "#C8C8C8"
+  },
+  {
+    "name": "saarlb",
+    "title": "SaarLB",
+    "category": "finance",
+    "color": "#1A171B"
+  },
+  {
+    "name": "saastopankki",
+    "title": "Säästöpankki",
+    "category": "finance",
+    "color": "#00963F"
+  },
+  {
     "name": "safari",
     "title": "Safari",
     "category": "technology",
     "color": "#006CFF"
+  },
+  {
+    "name": "samoborskabanka",
+    "title": "Samoborska banka",
+    "category": "finance",
+    "color": "#152945"
   },
   {
     "name": "samsung",
@@ -3114,6 +5622,12 @@
     "color": "#1428A0"
   },
   {
+    "name": "sanfelice1893",
+    "title": "Sanfelice 1893",
+    "category": "finance",
+    "color": "#97BF0D"
+  },
+  {
     "name": "santander",
     "title": "Santander",
     "category": "finance",
@@ -3126,10 +5640,22 @@
     "color": "#0FAAFF"
   },
   {
+    "name": "sas",
+    "title": "SAS",
+    "category": "travel",
+    "color": "#2B3087"
+  },
+  {
     "name": "sass",
     "title": "Sass",
     "category": "development",
     "color": "#CC6699"
+  },
+  {
+    "name": "sbab",
+    "title": "SBAB",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "sbanken",
@@ -3144,10 +5670,22 @@
     "color": "#101112"
   },
   {
+    "name": "scandic",
+    "title": "Scandic",
+    "category": "travel",
+    "color": "#CD091F"
+  },
+  {
     "name": "scania",
     "title": "Scania",
     "category": "automotive",
     "color": "#041E42"
+  },
+  {
+    "name": "schelhammercapital",
+    "title": "Schelhammer Capital",
+    "category": "finance",
+    "color": "#D31220"
   },
   {
     "name": "schneiderelectric",
@@ -3166,6 +5704,18 @@
     "title": "SEB",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "selbusparebank",
+    "title": "Selbu Sparebank",
+    "category": "finance",
+    "color": "#00899E"
+  },
+  {
+    "name": "selfbank",
+    "title": "Self Bank",
+    "category": "finance",
+    "color": "#003883"
   },
   {
     "name": "sentry",
@@ -3198,6 +5748,12 @@
     "color": "#FFD500"
   },
   {
+    "name": "shine",
+    "title": "Shine",
+    "category": "finance",
+    "color": "#25241D"
+  },
+  {
     "name": "shopify",
     "title": "Shopify",
     "category": "shopping",
@@ -3216,6 +5772,12 @@
     "color": "#3B45FD"
   },
   {
+    "name": "signetbank",
+    "title": "Signet Bank",
+    "category": "finance",
+    "color": "#B27E54"
+  },
+  {
     "name": "sinaweibo",
     "title": "Sina Weibo",
     "category": "social",
@@ -3228,10 +5790,34 @@
     "color": "#F99F1C"
   },
   {
+    "name": "sj",
+    "title": "SJ",
+    "category": "travel",
+    "color": "#231F20"
+  },
+  {
+    "name": "skagerraksparebank",
+    "title": "Skagerrak Sparebank",
+    "category": "finance",
+    "color": "#002A58"
+  },
+  {
+    "name": "skandia",
+    "title": "Skandia",
+    "category": "finance",
+    "color": "#009877"
+  },
+  {
     "name": "sketch",
     "title": "Sketch",
     "category": "development",
     "color": "#F7B500"
+  },
+  {
+    "name": "skjernbank",
+    "title": "Skjern Bank",
+    "category": "finance",
+    "color": "#ED1C24"
   },
   {
     "name": "skoda",
@@ -3244,6 +5830,18 @@
     "title": "Skool",
     "category": "social",
     "color": "#263397"
+  },
+  {
+    "name": "skudenesaakra",
+    "title": "Skudenes & Aakra Sparebank",
+    "category": "finance",
+    "color": "#007C4C"
+  },
+  {
+    "name": "skuesparebank",
+    "title": "Skue Sparebank",
+    "category": "finance",
+    "color": "#93C01F"
   },
   {
     "name": "slack",
@@ -3264,10 +5862,22 @@
     "color": "#D7E600"
   },
   {
+    "name": "smartbank",
+    "title": "Smart Bank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "snapchat",
     "title": "Snapchat",
     "category": "social",
     "color": "#FFFC00"
+  },
+  {
+    "name": "snappi",
+    "title": "Snappi",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "sncf",
@@ -3276,10 +5886,46 @@
     "color": "#CA0939"
   },
   {
+    "name": "snsbank",
+    "title": "SNS Bank",
+    "category": "finance",
+    "color": "#F0533D"
+  },
+  {
     "name": "societegenerale",
     "title": "Société Générale",
     "category": "finance",
     "color": "#E60028"
+  },
+  {
+    "name": "sogneoggreipstad",
+    "title": "Søgne og Greipstad Sparebank",
+    "category": "finance",
+    "color": "#4274A4"
+  },
+  {
+    "name": "sognsparebank",
+    "title": "Sogn Sparebank",
+    "category": "finance",
+    "color": "#004F59"
+  },
+  {
+    "name": "soknedalsparebank",
+    "title": "Soknedal Sparebank",
+    "category": "finance",
+    "color": "#007668"
+  },
+  {
+    "name": "solutionbank",
+    "title": "Solution Bank",
+    "category": "finance",
+    "color": "#00000B"
+  },
+  {
+    "name": "sonderhahorsted",
+    "title": "Sønderhå-Hørsted Sparekasse",
+    "category": "finance",
+    "color": "#D93742"
   },
   {
     "name": "sonos",
@@ -3306,10 +5952,34 @@
     "color": "#304CB2"
   },
   {
+    "name": "sozialbank",
+    "title": "Bank für Sozialwirtschaft",
+    "category": "finance",
+    "color": "#002E5F"
+  },
+  {
     "name": "spankki",
     "title": "S-Pankki",
     "category": "finance",
     "color": "#00AA46"
+  },
+  {
+    "name": "sparbanken",
+    "title": "Sparbanken",
+    "category": "finance",
+    "color": "#CC5B3C"
+  },
+  {
+    "name": "sparbankensyd",
+    "title": "Sparbanken Syd",
+    "category": "finance",
+    "color": "#FDE059"
+  },
+  {
+    "name": "spardabank",
+    "title": "Sparda-Bank",
+    "category": "finance",
+    "color": "#0059AB"
   },
   {
     "name": "sparebank1",
@@ -3318,10 +5988,100 @@
     "color": "#002776"
   },
   {
+    "name": "sparebank68nord",
+    "title": "Sparebank 68° Nord",
+    "category": "finance",
+    "color": "#2A2A2A"
+  },
+  {
+    "name": "sparebankendin",
+    "title": "Sparebanken DIN",
+    "category": "finance",
+    "color": "#C20078"
+  },
+  {
+    "name": "sparebankenmore",
+    "title": "Sparebanken Møre",
+    "category": "finance",
+    "color": "#0066FF"
+  },
+  {
+    "name": "sparebankennarvik",
+    "title": "Sparebanken Narvik",
+    "category": "finance",
+    "color": "#008FC5"
+  },
+  {
+    "name": "sparebankennorge",
+    "title": "Sparebanken Norge",
+    "category": "finance",
+    "color": "#FF4238"
+  },
+  {
+    "name": "sparebankenost",
+    "title": "Sparebanken Øst",
+    "category": "finance",
+    "color": "#F3CC23"
+  },
+  {
+    "name": "sparebankenvest",
+    "title": "Sparebanken Vest",
+    "category": "finance",
+    "color": "#BD242A"
+  },
+  {
+    "name": "sparekassendanmark",
+    "title": "Sparekassen Danmark",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "sparekassendjursland",
+    "title": "Sparekassen Djursland",
+    "category": "finance",
+    "color": "#130F10"
+  },
+  {
+    "name": "sparekassenkronjylland",
+    "title": "Sparekassen Kronjylland",
+    "category": "finance",
+    "color": "#D21A26"
+  },
+  {
+    "name": "sparekassensjaellandfyn",
+    "title": "Sparekassen Sjælland-Fyn",
+    "category": "finance",
+    "color": "#3FA43C"
+  },
+  {
+    "name": "sparekassenvendsyssel",
+    "title": "Sparekassen Vendsyssel",
+    "category": "finance",
+    "color": "#455762"
+  },
+  {
+    "name": "spareskillingsbanken",
+    "title": "Spareskillingsbanken",
+    "category": "finance",
+    "color": "#00597D"
+  },
+  {
     "name": "sparkasse",
     "title": "Sparkasse",
     "category": "finance",
     "color": "#FF0000"
+  },
+  {
+    "name": "sparkassebolzano",
+    "title": "Sparkasse Bolzano",
+    "category": "finance",
+    "color": "#DF0514"
+  },
+  {
+    "name": "sparnord",
+    "title": "Spar Nord",
+    "category": "finance",
+    "color": "#BD2F37"
   },
   {
     "name": "spotify",
@@ -3378,6 +6138,18 @@
     "color": "#F58025"
   },
   {
+    "name": "stadilsparekasse",
+    "title": "Stadil Sparekasse",
+    "category": "finance",
+    "color": "#0B9C46"
+  },
+  {
+    "name": "stadsbygdsparebank",
+    "title": "Stadsbygd Sparebank",
+    "category": "finance",
+    "color": "#ADCCD1"
+  },
+  {
     "name": "starbucks",
     "title": "Starbucks",
     "category": "food",
@@ -3396,6 +6168,24 @@
     "color": "#000000"
   },
   {
+    "name": "steylerbank",
+    "title": "Steyler Ethik Bank",
+    "category": "finance",
+    "color": "#252C7F"
+  },
+  {
+    "name": "stgallerkantonalbank",
+    "title": "St.Galler Kantonalbank",
+    "category": "finance",
+    "color": "#007E49"
+  },
+  {
+    "name": "storebrand",
+    "title": "Storebrand",
+    "category": "finance",
+    "color": "#D92E27"
+  },
+  {
     "name": "storybook",
     "title": "Storybook",
     "category": "development",
@@ -3408,10 +6198,22 @@
     "color": "#FC4C02"
   },
   {
+    "name": "strawberry",
+    "title": "Strawberry",
+    "category": "travel",
+    "color": "#000000"
+  },
+  {
     "name": "stripe",
     "title": "Stripe",
     "category": "finance",
     "color": "#533AFD"
+  },
+  {
+    "name": "strommensparebank",
+    "title": "Strømmen Sparebank",
+    "category": "finance",
+    "color": "#132644"
   },
   {
     "name": "subaru",
@@ -3426,6 +6228,18 @@
     "color": "#FF6719"
   },
   {
+    "name": "suduroyarsparikassi",
+    "title": "Suðuroyar Sparikassi",
+    "category": "finance",
+    "color": "#AA1933"
+  },
+  {
+    "name": "sudwestbank",
+    "title": "Südwestbank",
+    "category": "finance",
+    "color": "#005A99"
+  },
+  {
     "name": "sumup",
     "title": "SumUp",
     "category": "finance",
@@ -3438,10 +6252,22 @@
     "color": "#3FCF8E"
   },
   {
+    "name": "surnadalsparebank",
+    "title": "Surnadal Sparebank",
+    "category": "finance",
+    "color": "#96BB35"
+  },
+  {
     "name": "suzuki",
     "title": "Suzuki",
     "category": "automotive",
     "color": "#E30613"
+  },
+  {
+    "name": "sveabank",
+    "title": "Svea Bank",
+    "category": "finance",
+    "color": "#00325C"
   },
   {
     "name": "svelte",
@@ -3454,6 +6280,12 @@
     "title": "Swagger",
     "category": "development",
     "color": "#85EA2D"
+  },
+  {
+    "name": "swan",
+    "title": "Swan",
+    "category": "finance",
+    "color": "#14191A"
   },
   {
     "name": "swedbank",
@@ -3472,6 +6304,24 @@
     "title": "Swiggy",
     "category": "food",
     "color": "#FC8019"
+  },
+  {
+    "name": "swissquote",
+    "title": "Swissquote",
+    "category": "finance",
+    "color": "#FA5B35"
+  },
+  {
+    "name": "sydbank",
+    "title": "Sydbank",
+    "category": "finance",
+    "color": "#002C5B"
+  },
+  {
+    "name": "sydjysksparekasse",
+    "title": "Sydjysk Sparekasse",
+    "category": "finance",
+    "color": "#175949"
   },
   {
     "name": "symfony",
@@ -3510,10 +6360,22 @@
     "color": "#000000"
   },
   {
+    "name": "tatrabanka",
+    "title": "Tatra banka",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "tauri",
     "title": "Tauri",
     "category": "development",
     "color": "#24C8D8"
+  },
+  {
+    "name": "tbibank",
+    "title": "tbi bank",
+    "category": "finance",
+    "color": "#0D0D0D"
   },
   {
     "name": "ted",
@@ -3606,10 +6468,46 @@
     "color": "#FF6B6B"
   },
   {
+    "name": "tindesparebank",
+    "title": "Tinde Sparebank",
+    "category": "finance",
+    "color": "#449E46"
+  },
+  {
+    "name": "tinnsparebank",
+    "title": "Tinn Sparebank",
+    "category": "finance",
+    "color": "#5EA5AA"
+  },
+  {
+    "name": "tokudabank",
+    "title": "Tokuda Bank",
+    "category": "finance",
+    "color": "#6AFF05"
+  },
+  {
+    "name": "tolgaossparebank",
+    "title": "Tolga-Os Sparebank",
+    "category": "finance",
+    "color": "#FF0006"
+  },
+  {
+    "name": "tomorrow",
+    "title": "Tomorrow",
+    "category": "finance",
+    "color": "#FF916E"
+  },
+  {
     "name": "toyota",
     "title": "Toyota",
     "category": "automotive",
     "color": "#EB0A1E"
+  },
+  {
+    "name": "traderepublic",
+    "title": "Trade Republic",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "tradingview",
@@ -3654,6 +6552,18 @@
     "color": "#E32851"
   },
   {
+    "name": "trogstadsparebank",
+    "title": "Trøgstad Sparebank",
+    "category": "finance",
+    "color": "#006534"
+  },
+  {
+    "name": "trondelagsparebank",
+    "title": "Trøndelag Sparebank",
+    "category": "finance",
+    "color": "#90D000"
+  },
+  {
     "name": "tsb",
     "title": "TSB",
     "category": "finance",
@@ -3690,10 +6600,28 @@
     "color": "#1D9BF0"
   },
   {
+    "name": "tychebank",
+    "title": "Tyche Bank",
+    "category": "finance",
+    "color": "#005C5D"
+  },
+  {
     "name": "typescript",
     "title": "TypeScript",
     "category": "development",
     "color": "#3178C6"
+  },
+  {
+    "name": "tysnessparebank",
+    "title": "Tysnes Sparebank",
+    "category": "finance",
+    "color": "#720054"
+  },
+  {
+    "name": "ubb",
+    "title": "UBB",
+    "category": "finance",
+    "color": "#00A0E3"
   },
   {
     "name": "uber",
@@ -3711,6 +6639,18 @@
     "name": "ubisoft",
     "title": "Ubisoft",
     "category": "entertainment",
+    "color": "#000000"
+  },
+  {
+    "name": "ubp",
+    "title": "Union Bancaire Privée",
+    "category": "finance",
+    "color": "#014919"
+  },
+  {
+    "name": "ubs",
+    "title": "UBS",
+    "category": "finance",
     "color": "#000000"
   },
   {
@@ -3732,6 +6672,12 @@
     "color": "#D20A0A"
   },
   {
+    "name": "umweltbank",
+    "title": "UmweltBank",
+    "category": "finance",
+    "color": "#339977"
+  },
+  {
     "name": "underarmour",
     "title": "Under Armour",
     "category": "fashion",
@@ -3744,10 +6690,34 @@
     "color": "#2BD124"
   },
   {
+    "name": "unicre",
+    "title": "Unicre",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "unicredit",
+    "title": "UniCredit",
+    "category": "finance",
+    "color": "#E00A1E"
+  },
+  {
     "name": "unilever",
     "title": "Unilever",
     "category": "food",
     "color": "#1F36C7"
+  },
+  {
+    "name": "unionbank",
+    "title": "Union-Bank",
+    "category": "finance",
+    "color": "#F68B34"
+  },
+  {
+    "name": "unipol",
+    "title": "Unipol",
+    "category": "finance",
+    "color": "#0F3250"
   },
   {
     "name": "uniqlo",
@@ -3786,10 +6756,34 @@
     "color": "#150400"
   },
   {
+    "name": "urbo",
+    "title": "Urbo",
+    "category": "finance",
+    "color": "#23715F"
+  },
+  {
     "name": "usps",
     "title": "USPS",
     "category": "other",
     "color": "#333366"
+  },
+  {
+    "name": "vakifbank",
+    "title": "VakıfBank",
+    "category": "finance",
+    "color": "#FBC34E"
+  },
+  {
+    "name": "valdressparebank",
+    "title": "Valdres Sparebank",
+    "category": "finance",
+    "color": "#847972"
+  },
+  {
+    "name": "vallesparebank",
+    "title": "Valle Sparebank",
+    "category": "finance",
+    "color": "#648B29"
   },
   {
     "name": "valorant",
@@ -3798,10 +6792,22 @@
     "color": "#FA4454"
   },
   {
+    "name": "vanlanschotkempen",
+    "title": "Van Lanschot Kempen",
+    "category": "finance",
+    "color": "#00585B"
+  },
+  {
     "name": "vauxhall",
     "title": "Vauxhall",
     "category": "automotive",
     "color": "#EB001E"
+  },
+  {
+    "name": "vdkbank",
+    "title": "vdk bank",
+    "category": "finance",
+    "color": "#E73B0C"
   },
   {
     "name": "velobank",
@@ -3834,10 +6840,22 @@
     "color": "#85B09A"
   },
   {
+    "name": "vestjyskbank",
+    "title": "Vestjysk Bank",
+    "category": "finance",
+    "color": "#8B0304"
+  },
+  {
     "name": "viber",
     "title": "Viber",
     "category": "social",
     "color": "#7360F2"
+  },
+  {
+    "name": "vietinbank",
+    "title": "VietinBank",
+    "category": "finance",
+    "color": "#005993"
   },
   {
     "name": "vim",
@@ -3882,6 +6900,12 @@
     "color": "#00FF74"
   },
   {
+    "name": "vivacom",
+    "title": "Viva.com",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "vivid",
     "title": "Vivid Money",
     "category": "finance",
@@ -3900,6 +6924,12 @@
     "color": "#E60000"
   },
   {
+    "name": "volksbankbozen",
+    "title": "Volksbank Banca Popolare dell'Alto Adige",
+    "category": "finance",
+    "color": "#005EA8"
+  },
+  {
     "name": "volksbankenraiffeisenbanken",
     "title": "Volksbanken Raiffeisenbanken",
     "category": "finance",
@@ -3912,10 +6942,22 @@
     "color": "#151F5D"
   },
   {
+    "name": "volkswagenbank",
+    "title": "Volkswagen Bank",
+    "category": "finance",
+    "color": "#4B5356"
+  },
+  {
     "name": "volvo",
     "title": "Volvo",
     "category": "automotive",
     "color": "#003057"
+  },
+  {
+    "name": "vosssparebank",
+    "title": "Voss Sparebank",
+    "category": "finance",
+    "color": "#EE2326"
   },
   {
     "name": "vscode",
@@ -3936,6 +6978,18 @@
     "color": "#42B883"
   },
   {
+    "name": "walletmastercard",
+    "title": "Wallet Mastercard Mastercard",
+    "category": "finance",
+    "color": "#666666"
+  },
+  {
+    "name": "wamo",
+    "title": "Wamo",
+    "category": "finance",
+    "color": "#5A00FE"
+  },
+  {
     "name": "warp",
     "title": "Warp",
     "category": "development",
@@ -3948,10 +7002,22 @@
     "color": "#472A91"
   },
   {
+    "name": "webank",
+    "title": "Webank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "webassembly",
     "title": "WebAssembly",
     "category": "development",
     "color": "#654FF0"
+  },
+  {
+    "name": "weberbank",
+    "title": "Weberbank",
+    "category": "finance",
+    "color": "#662046"
   },
   {
     "name": "webflow",
@@ -4020,6 +7086,12 @@
     "color": "#0C6EFC"
   },
   {
+    "name": "wizink",
+    "title": "WiZink",
+    "category": "finance",
+    "color": "#152A69"
+  },
+  {
     "name": "wizzair",
     "title": "Wizz Air",
     "category": "travel",
@@ -4078,6 +7150,12 @@
     "title": "YAML",
     "category": "development",
     "color": "#CB171E"
+  },
+  {
+    "name": "yap",
+    "title": "YAP",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "yarn",
@@ -4144,6 +7222,18 @@
     "title": "Zendesk",
     "category": "technology",
     "color": "#03363D"
+  },
+  {
+    "name": "ziklobank",
+    "title": "Ziklo Bank",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "ziraatbank",
+    "title": "Ziraat Bank",
+    "category": "finance",
+    "color": "#CA2426"
   },
   {
     "name": "zomato",
