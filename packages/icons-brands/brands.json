@@ -1608,20 +1608,20 @@
     "color": "#2D3F51"
   },
   {
-    "name": "ccamcadaval",
-    "title": "Caixa de Crédito Agrícola",
-    "category": "finance",
-    "color": "#9C301E"
-  },
-  {
-    "name": "ccamleiria",
-    "title": "Caixa de Crédito Agrícola de Leiria",
+    "name": "ccambombarral",
+    "title": "Caixa de Crédito Agrícola do Bombarral",
     "category": "finance",
     "color": "#124AA4"
   },
   {
-    "name": "ccamlourinha",
-    "title": "Caixa de Crédito Agrícola",
+    "name": "ccamleiria",
+    "title": "Caixa de Crédito de Leiria",
+    "category": "finance",
+    "color": "#9C301E"
+  },
+  {
+    "name": "ccammafra",
+    "title": "Caixa de Crédito Agrícola de Mafra",
     "category": "finance",
     "color": "#3F8141"
   },

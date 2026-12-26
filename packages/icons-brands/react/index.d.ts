@@ -270,9 +270,9 @@ export declare const BrandCastellbank: Mark
 export declare const BrandCaterpillar: Mark
 export declare const BrandCbc: Mark
 export declare const BrandCbnk: Mark
-export declare const BrandCcamcadaval: Mark
+export declare const BrandCcambombarral: Mark
 export declare const BrandCcamleiria: Mark
-export declare const BrandCcamlourinha: Mark
+export declare const BrandCcammafra: Mark
 export declare const BrandCcamtorresvedras: Mark
 export declare const BrandCcbank: Mark
 export declare const BrandCcf: Mark

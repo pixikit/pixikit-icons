@@ -861,9 +861,9 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | castellbank | Fürstlich Castell'sche Bank | https://enablebanking.com/brands/DE/F%C3%BCrstlich%20Castell%27sche%20Bank%20Credit-Casse/ | 26 Dec 2026 |
 | brands | cbc | CBC | https://enablebanking.com/brands/BE/CBC/ | 26 Dec 2026 |
 | brands | cbnk | CBNK | https://enablebanking.com/brands/ES/CBNK/ | 26 Dec 2026 |
-| brands | ccamcadaval | Caixa de Crédito Agrícola | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Leiria/ | 26 Dec 2026 |
-| brands | ccamleiria | Caixa de Crédito Agrícola de Leiria | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20Mutuo%20de%20Bombarral/ | 26 Dec 2026 |
-| brands | ccamlourinha | Caixa de Crédito Agrícola | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Mafra/ | 26 Dec 2026 |
+| brands | ccamleiria | Caixa de Crédito de Leiria | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Leiria/ | 26 Dec 2026 |
+| brands | ccambombarral | Caixa de Crédito Agrícola do Bombarral | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20Mutuo%20de%20Bombarral/ | 26 Dec 2026 |
+| brands | ccammafra | Caixa de Crédito Agrícola de Mafra | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Mafra/ | 26 Dec 2026 |
 | brands | ccamtorresvedras | Caixa de Crédito Agrícola de Torres Vedras | https://enablebanking.com/brands/PT/Caixa%20de%20Cr%C3%A9dito%20Agr%C3%ADcola%20M%C3%BAtuo%20de%20Torres%20Vedras/ | 26 Dec 2026 |
 | brands | ccbank | Central Cooperative Bank | https://enablebanking.com/brands/BG/Central%20Cooperative%20Bank/ | 26 Dec 2026 |
 | brands | ccf | CCF | https://enablebanking.com/brands/FR/Cr%C3%A9dit%20Commercial%20de%20France/ | 26 Dec 2026 |
