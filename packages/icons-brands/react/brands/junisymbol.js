@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandJunisymbol = /*#__PURE__*/ createMark({"name":"junisymbol","title":"Juni symbol","category":"finance","color":"#000000","viewBox":[0,0,16,16],"body":"<g fill=\"none\"><rect width=\"16\" height=\"16\" fill=\"#6c2622\"/><path d=\"M12.8 3.2H5.43087V5.184H10.816V9.152L9.68229 10.5691L7.98173 11.136L5.99771 10.5691L4.58057 8.58514L2.88 9.71885L4.58057 12.2697L7.98173 13.4034L11.0994 12.2697L12.8 9.71885V3.2Z\" fill=\"white\"/></g>"})

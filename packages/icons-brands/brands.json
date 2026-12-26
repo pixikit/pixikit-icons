@@ -24,6 +24,12 @@
     "color": "#0C2548"
   },
   {
+    "name": "aarealbanksymbol",
+    "title": "Aareal Bank symbol",
+    "category": "finance",
+    "color": "#002A5F"
+  },
+  {
     "name": "aasensparebank",
     "title": "Aasen Sparebank",
     "category": "finance",
@@ -72,6 +78,12 @@
     "color": "#00B9FF"
   },
   {
+    "name": "activobanksymbol",
+    "title": "ActivoBank symbol",
+    "category": "finance",
+    "color": "#1C1C1C"
+  },
+  {
     "name": "acura",
     "title": "Acura",
     "category": "automotive",
@@ -80,6 +92,12 @@
   {
     "name": "addikobank",
     "title": "Addiko Bank",
+    "category": "finance",
+    "color": "#FF4D5A"
+  },
+  {
+    "name": "addikobanksymbol",
+    "title": "Addiko Bank symbol",
     "category": "finance",
     "color": "#FF4D5A"
   },
@@ -180,6 +198,12 @@
     "color": "#000000"
   },
   {
+    "name": "airplussymbol",
+    "title": "AirPlus symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "airtable",
     "title": "Airtable",
     "category": "technology",
@@ -194,6 +218,12 @@
   {
     "name": "aktia",
     "title": "Aktia",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "aktiasymbol",
+    "title": "Aktia symbol",
     "category": "finance",
     "color": "#000000"
   },
@@ -576,6 +606,12 @@
     "color": "#2C3150"
   },
   {
+    "name": "bancaalettisymbol",
+    "title": "Banca Aletti symbol",
+    "category": "finance",
+    "color": "#1F2D50"
+  },
+  {
     "name": "bancacrs",
     "title": "Banca CRS",
     "category": "finance",
@@ -600,10 +636,22 @@
     "color": "#9E1831"
   },
   {
+    "name": "bancadiastisymbol",
+    "title": "Banca di Asti symbol",
+    "category": "finance",
+    "color": "#9E1831"
+  },
+  {
     "name": "bancadibologna",
     "title": "Banca di Bologna",
     "category": "finance",
     "color": "#E4342D"
+  },
+  {
+    "name": "bancadibolognasymbol",
+    "title": "Banca di Bologna symbol",
+    "category": "finance",
+    "color": "#E06554"
   },
   {
     "name": "bancadiimola",
@@ -732,6 +780,12 @@
     "color": "#000000"
   },
   {
+    "name": "bancavalsabbinasymbol",
+    "title": "Banca Valsabbina symbol",
+    "category": "finance",
+    "color": "#2B7BB9"
+  },
+  {
     "name": "bancawidiba",
     "title": "Banca Widiba",
     "category": "finance",
@@ -744,6 +798,12 @@
     "color": "#003DA4"
   },
   {
+    "name": "bancoazzoagliosymbol",
+    "title": "Banco Azzoaglio symbol",
+    "category": "finance",
+    "color": "#003DA5"
+  },
+  {
     "name": "bancobni",
     "title": "Banco BNI Europa",
     "category": "finance",
@@ -754,6 +814,12 @@
     "title": "Banco BPM",
     "category": "finance",
     "color": "#042F5F"
+  },
+  {
+    "name": "bancobpmsymbol",
+    "title": "Banco BPM symbol",
+    "category": "finance",
+    "color": "#127E67"
   },
   {
     "name": "bancodesio",
@@ -790,6 +856,12 @@
     "title": "BancoPosta",
     "category": "finance",
     "color": "#005BAB"
+  },
+  {
+    "name": "bancopostasymbol",
+    "title": "BancoPosta symbol",
+    "category": "finance",
+    "color": "#E9D409"
   },
   {
     "name": "bancosabadell",
@@ -872,6 +944,12 @@
   {
     "name": "banknorwegian",
     "title": "Bank Norwegian",
+    "category": "finance",
+    "color": "#D61E3E"
+  },
+  {
+    "name": "banknorwegiansymbol",
+    "title": "Bank Norwegian symbol",
     "category": "finance",
     "color": "#D61E3E"
   },
@@ -1044,6 +1122,12 @@
     "color": "#5B2483"
   },
   {
+    "name": "beobanksymbol",
+    "title": "Beobank symbol",
+    "category": "finance",
+    "color": "#E4021C"
+  },
+  {
     "name": "bereal",
     "title": "BeReal",
     "category": "social",
@@ -1128,8 +1212,20 @@
     "color": "#13B1C6"
   },
   {
+    "name": "bjugnsparebanksymbol",
+    "title": "Bjugn Sparebank symbol",
+    "category": "finance",
+    "color": "#13B1C6"
+  },
+  {
     "name": "bksbank",
     "title": "BKS Bank",
+    "category": "finance",
+    "color": "#E50051"
+  },
+  {
+    "name": "bksbanksymbol",
+    "title": "BKS Bank symbol",
     "category": "finance",
     "color": "#E50051"
   },
@@ -1168,6 +1264,12 @@
     "title": "BNG Bank",
     "category": "finance",
     "color": "#505860"
+  },
+  {
+    "name": "bngbanksymbol",
+    "title": "BNG Bank symbol",
+    "category": "finance",
+    "color": "#1F3955"
   },
   {
     "name": "bnpparibas",
@@ -1542,6 +1644,12 @@
     "color": "#003565"
   },
   {
+    "name": "ccfsymbol",
+    "title": "CCF symbol",
+    "category": "finance",
+    "color": "#003565"
+  },
+  {
     "name": "cecabank",
     "title": "Cecabank",
     "category": "finance",
@@ -1552,6 +1660,12 @@
     "title": "CEC Bank",
     "category": "finance",
     "color": "#113D10"
+  },
+  {
+    "name": "cecbanksymbol",
+    "title": "CEC Bank symbol",
+    "category": "finance",
+    "color": "#295135"
   },
   {
     "name": "cemah",
@@ -1612,6 +1726,12 @@
     "title": "Circle K",
     "category": "shopping",
     "color": "#D61A0C"
+  },
+  {
+    "name": "circleksymbol",
+    "title": "Circle K symbol",
+    "category": "shopping",
+    "color": "#DC3545"
   },
   {
     "name": "cisco",
@@ -1722,6 +1842,12 @@
     "color": "#000000"
   },
   {
+    "name": "connectpaysymbol",
+    "title": "ConnectPay symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "consorsbank",
     "title": "Consorsbank",
     "category": "finance",
@@ -1752,6 +1878,12 @@
     "color": "#000000"
   },
   {
+    "name": "cooppanksymbol",
+    "title": "Coop Pank symbol",
+    "category": "finance",
+    "color": "#0E72BA"
+  },
+  {
     "name": "counterstrike",
     "title": "Counter-Strike",
     "category": "entertainment",
@@ -1772,6 +1904,12 @@
   {
     "name": "creand",
     "title": "Creand",
+    "category": "finance",
+    "color": "#369125"
+  },
+  {
+    "name": "creandsymbol",
+    "title": "Creand symbol",
     "category": "finance",
     "color": "#369125"
   },
@@ -1962,6 +2100,12 @@
     "color": "#002346"
   },
   {
+    "name": "danskebanksymbol",
+    "title": "Danske Bank symbol",
+    "category": "finance",
+    "color": "#002346"
+  },
+  {
     "name": "dart",
     "title": "Dart",
     "category": "development",
@@ -2130,6 +2274,12 @@
     "color": "#148DEA"
   },
   {
+    "name": "dkbsymbol",
+    "title": "DKB symbol",
+    "category": "finance",
+    "color": "#148DEA"
+  },
+  {
     "name": "dkm",
     "title": "DKM Darlehnskasse Münster",
     "category": "finance",
@@ -2286,6 +2436,12 @@
     "color": "#004B69"
   },
   {
+    "name": "edekabanksymbol",
+    "title": "Edekabank symbol",
+    "category": "finance",
+    "color": "#024A68"
+  },
+  {
     "name": "edx",
     "title": "edX",
     "category": "other",
@@ -2298,10 +2454,22 @@
     "color": "#89BD23"
   },
   {
+    "name": "eikasymbol",
+    "title": "Eika symbol",
+    "category": "finance",
+    "color": "#89BD23"
+  },
+  {
     "name": "ekobanken",
     "title": "Ekobanken",
     "category": "finance",
     "color": "#92278F"
+  },
+  {
+    "name": "ekobankensymbol",
+    "title": "Ekobanken symbol",
+    "category": "finance",
+    "color": "#941C81"
   },
   {
     "name": "electron",
@@ -2422,6 +2590,12 @@
     "title": "Europabank",
     "category": "finance",
     "color": "#FFF22D"
+  },
+  {
+    "name": "europabanksymbol",
+    "title": "Europabank symbol",
+    "category": "finance",
+    "color": "#1F1A17"
   },
   {
     "name": "evangelischebank",
@@ -2610,6 +2784,12 @@
     "color": "#000000"
   },
   {
+    "name": "finomsymbol",
+    "title": "Finom symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "firebase",
     "title": "Firebase",
     "category": "development",
@@ -2694,10 +2874,22 @@
     "color": "#EFC932"
   },
   {
+    "name": "forexsymbol",
+    "title": "Forex symbol",
+    "category": "finance",
+    "color": "#EFC932"
+  },
+  {
     "name": "foroyabanki",
     "title": "Føroya Banki",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "foroyabankisymbol",
+    "title": "Føroya Banki symbol",
+    "category": "finance",
+    "color": "#002356"
   },
   {
     "name": "fortnite",
@@ -3060,6 +3252,12 @@
     "color": "#40637E"
   },
   {
+    "name": "grenkebanksymbol",
+    "title": "GRENKE Bank symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "grok",
     "title": "Grok",
     "category": "technology",
@@ -3208,6 +3406,12 @@
     "title": "Holvi",
     "category": "finance",
     "color": "#23282D"
+  },
+  {
+    "name": "holvisymbol",
+    "title": "Holvi symbol",
+    "category": "finance",
+    "color": "#DAEA9A"
   },
   {
     "name": "homebrew",
@@ -3366,6 +3570,12 @@
     "color": "#000000"
   },
   {
+    "name": "ibmsymbol",
+    "title": "IBM symbol",
+    "category": "technology",
+    "color": "#878D96"
+  },
+  {
     "name": "icabanken",
     "title": "ICA Banken",
     "category": "finance",
@@ -3402,6 +3612,12 @@
     "color": "#ED1C24"
   },
   {
+    "name": "ikanobanksymbol",
+    "title": "Ikano Bank symbol",
+    "category": "finance",
+    "color": "#EC0000"
+  },
+  {
     "name": "ikea",
     "title": "IKEA",
     "category": "shopping",
@@ -3416,6 +3632,12 @@
   {
     "name": "imagin",
     "title": "imagin",
+    "category": "finance",
+    "color": "#1A1A1A"
+  },
+  {
+    "name": "imaginsymbol",
+    "title": "imagin symbol",
     "category": "finance",
     "color": "#1A1A1A"
   },
@@ -3442,6 +3664,12 @@
     "title": "Indosuez Wealth Management",
     "category": "finance",
     "color": "#827060"
+  },
+  {
+    "name": "indosymbol",
+    "title": "Indó symbol",
+    "category": "finance",
+    "color": "#00FFB3"
   },
   {
     "name": "infiniti",
@@ -3690,6 +3918,12 @@
     "color": "#48E054"
   },
   {
+    "name": "junisymbol",
+    "title": "Juni symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "justeat",
     "title": "Just Eat",
     "category": "food",
@@ -3728,6 +3962,12 @@
   {
     "name": "kdbank",
     "title": "KD-Bank",
+    "category": "finance",
+    "color": "#B0B70F"
+  },
+  {
+    "name": "kdbanksymbol",
+    "title": "KD-Bank symbol",
     "category": "finance",
     "color": "#B0B70F"
   },
@@ -3864,6 +4104,12 @@
     "color": "#F26522"
   },
   {
+    "name": "kvinesdalsparebanksymbol",
+    "title": "Kvinesdal Sparebank symbol",
+    "category": "finance",
+    "color": "#F26522"
+  },
+  {
     "name": "labanquepostale",
     "title": "La Banque Postale",
     "category": "finance",
@@ -3906,6 +4152,12 @@
     "color": "#0F0815"
   },
   {
+    "name": "lanogsparsymbol",
+    "title": "Lån & Spar Bank symbol",
+    "category": "finance",
+    "color": "#FF5D5E"
+  },
+  {
     "name": "lansforsakringar",
     "title": "Länsförsäkringar",
     "category": "finance",
@@ -3936,8 +4188,20 @@
     "color": "#000000"
   },
   {
+    "name": "lazardsymbol",
+    "title": "Lazard symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "lbbw",
     "title": "LBBW",
+    "category": "finance",
+    "color": "#123250"
+  },
+  {
+    "name": "lbbwsymbol",
+    "title": "LBBW symbol",
     "category": "finance",
     "color": "#123250"
   },
@@ -3996,6 +4260,12 @@
     "color": "#FF4554"
   },
   {
+    "name": "lexwaresymbol",
+    "title": "Lexware symbol",
+    "category": "finance",
+    "color": "#FF4554"
+  },
+  {
     "name": "lg",
     "title": "LG",
     "category": "technology",
@@ -4012,6 +4282,12 @@
     "title": "LHV",
     "category": "finance",
     "color": "#202020"
+  },
+  {
+    "name": "lhvsymbol",
+    "title": "LHV symbol",
+    "category": "finance",
+    "color": "#333333"
   },
   {
     "name": "librabank",
@@ -4152,6 +4428,12 @@
     "color": "#12100B"
   },
   {
+    "name": "lunarsymbol",
+    "title": "Lunar symbol",
+    "category": "finance",
+    "color": "#00CC39"
+  },
+  {
     "name": "lustersparebank",
     "title": "Luster Sparebank",
     "category": "finance",
@@ -4230,6 +4512,12 @@
     "color": "#660B2B"
   },
   {
+    "name": "marcardsteinsymbol",
+    "title": "Marcard, Stein & Co symbol",
+    "category": "finance",
+    "color": "#A06E7F"
+  },
+  {
     "name": "marchfelderbank",
     "title": "Marchfelder Bank",
     "category": "finance",
@@ -4294,6 +4582,12 @@
     "title": "mBank",
     "category": "finance",
     "color": "#EE2722"
+  },
+  {
+    "name": "mbanksymbol",
+    "title": "mBank symbol",
+    "category": "finance",
+    "color": "#FF8600"
   },
   {
     "name": "mbhbank",
@@ -4362,6 +4656,12 @@
     "color": "#CC3366"
   },
   {
+    "name": "merkurandelskassesymbol",
+    "title": "Merkur Andelskasse symbol",
+    "category": "finance",
+    "color": "#CC3366"
+  },
+  {
     "name": "merkurprivatbank",
     "title": "Merkur Privatbank",
     "category": "finance",
@@ -4390,6 +4690,12 @@
     "title": "Milleis Banque",
     "category": "finance",
     "color": "#3E3939"
+  },
+  {
+    "name": "milleissymbol",
+    "title": "Milleis Banque symbol",
+    "category": "finance",
+    "color": "#CF9B64"
   },
   {
     "name": "millenniumbcp",
@@ -4464,6 +4770,12 @@
     "color": "#424242"
   },
   {
+    "name": "monabanqsymbol",
+    "title": "Monabanq symbol",
+    "category": "finance",
+    "color": "#B4EFB4"
+  },
+  {
     "name": "moneygram",
     "title": "MoneyGram",
     "category": "finance",
@@ -4474,6 +4786,12 @@
     "title": "Moneynet",
     "category": "finance",
     "color": "#A90A2E"
+  },
+  {
+    "name": "moneynetsymbol",
+    "title": "Moneynet symbol",
+    "category": "finance",
+    "color": "#A9022F"
   },
   {
     "name": "mongodb",
@@ -4536,6 +4854,12 @@
     "color": "#000000"
   },
   {
+    "name": "morrowbanksymbol",
+    "title": "Morrow Bank symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "motorola",
     "title": "Motorola",
     "category": "technology",
@@ -4562,6 +4886,12 @@
   {
     "name": "mybank",
     "title": "MyBank",
+    "category": "finance",
+    "color": "#263793"
+  },
+  {
+    "name": "mybanksymbol",
+    "title": "MyBank symbol",
     "category": "finance",
     "color": "#263793"
   },
@@ -4692,6 +5022,12 @@
     "color": "#2C31A9"
   },
   {
+    "name": "nexisymbol",
+    "title": "Nexi symbol",
+    "category": "finance",
+    "color": "#2D32AA"
+  },
+  {
     "name": "nextjs",
     "title": "Next.js",
     "category": "development",
@@ -4764,6 +5100,12 @@
     "color": "#0000A0"
   },
   {
+    "name": "nordeasymbol",
+    "title": "Nordea symbol",
+    "category": "finance",
+    "color": "#0000A0"
+  },
+  {
     "name": "nordiccorporatebank",
     "title": "Nordic Corporate Bank",
     "category": "finance",
@@ -4802,6 +5144,12 @@
   {
     "name": "novobanco",
     "title": "novobanco",
+    "category": "finance",
+    "color": "#009F98"
+  },
+  {
+    "name": "novobancosymbol",
+    "title": "novobanco symbol",
     "category": "finance",
     "color": "#009F98"
   },
@@ -4848,6 +5196,12 @@
     "color": "#C90000"
   },
   {
+    "name": "oberbanksymbol",
+    "title": "Oberbank symbol",
+    "category": "finance",
+    "color": "#C90000"
+  },
+  {
     "name": "obosbanken",
     "title": "OBOS-banken",
     "category": "finance",
@@ -4888,6 +5242,12 @@
     "title": "Oma Säästöpankki",
     "category": "finance",
     "color": "#1DCA7A"
+  },
+  {
+    "name": "omaspsymbol",
+    "title": "Oma Säästöpankki symbol",
+    "category": "finance",
+    "color": "#1CC979"
   },
   {
     "name": "oneplus",
@@ -4966,6 +5326,12 @@
     "title": "Optima bank",
     "category": "finance",
     "color": "#FF7D00"
+  },
+  {
+    "name": "optimabanksymbol",
+    "title": "Optima bank symbol",
+    "category": "finance",
+    "color": "#2F0037"
   },
   {
     "name": "orange",
@@ -5048,6 +5414,12 @@
   {
     "name": "paretobank",
     "title": "Pareto Bank",
+    "category": "finance",
+    "color": "#14215A"
+  },
+  {
+    "name": "paretobanksymbol",
+    "title": "Pareto Bank symbol",
     "category": "finance",
     "color": "#14215A"
   },
@@ -5150,6 +5522,12 @@
   {
     "name": "pleo",
     "title": "Pleo",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
+    "name": "pleosymbol",
+    "title": "Pleo symbol",
     "category": "finance",
     "color": "#000000"
   },
@@ -5292,6 +5670,12 @@
     "color": "#393E4C"
   },
   {
+    "name": "praderbanksymbol",
+    "title": "Prader Bank symbol",
+    "category": "finance",
+    "color": "#B84C01"
+  },
+  {
     "name": "premierleague",
     "title": "Premier League",
     "category": "sports",
@@ -5392,6 +5776,12 @@
     "title": "Qonto",
     "category": "finance",
     "color": "#050505"
+  },
+  {
+    "name": "qontosymbol",
+    "title": "Qonto symbol",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "qualcomm",
@@ -5526,6 +5916,12 @@
     "color": "#000000"
   },
   {
+    "name": "remembersymbol",
+    "title": "re:member symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "remix",
     "title": "Remix",
     "category": "development",
@@ -5546,6 +5942,12 @@
   {
     "name": "renta4banco",
     "title": "Renta 4 Banco",
+    "category": "finance",
+    "color": "#3B3B3B"
+  },
+  {
+    "name": "renta4bancosymbol",
+    "title": "Renta 4 Banco symbol",
     "category": "finance",
     "color": "#3B3B3B"
   },
@@ -5608,6 +6010,12 @@
     "title": "Rise Sparekasse",
     "category": "finance",
     "color": "#53C996"
+  },
+  {
+    "name": "risesparekassesymbol",
+    "title": "Rise Sparekasse symbol",
+    "category": "finance",
+    "color": "#140A37"
   },
   {
     "name": "robinhood",
@@ -5784,6 +6192,12 @@
     "color": "#000000"
   },
   {
+    "name": "sbabsymbol",
+    "title": "SBAB symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "sbanken",
     "title": "Sbanken",
     "category": "finance",
@@ -5880,6 +6294,12 @@
     "color": "#25241D"
   },
   {
+    "name": "shinesymbol",
+    "title": "Shine symbol",
+    "category": "finance",
+    "color": "#FFF389"
+  },
+  {
     "name": "shopify",
     "title": "Shopify",
     "category": "shopping",
@@ -5932,6 +6352,12 @@
     "title": "Skandia",
     "category": "finance",
     "color": "#009877"
+  },
+  {
+    "name": "skandiasymbol",
+    "title": "Skandia symbol",
+    "category": "finance",
+    "color": "#009776"
   },
   {
     "name": "sketch",
@@ -6054,6 +6480,12 @@
     "color": "#00000B"
   },
   {
+    "name": "solutionbanksymbol",
+    "title": "Solution Bank symbol",
+    "category": "finance",
+    "color": "#7D010E"
+  },
+  {
     "name": "sonderhahorsted",
     "title": "Sønderhå-Hørsted Sparekasse",
     "category": "finance",
@@ -6114,10 +6546,22 @@
     "color": "#FDE059"
   },
   {
+    "name": "sparbankensydsymbol",
+    "title": "Sparbanken Syd symbol",
+    "category": "finance",
+    "color": "#FFDF00"
+  },
+  {
     "name": "spardabank",
     "title": "Sparda-Bank",
     "category": "finance",
     "color": "#0059AB"
+  },
+  {
+    "name": "spardabanksymbol",
+    "title": "Sparda-Bank symbol",
+    "category": "finance",
+    "color": "#0059A9"
   },
   {
     "name": "sparebank1",
@@ -6136,6 +6580,12 @@
     "title": "Sparebank 68° Nord",
     "category": "finance",
     "color": "#2A2A2A"
+  },
+  {
+    "name": "sparebank68nordsymbol",
+    "title": "Sparebank 68° Nord symbol",
+    "category": "finance",
+    "color": "#00363D"
   },
   {
     "name": "sparebankendin",
@@ -6178,6 +6628,12 @@
     "title": "Sparekassen Danmark",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "sparekassendanmarksymbol",
+    "title": "Sparekassen Danmark symbol",
+    "category": "finance",
+    "color": "#1CB78D"
   },
   {
     "name": "sparekassendjursland",
@@ -6366,6 +6822,12 @@
     "color": "#132644"
   },
   {
+    "name": "strommensparebanksymbol",
+    "title": "Strømmen Sparebank symbol",
+    "category": "finance",
+    "color": "#132644"
+  },
+  {
     "name": "subaru",
     "title": "Subaru",
     "category": "automotive",
@@ -6436,6 +6898,12 @@
     "title": "Swan",
     "category": "finance",
     "color": "#14191A"
+  },
+  {
+    "name": "swansymbol",
+    "title": "Swan symbol",
+    "category": "finance",
+    "color": "#000000"
   },
   {
     "name": "swedbank",
@@ -6870,6 +7338,12 @@
     "color": "#E00A1E"
   },
   {
+    "name": "unicresymbol",
+    "title": "Unicre symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "unilever",
     "title": "Unilever",
     "category": "food",
@@ -7128,6 +7602,12 @@
     "color": "#4B5356"
   },
   {
+    "name": "volkswagenbanksymbol",
+    "title": "Volkswagen Bank symbol",
+    "category": "finance",
+    "color": "#4B5356"
+  },
+  {
     "name": "volvo",
     "title": "Volvo",
     "category": "automotive",
@@ -7196,6 +7676,12 @@
   {
     "name": "weberbank",
     "title": "Weberbank",
+    "category": "finance",
+    "color": "#662046"
+  },
+  {
+    "name": "weberbanksymbol",
+    "title": "Weberbank symbol",
     "category": "finance",
     "color": "#662046"
   },
@@ -7408,6 +7894,12 @@
     "title": "Ziklo Bank",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "ziklobanksymbol",
+    "title": "Ziklo Bank symbol",
+    "category": "finance",
+    "color": "#132123"
   },
   {
     "name": "ziraatbank",

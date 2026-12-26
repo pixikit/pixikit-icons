@@ -1,0 +1,2 @@
+import { createMark } from '../create.js'
+export const BrandKdbanksymbol = /*#__PURE__*/ createMark({"name":"kdbanksymbol","title":"KD-Bank symbol","category":"finance","color":"#B0B70F","viewBox":[0,0,310,310],"body":"<defs></defs><circle cx=\"155\" cy=\"155\" r=\"155\" fill=\"#004c72\"/><path d=\"M177.48,132.52V62.73c0,63.28-51.49,114.75-114.77,114.75h69.8v69.8h44.97v-69.8h69.8v-44.97h-69.8Z\" fill=\"#fffdf0\"/><path d=\"M177.48,62.71c0,63.28-51.49,114.77-114.77,114.77v-44.97c38.49,0,69.8-31.31,69.8-69.79h44.97Z\" fill=\"#5acb79\"/>"})

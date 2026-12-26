@@ -6,6 +6,7 @@ export declare const Brand365bank: Mark
 export declare const Brand3m: Mark
 export declare const Brand3smoney: Mark
 export declare const BrandAarealbank: Mark
+export declare const BrandAarealbanksymbol: Mark
 export declare const BrandAasensparebank: Mark
 export declare const BrandAbanca: Mark
 export declare const BrandAbb: Mark
@@ -14,8 +15,10 @@ export declare const BrandAbnamrosymbol: Mark
 export declare const BrandAcer: Mark
 export declare const BrandActivision: Mark
 export declare const BrandActivobank: Mark
+export declare const BrandActivobanksymbol: Mark
 export declare const BrandAcura: Mark
 export declare const BrandAddikobank: Mark
+export declare const BrandAddikobanksymbol: Mark
 export declare const BrandAdidas: Mark
 export declare const BrandAdmiralpay: Mark
 export declare const BrandAdyen: Mark
@@ -32,9 +35,11 @@ export declare const BrandAirchina: Mark
 export declare const BrandAirfrance: Mark
 export declare const BrandAirindia: Mark
 export declare const BrandAirplus: Mark
+export declare const BrandAirplussymbol: Mark
 export declare const BrandAirtable: Mark
 export declare const BrandAirwallex: Mark
 export declare const BrandAktia: Mark
+export declare const BrandAktiasymbol: Mark
 export declare const BrandAktivbank: Mark
 export declare const BrandAlandsbanken: Mark
 export declare const BrandAldinord: Mark
@@ -98,11 +103,14 @@ export declare const BrandBancaagricolapopolare: Mark
 export declare const BrandBancaaidexa: Mark
 export declare const BrandBancaakros: Mark
 export declare const BrandBancaaletti: Mark
+export declare const BrandBancaalettisymbol: Mark
 export declare const BrandBancacrs: Mark
 export declare const BrandBancadelfucino: Mark
 export declare const BrandBancadelpiemonte: Mark
 export declare const BrandBancadiasti: Mark
+export declare const BrandBancadiastisymbol: Mark
 export declare const BrandBancadibologna: Mark
+export declare const BrandBancadibolognasymbol: Mark
 export declare const BrandBancadiimola: Mark
 export declare const BrandBancadipiacenza: Mark
 export declare const BrandBancaetica: Mark
@@ -124,16 +132,20 @@ export declare const BrandBancastabiese: Mark
 export declare const BrandBancatransilvania: Mark
 export declare const BrandBancaubae: Mark
 export declare const BrandBancavalsabbina: Mark
+export declare const BrandBancavalsabbinasymbol: Mark
 export declare const BrandBancawidiba: Mark
 export declare const BrandBancoazzoaglio: Mark
+export declare const BrandBancoazzoagliosymbol: Mark
 export declare const BrandBancobni: Mark
 export declare const BrandBancobpm: Mark
+export declare const BrandBancobpmsymbol: Mark
 export declare const BrandBancodesio: Mark
 export declare const BrandBancodilucca: Mark
 export declare const BrandBancodisardegna: Mark
 export declare const BrandBancomontepio: Mark
 export declare const BrandBancopichincha: Mark
 export declare const BrandBancoposta: Mark
+export declare const BrandBancopostasymbol: Mark
 export declare const BrandBancosabadell: Mark
 export declare const BrandBandcamp: Mark
 export declare const BrandBank11: Mark
@@ -148,6 +160,7 @@ export declare const BrandBankhausspangler: Mark
 export declare const BrandBankhauswerhahn: Mark
 export declare const BrandBankinter: Mark
 export declare const BrandBanknorwegian: Mark
+export declare const BrandBanknorwegiansymbol: Mark
 export declare const BrandBankofamerica: Mark
 export declare const BrandBankofcyprus: Mark
 export declare const BrandBankofireland: Mark
@@ -176,6 +189,7 @@ export declare const BrandBelfius: Mark
 export declare const BrandBensbergerbank: Mark
 export declare const BrandBentley: Mark
 export declare const BrandBeobank: Mark
+export declare const BrandBeobanksymbol: Mark
 export declare const BrandBereal: Mark
 export declare const BrandBerenberg: Mark
 export declare const BrandBergsparebank: Mark
@@ -190,13 +204,16 @@ export declare const BrandBil: Mark
 export declare const BrandBinance: Mark
 export declare const BrandBitbucket: Mark
 export declare const BrandBjugnsparebank: Mark
+export declare const BrandBjugnsparebanksymbol: Mark
 export declare const BrandBksbank: Mark
+export declare const BrandBksbanksymbol: Mark
 export declare const BrandBlender: Mark
 export declare const BrandBlubanca: Mark
 export declare const BrandBluesky: Mark
 export declare const BrandBmw: Mark
 export declare const BrandBnbank: Mark
 export declare const BrandBngbank: Mark
+export declare const BrandBngbanksymbol: Mark
 export declare const BrandBnpparibas: Mark
 export declare const BrandBoeing: Mark
 export declare const BrandBookingdotcom: Mark
@@ -259,8 +276,10 @@ export declare const BrandCcamlourinha: Mark
 export declare const BrandCcamtorresvedras: Mark
 export declare const BrandCcbank: Mark
 export declare const BrandCcf: Mark
+export declare const BrandCcfsymbol: Mark
 export declare const BrandCecabank: Mark
 export declare const BrandCecbank: Mark
+export declare const BrandCecbanksymbol: Mark
 export declare const BrandCemah: Mark
 export declare const BrandCetelem: Mark
 export declare const BrandChaabibank: Mark
@@ -271,6 +290,7 @@ export declare const BrandChevrolet: Mark
 export declare const BrandChrysler: Mark
 export declare const BrandCic: Mark
 export declare const BrandCirclek: Mark
+export declare const BrandCircleksymbol: Mark
 export declare const BrandCisco: Mark
 export declare const BrandCitadele: Mark
 export declare const BrandCitroen: Mark
@@ -289,15 +309,18 @@ export declare const BrandColonya: Mark
 export declare const BrandComdirect: Mark
 export declare const BrandCommerzbank: Mark
 export declare const BrandConnectpay: Mark
+export declare const BrandConnectpaysymbol: Mark
 export declare const BrandConsorsbank: Mark
 export declare const BrandContinue: Mark
 export declare const BrandCoop: Mark
 export declare const BrandCoopbank: Mark
 export declare const BrandCooppank: Mark
+export declare const BrandCooppanksymbol: Mark
 export declare const BrandCounterstrike: Mark
 export declare const BrandCoursera: Mark
 export declare const BrandCplusplus: Mark
 export declare const BrandCreand: Mark
+export declare const BrandCreandsymbol: Mark
 export declare const BrandCreatis: Mark
 export declare const BrandCreativecommons: Mark
 export declare const BrandCredem: Mark
@@ -329,6 +352,7 @@ export declare const BrandDacia: Mark
 export declare const BrandDaf: Mark
 export declare const BrandDailymotion: Mark
 export declare const BrandDanskebank: Mark
+export declare const BrandDanskebanksymbol: Mark
 export declare const BrandDart: Mark
 export declare const BrandDatadog: Mark
 export declare const BrandDazn: Mark
@@ -357,6 +381,7 @@ export declare const BrandDjango: Mark
 export declare const BrandDji: Mark
 export declare const BrandDjurslandsbank: Mark
 export declare const BrandDkb: Mark
+export declare const BrandDkbsymbol: Mark
 export declare const BrandDkm: Mark
 export declare const BrandDm: Mark
 export declare const BrandDnb: Mark
@@ -383,9 +408,12 @@ export declare const BrandEbs: Mark
 export declare const BrandEclipseide: Mark
 export declare const BrandEdeka: Mark
 export declare const BrandEdekabank: Mark
+export declare const BrandEdekabanksymbol: Mark
 export declare const BrandEdx: Mark
 export declare const BrandEika: Mark
+export declare const BrandEikasymbol: Mark
 export declare const BrandEkobanken: Mark
+export declare const BrandEkobankensymbol: Mark
 export declare const BrandElectron: Mark
 export declare const BrandElevenlabs: Mark
 export declare const BrandEllwangergeiger: Mark
@@ -406,6 +434,7 @@ export declare const BrandEurocajarural: Mark
 export declare const BrandEurocard: Mark
 export declare const BrandEuromobiliare: Mark
 export declare const BrandEuropabank: Mark
+export declare const BrandEuropabanksymbol: Mark
 export declare const BrandEvangelischebank: Mark
 export declare const BrandEvenordbank: Mark
 export declare const BrandEvernote: Mark
@@ -437,6 +466,7 @@ export declare const BrandFinductive: Mark
 export declare const BrandFineco: Mark
 export declare const BrandFinnairplus: Mark
 export declare const BrandFinom: Mark
+export declare const BrandFinomsymbol: Mark
 export declare const BrandFirebase: Mark
 export declare const BrandFirefox: Mark
 export declare const BrandFirstcard: Mark
@@ -451,7 +481,9 @@ export declare const BrandFoodpanda: Mark
 export declare const BrandForbrugsforeningen: Mark
 export declare const BrandFord: Mark
 export declare const BrandForex: Mark
+export declare const BrandForexsymbol: Mark
 export declare const BrandForoyabanki: Mark
+export declare const BrandForoyabankisymbol: Mark
 export declare const BrandFortnite: Mark
 export declare const BrandFortuneo: Mark
 export declare const BrandFortuneosymbol: Mark
@@ -512,6 +544,7 @@ export declare const BrandGrafana: Mark
 export declare const BrandGranitbank: Mark
 export declare const BrandGraphql: Mark
 export declare const BrandGrenkebank: Mark
+export declare const BrandGrenkebanksymbol: Mark
 export declare const BrandGrok: Mark
 export declare const BrandGrongsparebank: Mark
 export declare const BrandGronlandsbanken: Mark
@@ -537,6 +570,7 @@ export declare const BrandHiltonhotelsandresorts: Mark
 export declare const BrandHoernerbank: Mark
 export declare const BrandHolandogsetskog: Mark
 export declare const BrandHolvi: Mark
+export declare const BrandHolvisymbol: Mark
 export declare const BrandHomebrew: Mark
 export declare const BrandHonda: Mark
 export declare const BrandHotelsdotcom: Mark
@@ -563,19 +597,23 @@ export declare const BrandIbercaja: Mark
 export declare const BrandIberia: Mark
 export declare const BrandIblbanca: Mark
 export declare const BrandIbm: Mark
+export declare const BrandIbmsymbol: Mark
 export declare const BrandIcabanken: Mark
 export declare const BrandIcloud: Mark
 export declare const BrandIconto: Mark
 export declare const BrandIgeadigitalbank: Mark
 export declare const BrandIheartradio: Mark
 export declare const BrandIkanobank: Mark
+export declare const BrandIkanobanksymbol: Mark
 export declare const BrandIkea: Mark
 export declare const BrandIllimity: Mark
 export declare const BrandImagin: Mark
+export declare const BrandImaginsymbol: Mark
 export declare const BrandImdb: Mark
 export declare const BrandImprebanca: Mark
 export declare const BrandIndo: Mark
 export declare const BrandIndosuez: Mark
+export declare const BrandIndosymbol: Mark
 export declare const BrandInfiniti: Mark
 export declare const BrandIng: Mark
 export declare const BrandIngo: Mark
@@ -617,6 +655,7 @@ export declare const BrandJtdirektbank: Mark
 export declare const BrandJuliusbaer: Mark
 export declare const BrandJuni: Mark
 export declare const BrandJunie: Mark
+export declare const BrandJunisymbol: Mark
 export declare const BrandJusteat: Mark
 export declare const BrandJutlanderbank: Mark
 export declare const BrandJyskebank: Mark
@@ -624,6 +663,7 @@ export declare const BrandKakaotalk: Mark
 export declare const BrandKaufland: Mark
 export declare const BrandKbc: Mark
 export declare const BrandKdbank: Mark
+export declare const BrandKdbanksymbol: Mark
 export declare const BrandKeytradebank: Mark
 export declare const BrandKfc: Mark
 export declare const BrandKhanacademy: Mark
@@ -646,6 +686,7 @@ export declare const BrandKurhessischelandbank: Mark
 export declare const BrandKutxabank: Mark
 export declare const BrandKvika: Mark
 export declare const BrandKvinesdalsparebank: Mark
+export declare const BrandKvinesdalsparebanksymbol: Mark
 export declare const BrandLabanquepostale: Mark
 export declare const BrandLaboralkutxa: Mark
 export declare const BrandLaegernesbank: Mark
@@ -653,12 +694,15 @@ export declare const BrandLamborghini: Mark
 export declare const BrandLandkreditt: Mark
 export declare const BrandLandsbankinn: Mark
 export declare const BrandLanogspar: Mark
+export declare const BrandLanogsparsymbol: Mark
 export declare const BrandLansforsakringar: Mark
 export declare const BrandLansforsakringarsymbol: Mark
 export declare const BrandLaravel: Mark
 export declare const BrandLastdotfm: Mark
 export declare const BrandLazard: Mark
+export declare const BrandLazardsymbol: Mark
 export declare const BrandLbbw: Mark
+export declare const BrandLbbwsymbol: Mark
 export declare const BrandLcl: Mark
 export declare const BrandLeagueoflegends: Mark
 export declare const BrandLemmy: Mark
@@ -668,9 +712,11 @@ export declare const BrandLess: Mark
 export declare const BrandLetterboxd: Mark
 export declare const BrandLevobank: Mark
 export declare const BrandLexware: Mark
+export declare const BrandLexwaresymbol: Mark
 export declare const BrandLg: Mark
 export declare const BrandLgt: Mark
 export declare const BrandLhv: Mark
+export declare const BrandLhvsymbol: Mark
 export declare const BrandLibrabank: Mark
 export declare const BrandLidl: Mark
 export declare const BrandLigabank: Mark
@@ -694,6 +740,7 @@ export declare const BrandLucid: Mark
 export declare const BrandLufthansa: Mark
 export declare const BrandLuminor: Mark
 export declare const BrandLunar: Mark
+export declare const BrandLunarsymbol: Mark
 export declare const BrandLustersparebank: Mark
 export declare const BrandLydia: Mark
 export declare const BrandLyft: Mark
@@ -707,6 +754,7 @@ export declare const BrandMan: Mark
 export declare const BrandManobank: Mark
 export declare const BrandManus: Mark
 export declare const BrandMarcardstein: Mark
+export declare const BrandMarcardsteinsymbol: Mark
 export declare const BrandMarchfelderbank: Mark
 export declare const BrandMarginalenbank: Mark
 export declare const BrandMaritimemerchantbank: Mark
@@ -718,6 +766,7 @@ export declare const BrandMastercard: Mark
 export declare const BrandMastodon: Mark
 export declare const BrandMazda: Mark
 export declare const BrandMbank: Mark
+export declare const BrandMbanksymbol: Mark
 export declare const BrandMbhbank: Mark
 export declare const BrandMcdonalds: Mark
 export declare const BrandMclaren: Mark
@@ -729,11 +778,13 @@ export declare const BrandMedium: Mark
 export declare const BrandMelhusbanken: Mark
 export declare const BrandMerckfinck: Mark
 export declare const BrandMerkurandelskasse: Mark
+export declare const BrandMerkurandelskassesymbol: Mark
 export declare const BrandMerkurprivatbank: Mark
 export declare const BrandMessenger: Mark
 export declare const BrandMeta: Mark
 export declare const BrandMewe: Mark
 export declare const BrandMilleis: Mark
+export declare const BrandMilleissymbol: Mark
 export declare const BrandMillenniumbcp: Mark
 export declare const BrandMini: Mark
 export declare const BrandMiro: Mark
@@ -746,8 +797,10 @@ export declare const BrandMlb: Mark
 export declare const BrandMlp: Mark
 export declare const BrandMmwarburg: Mark
 export declare const BrandMonabanq: Mark
+export declare const BrandMonabanqsymbol: Mark
 export declare const BrandMoneygram: Mark
 export declare const BrandMoneynet: Mark
+export declare const BrandMoneynetsymbol: Mark
 export declare const BrandMongodb: Mark
 export declare const BrandMonsbank: Mark
 export declare const BrandMonster: Mark
@@ -758,11 +811,13 @@ export declare const BrandMorabanc: Mark
 export declare const BrandMoregolf: Mark
 export declare const BrandMorrisons: Mark
 export declare const BrandMorrowbank: Mark
+export declare const BrandMorrowbanksymbol: Mark
 export declare const BrandMotorola: Mark
 export declare const BrandMozilla: Mark
 export declare const BrandMufg: Mark
 export declare const BrandMui: Mark
 export declare const BrandMybank: Mark
+export declare const BrandMybanksymbol: Mark
 export declare const BrandMyinvestor: Mark
 export declare const BrandMysql: Mark
 export declare const BrandN26: Mark
@@ -784,6 +839,7 @@ export declare const BrandNewbalance: Mark
 export declare const BrandNewyorktimes: Mark
 export declare const BrandNexentbank: Mark
 export declare const BrandNexi: Mark
+export declare const BrandNexisymbol: Mark
 export declare const BrandNextjs: Mark
 export declare const BrandNginx: Mark
 export declare const BrandNhl: Mark
@@ -796,6 +852,7 @@ export declare const BrandNlb: Mark
 export declare const BrandNodejs: Mark
 export declare const BrandNokia: Mark
 export declare const BrandNordea: Mark
+export declare const BrandNordeasymbol: Mark
 export declare const BrandNordiccorporatebank: Mark
 export declare const BrandNordlb: Mark
 export declare const BrandNordoyarsparikassi: Mark
@@ -803,6 +860,7 @@ export declare const BrandNorisbank: Mark
 export declare const BrandNostr: Mark
 export declare const BrandNotion: Mark
 export declare const BrandNovobanco: Mark
+export declare const BrandNovobancosymbol: Mark
 export declare const BrandNpm: Mark
 export declare const BrandNubank: Mark
 export declare const BrandNumia: Mark
@@ -810,6 +868,7 @@ export declare const BrandNuxt: Mark
 export declare const BrandNvidia: Mark
 export declare const BrandNykredit: Mark
 export declare const BrandOberbank: Mark
+export declare const BrandOberbanksymbol: Mark
 export declare const BrandObosbanken: Mark
 export declare const BrandOdalsparebank: Mark
 export declare const BrandOddobhf: Mark
@@ -817,6 +876,7 @@ export declare const BrandOikosandelskasse: Mark
 export declare const BrandOkq8: Mark
 export declare const BrandOlb: Mark
 export declare const BrandOmasp: Mark
+export declare const BrandOmaspsymbol: Mark
 export declare const BrandOneplus: Mark
 export declare const BrandOnlyfans: Mark
 export declare const BrandOpel: Mark
@@ -830,6 +890,7 @@ export declare const BrandOpera: Mark
 export declare const BrandOpfinancial: Mark
 export declare const BrandOppdalsbanken: Mark
 export declare const BrandOptimabank: Mark
+export declare const BrandOptimabanksymbol: Mark
 export declare const BrandOrange: Mark
 export declare const BrandOrklasparebank: Mark
 export declare const BrandOrlandsparebank: Mark
@@ -844,6 +905,7 @@ export declare const BrandPandora: Mark
 export declare const BrandPaperclip: Mark
 export declare const BrandParamountplus: Mark
 export declare const BrandParetobank: Mark
+export declare const BrandParetobanksymbol: Mark
 export declare const BrandPatreon: Mark
 export declare const BrandPaxbank: Mark
 export declare const BrandPayoneer: Mark
@@ -861,6 +923,7 @@ export declare const BrandPiraeusbank: Mark
 export declare const BrandPkobankpolski: Mark
 export declare const BrandPlaystation: Mark
 export declare const BrandPleo: Mark
+export declare const BrandPleosymbol: Mark
 export declare const BrandPlusguldkort: Mark
 export declare const BrandPnpm: Mark
 export declare const BrandPodravskabanka: Mark
@@ -884,6 +947,7 @@ export declare const BrandPostluxembourg: Mark
 export declare const BrandPostman: Mark
 export declare const BrandPostovabanka: Mark
 export declare const BrandPraderbank: Mark
+export declare const BrandPraderbanksymbol: Mark
 export declare const BrandPremierleague: Mark
 export declare const BrandPrestashop: Mark
 export declare const BrandPrettier: Mark
@@ -901,6 +965,7 @@ export declare const BrandPython: Mark
 export declare const BrandQantas: Mark
 export declare const BrandQatarairways: Mark
 export declare const BrandQonto: Mark
+export declare const BrandQontosymbol: Mark
 export declare const BrandQualcomm: Mark
 export declare const BrandQuora: Mark
 export declare const BrandRabobank: Mark
@@ -923,10 +988,12 @@ export declare const BrandRedis: Mark
 export declare const BrandReebok: Mark
 export declare const BrandRegiobank: Mark
 export declare const BrandRemember: Mark
+export declare const BrandRemembersymbol: Mark
 export declare const BrandRemix: Mark
 export declare const BrandRenault: Mark
 export declare const BrandRender: Mark
 export declare const BrandRenta4banco: Mark
+export declare const BrandRenta4bancosymbol: Mark
 export declare const BrandReplit: Mark
 export declare const BrandResend: Mark
 export declare const BrandResursbank: Mark
@@ -937,6 +1004,7 @@ export declare const BrandRindalsparebank: Mark
 export declare const BrandRingkjobinglandbobank: Mark
 export declare const BrandRiotgames: Mark
 export declare const BrandRisesparekasse: Mark
+export declare const BrandRisesparekassesymbol: Mark
 export declare const BrandRobinhood: Mark
 export declare const BrandRoblox: Mark
 export declare const BrandRogalandsparebank: Mark
@@ -966,6 +1034,7 @@ export declare const BrandSap: Mark
 export declare const BrandSas: Mark
 export declare const BrandSass: Mark
 export declare const BrandSbab: Mark
+export declare const BrandSbabsymbol: Mark
 export declare const BrandSbanken: Mark
 export declare const BrandScalablecapital: Mark
 export declare const BrandScandic: Mark
@@ -982,6 +1051,7 @@ export declare const BrandShadcnui: Mark
 export declare const BrandShazam: Mark
 export declare const BrandShell: Mark
 export declare const BrandShine: Mark
+export declare const BrandShinesymbol: Mark
 export declare const BrandShopify: Mark
 export declare const BrandSiemens: Mark
 export declare const BrandSignal: Mark
@@ -991,6 +1061,7 @@ export declare const BrandSingaporeairlines: Mark
 export declare const BrandSj: Mark
 export declare const BrandSkagerraksparebank: Mark
 export declare const BrandSkandia: Mark
+export declare const BrandSkandiasymbol: Mark
 export declare const BrandSketch: Mark
 export declare const BrandSkjernbank: Mark
 export declare const BrandSkoda: Mark
@@ -1011,6 +1082,7 @@ export declare const BrandSogneoggreipstad: Mark
 export declare const BrandSognsparebank: Mark
 export declare const BrandSoknedalsparebank: Mark
 export declare const BrandSolutionbank: Mark
+export declare const BrandSolutionbanksymbol: Mark
 export declare const BrandSonderhahorsted: Mark
 export declare const BrandSonos: Mark
 export declare const BrandSony: Mark
@@ -1021,10 +1093,13 @@ export declare const BrandSpankki: Mark
 export declare const BrandSpankkisymbol: Mark
 export declare const BrandSparbanken: Mark
 export declare const BrandSparbankensyd: Mark
+export declare const BrandSparbankensydsymbol: Mark
 export declare const BrandSpardabank: Mark
+export declare const BrandSpardabanksymbol: Mark
 export declare const BrandSparebank1: Mark
 export declare const BrandSparebank1symbol: Mark
 export declare const BrandSparebank68nord: Mark
+export declare const BrandSparebank68nordsymbol: Mark
 export declare const BrandSparebankendin: Mark
 export declare const BrandSparebankenmore: Mark
 export declare const BrandSparebankennarvik: Mark
@@ -1032,6 +1107,7 @@ export declare const BrandSparebankennorge: Mark
 export declare const BrandSparebankenost: Mark
 export declare const BrandSparebankenvest: Mark
 export declare const BrandSparekassendanmark: Mark
+export declare const BrandSparekassendanmarksymbol: Mark
 export declare const BrandSparekassendjursland: Mark
 export declare const BrandSparekassenkronjylland: Mark
 export declare const BrandSparekassensjaellandfyn: Mark
@@ -1063,6 +1139,7 @@ export declare const BrandStrava: Mark
 export declare const BrandStrawberry: Mark
 export declare const BrandStripe: Mark
 export declare const BrandStrommensparebank: Mark
+export declare const BrandStrommensparebanksymbol: Mark
 export declare const BrandSubaru: Mark
 export declare const BrandSubstack: Mark
 export declare const BrandSuduroyarsparikassi: Mark
@@ -1075,6 +1152,7 @@ export declare const BrandSveabank: Mark
 export declare const BrandSvelte: Mark
 export declare const BrandSwagger: Mark
 export declare const BrandSwan: Mark
+export declare const BrandSwansymbol: Mark
 export declare const BrandSwedbank: Mark
 export declare const BrandSwedbanksymbol: Mark
 export declare const BrandSwift: Mark
@@ -1147,6 +1225,7 @@ export declare const BrandUnicaja: Mark
 export declare const BrandUnicajasymbol: Mark
 export declare const BrandUnicre: Mark
 export declare const BrandUnicredit: Mark
+export declare const BrandUnicresymbol: Mark
 export declare const BrandUnilever: Mark
 export declare const BrandUnionbank: Mark
 export declare const BrandUnipol: Mark
@@ -1190,6 +1269,7 @@ export declare const BrandVolksbankbozen: Mark
 export declare const BrandVolksbankenraiffeisenbanken: Mark
 export declare const BrandVolkswagen: Mark
 export declare const BrandVolkswagenbank: Mark
+export declare const BrandVolkswagenbanksymbol: Mark
 export declare const BrandVolvo: Mark
 export declare const BrandVosssparebank: Mark
 export declare const BrandVscode: Mark
@@ -1202,6 +1282,7 @@ export declare const BrandWarpcast: Mark
 export declare const BrandWebank: Mark
 export declare const BrandWebassembly: Mark
 export declare const BrandWeberbank: Mark
+export declare const BrandWeberbanksymbol: Mark
 export declare const BrandWebflow: Mark
 export declare const BrandWebpack: Mark
 export declare const BrandWechat: Mark
@@ -1237,6 +1318,7 @@ export declare const BrandZed: Mark
 export declare const BrandZelle: Mark
 export declare const BrandZendesk: Mark
 export declare const BrandZiklobank: Mark
+export declare const BrandZiklobanksymbol: Mark
 export declare const BrandZiraatbank: Mark
 export declare const BrandZomato: Mark
 export declare const BrandZoom: Mark
