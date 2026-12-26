@@ -48,6 +48,12 @@
     "color": "#004C4C"
   },
   {
+    "name": "abnamrosymbol",
+    "title": "ABN AMRO symbol",
+    "category": "finance",
+    "color": "#009286"
+  },
+  {
     "name": "acer",
     "title": "Acer",
     "category": "technology",
@@ -306,6 +312,12 @@
     "color": "#19161A"
   },
   {
+    "name": "andelskassen",
+    "title": "Andelskassen",
+    "category": "finance",
+    "color": "#005E4E"
+  },
+  {
     "name": "android",
     "title": "Android",
     "category": "technology",
@@ -454,6 +466,12 @@
     "title": "ASN Bank",
     "category": "finance",
     "color": "#F0533D"
+  },
+  {
+    "name": "asnbanksymbol",
+    "title": "ASN Bank symbol",
+    "category": "finance",
+    "color": "#EF533D"
   },
   {
     "name": "astonmartin",
@@ -888,6 +906,12 @@
     "color": "#D71921"
   },
   {
+    "name": "bankpekaosymbol",
+    "title": "Bank Pekao symbol",
+    "category": "finance",
+    "color": "#DE1F26"
+  },
+  {
     "name": "bankvanbreda",
     "title": "Bank Van Breda",
     "category": "finance",
@@ -1210,6 +1234,12 @@
     "title": "Banca Popolare di Puglia e Basilicata",
     "category": "finance",
     "color": "#3DA2DC"
+  },
+  {
+    "name": "brabank",
+    "title": "Easybank Brabank",
+    "category": "finance",
+    "color": "#0C213F"
   },
   {
     "name": "brave",
@@ -2058,6 +2088,12 @@
     "color": "#000000"
   },
   {
+    "name": "dipocketsymbol",
+    "title": "DiPocket symbol",
+    "category": "finance",
+    "color": "#E02E25"
+  },
+  {
     "name": "discord",
     "title": "Discord",
     "category": "social",
@@ -2316,6 +2352,12 @@
     "color": "#2870ED"
   },
   {
+    "name": "erstebanksymbol",
+    "title": "Erste Bank symbol",
+    "category": "finance",
+    "color": "#E30613"
+  },
+  {
     "name": "eslint",
     "title": "ESLint",
     "category": "development",
@@ -2514,6 +2556,12 @@
     "color": "#0A3E93"
   },
   {
+    "name": "fibanksymbol",
+    "title": "Fibank symbol",
+    "category": "finance",
+    "color": "#0A3E93"
+  },
+  {
     "name": "fifa",
     "title": "FIFA",
     "category": "sports",
@@ -2572,6 +2620,12 @@
     "title": "Firefox",
     "category": "technology",
     "color": "#FF7139"
+  },
+  {
+    "name": "firstcard",
+    "title": "First Card",
+    "category": "finance",
+    "color": "#231F20"
   },
   {
     "name": "fitbit",
@@ -2654,6 +2708,12 @@
   {
     "name": "fortuneo",
     "title": "Fortuneo",
+    "category": "finance",
+    "color": "#88C648"
+  },
+  {
+    "name": "fortuneosymbol",
+    "title": "Fortuneo symbol",
     "category": "finance",
     "color": "#88C648"
   },
@@ -3228,6 +3288,12 @@
     "color": "#003874"
   },
   {
+    "name": "hyponoesymbol",
+    "title": "HYPO NOE symbol",
+    "category": "finance",
+    "color": "#0085C9"
+  },
+  {
     "name": "hypoooe",
     "title": "HYPO Oberösterreich",
     "category": "finance",
@@ -3249,7 +3315,7 @@
     "name": "hypovorarlberg",
     "title": "Hypo Vorarlberg",
     "category": "finance",
-    "color": "#135192"
+    "color": "#0079C2"
   },
   {
     "name": "hyundai",
@@ -3372,6 +3438,12 @@
     "color": "#000000"
   },
   {
+    "name": "indosuez",
+    "title": "Indosuez Wealth Management",
+    "category": "finance",
+    "color": "#827060"
+  },
+  {
     "name": "infiniti",
     "title": "INFINITI",
     "category": "automotive",
@@ -3388,6 +3460,12 @@
     "title": "INGO",
     "category": "shopping",
     "color": "#FF7000"
+  },
+  {
+    "name": "ingsymbol",
+    "title": "ING symbol",
+    "category": "finance",
+    "color": "#FF6200"
   },
   {
     "name": "insomnia",
@@ -3452,6 +3530,12 @@
   {
     "name": "islandsbanki",
     "title": "Íslandsbanki",
+    "category": "finance",
+    "color": "#DC1E35"
+  },
+  {
+    "name": "islandsbankisymbol",
+    "title": "Íslandsbanki symbol",
     "category": "finance",
     "color": "#DC1E35"
   },
@@ -3824,6 +3908,12 @@
   {
     "name": "lansforsakringar",
     "title": "Länsförsäkringar",
+    "category": "finance",
+    "color": "#005AA0"
+  },
+  {
+    "name": "lansforsakringarsymbol",
+    "title": "Länsförsäkringar symbol",
     "category": "finance",
     "color": "#005AA0"
   },
@@ -4530,6 +4620,12 @@
     "color": "#003841"
   },
   {
+    "name": "nationalbankofgreecesymbol",
+    "title": "National Bank of Greece symbol",
+    "category": "finance",
+    "color": "#007581"
+  },
+  {
     "name": "nationalenederlanden",
     "title": "Nationale-Nederlanden",
     "category": "finance",
@@ -4992,10 +5088,22 @@
     "color": "#E73137"
   },
   {
+    "name": "pbzsymbol",
+    "title": "PBZ symbol",
+    "category": "finance",
+    "color": "#F66F1D"
+  },
+  {
     "name": "peloton",
     "title": "Peloton",
     "category": "sports",
     "color": "#181A1D"
+  },
+  {
+    "name": "permanenttsb",
+    "title": "Permanent TSB",
+    "category": "finance",
+    "color": "#F3781E"
   },
   {
     "name": "perplexity",
@@ -5062,6 +5170,12 @@
     "title": "Podravska banka",
     "category": "finance",
     "color": "#F07E23"
+  },
+  {
+    "name": "podravskabankasymbol",
+    "title": "Podravska banka symbol",
+    "category": "finance",
+    "color": "#FF661A"
   },
   {
     "name": "polestar",
@@ -5308,6 +5422,18 @@
     "title": "Raiffeisen Bank",
     "category": "finance",
     "color": "#FEE600"
+  },
+  {
+    "name": "raiffeisenluxembourg",
+    "title": "Raiffeisen Luxembourg",
+    "category": "finance",
+    "color": "#B4C72F"
+  },
+  {
+    "name": "raiffeisensudtirol",
+    "title": "Raiffeisen Südtirol",
+    "category": "finance",
+    "color": "#397E47"
   },
   {
     "name": "railway",
@@ -5898,6 +6024,12 @@
     "color": "#E60028"
   },
   {
+    "name": "societegeneralesymbol",
+    "title": "Société Générale symbol",
+    "category": "finance",
+    "color": "#000000"
+  },
+  {
     "name": "sogneoggreipstad",
     "title": "Søgne og Greipstad Sparebank",
     "category": "finance",
@@ -5964,6 +6096,12 @@
     "color": "#00AA46"
   },
   {
+    "name": "spankkisymbol",
+    "title": "S-Pankki symbol",
+    "category": "finance",
+    "color": "#00AA46"
+  },
+  {
     "name": "sparbanken",
     "title": "Sparbanken",
     "category": "finance",
@@ -5986,6 +6124,12 @@
     "title": "SpareBank 1",
     "category": "finance",
     "color": "#002776"
+  },
+  {
+    "name": "sparebank1symbol",
+    "title": "SpareBank 1 symbol",
+    "category": "finance",
+    "color": "#AF0000"
   },
   {
     "name": "sparebank68nord",
@@ -6098,6 +6242,12 @@
   {
     "name": "spuerkeess",
     "title": "Spuerkeess",
+    "category": "finance",
+    "color": "#DE0000"
+  },
+  {
+    "name": "spuerkeesssymbol",
+    "title": "Spuerkeess symbol",
     "category": "finance",
     "color": "#DE0000"
   },
@@ -6294,6 +6444,12 @@
     "color": "#FF5F00"
   },
   {
+    "name": "swedbanksymbol",
+    "title": "Swedbank symbol",
+    "category": "finance",
+    "color": "#E45720"
+  },
+  {
     "name": "swift",
     "title": "Swift",
     "category": "development",
@@ -6358,6 +6514,12 @@
     "title": "TARGOBANK",
     "category": "finance",
     "color": "#000000"
+  },
+  {
+    "name": "targobanksymbol",
+    "title": "Targobank symbol",
+    "category": "finance",
+    "color": "#002D5E"
   },
   {
     "name": "tatrabanka",
@@ -6690,6 +6852,12 @@
     "color": "#2BD124"
   },
   {
+    "name": "unicajasymbol",
+    "title": "Unicaja symbol",
+    "category": "finance",
+    "color": "#278600"
+  },
+  {
     "name": "unicre",
     "title": "Unicre",
     "category": "finance",
@@ -6912,6 +7080,12 @@
     "color": "#7D33F6"
   },
   {
+    "name": "vividsymbol",
+    "title": "Vivid symbol",
+    "category": "finance",
+    "color": "#7D33F6"
+  },
+  {
     "name": "vk",
     "title": "VK",
     "category": "social",
@@ -6922,6 +7096,12 @@
     "title": "Vodafone",
     "category": "technology",
     "color": "#E60000"
+  },
+  {
+    "name": "volksbankaustria",
+    "title": "Volksbank Österreich",
+    "category": "finance",
+    "color": "#135192"
   },
   {
     "name": "volksbankbozen",
