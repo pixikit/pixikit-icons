@@ -973,7 +973,6 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | hype | Hype | https://enablebanking.com/brands/IT/HYPE/ | 26 Dec 2026 |
 | brands | hypoooe | HYPO Oberösterreich | https://enablebanking.com/brands/AT/HYPO%20OOE | 26 Dec 2026 |
 | brands | hypotirol | Hypo Tirol | https://enablebanking.com/brands/IT/Hypo%20Tirol%20Bank/ | 26 Dec 2026 |
-| brands | hypovorarlberg | Hypo Vorarlberg | https://enablebanking.com/brands/AT/Hypo%20Vorarlberg/ | 26 Dec 2026 |
 | brands | ibanfirst | iBanFirst | https://enablebanking.com/brands/BE/iBanFirst/ | 26 Dec 2026 |
 | brands | ibankbg | iBank | https://enablebanking.com/brands/BG/ibank/ | 26 Dec 2026 |
 | brands | ibbodensee | Internationales Bankhaus Bodensee | https://enablebanking.com/brands/DE/Internationales%20Bankhaus%20Bodensee/ | 26 Dec 2026 |
@@ -1234,6 +1233,37 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | yap | YAP | https://enablebanking.com/brands/IT/YAP/ | 26 Dec 2026 |
 | brands | ziklobank | Ziklo Bank | https://enablebanking.com/brands/SE/Ziklo%20Bank/ | 26 Dec 2026 |
 | brands | ziraatbank | Ziraat Bank | https://enablebanking.com/brands/DE/Ziraat%20Bank/ | 26 Dec 2026 |
+| brands | abnamrosymbol | ABN AMRO symbol | https://enablebanking.com/brands/DE/ABN%20AMRO/ | 26 Dec 2026 |
+| brands | andelskassen | Andelskassen | https://enablebanking.com/brands/DK/Danske%20Andelskassers%20Bank/ | 26 Dec 2026 |
+| brands | asnbanksymbol | ASN Bank symbol | https://enablebanking.com/brands/NL/ASN%20Bank/ | 26 Dec 2026 |
+| brands | bankpekaosymbol | Bank Pekao symbol | https://enablebanking.com/brands/PL/Bank%20Pekao/ | 26 Dec 2026 |
+| brands | brabank | Easybank Brabank | https://enablebanking.com/brands/NO/Easybank/ | 26 Dec 2026 |
+| brands | dipocketsymbol | DiPocket symbol | https://enablebanking.com/brands/SE/DiPocket/ | 26 Dec 2026 |
+| brands | erstebanksymbol | Erste Bank symbol | https://enablebanking.com/brands/AT/Erste%20Bank/ | 26 Dec 2026 |
+| brands | fibanksymbol | Fibank symbol | https://enablebanking.com/brands/BG/Fibank/ | 26 Dec 2026 |
+| brands | firstcard | First Card | https://enablebanking.com/brands/SE/Nordea%20First%20Card/ | 26 Dec 2026 |
+| brands | fortuneosymbol | Fortuneo symbol | https://enablebanking.com/brands/FR/Fortuneo/ | 26 Dec 2026 |
+| brands | hyponoesymbol | HYPO NOE symbol | https://enablebanking.com/brands/AT/HYPO%20NOE/ | 26 Dec 2026 |
+| brands | hypovorarlberg | Hypo Vorarlberg | https://www.hypovbg.at/_assets/6ce605b8ce4a57f8bfb6ca9dd015a2d3/Frontend/images/logo-hypo-vorarlberg.svg | 26 Dec 2026 |
+| brands | indosuez | Indosuez Wealth Management | https://enablebanking.com/brands/IT/Cr%C3%A9dit%20Agricole%20Indosuez/ | 26 Dec 2026 |
+| brands | ingsymbol | ING symbol | https://enablebanking.com/brands/FR/ING%20Wholesale%20Banking/ | 26 Dec 2026 |
+| brands | islandsbankisymbol | Íslandsbanki symbol | https://enablebanking.com/brands/IS/%C3%8Dslandsbanki/ | 26 Dec 2026 |
+| brands | lansforsakringarsymbol | Länsförsäkringar symbol | https://enablebanking.com/brands/SE/L%C3%A4nsf%C3%B6rs%C3%A4kringar%20Bank/ | 26 Dec 2026 |
+| brands | nationalbankofgreecesymbol | National Bank of Greece symbol | https://enablebanking.com/brands/GR/National%20Bank%20of%20Greece/ | 26 Dec 2026 |
+| brands | pbzsymbol | PBZ symbol | https://enablebanking.com/brands/HR/PBZ/ | 26 Dec 2026 |
+| brands | permanenttsb | Permanent TSB | https://enablebanking.com/brands/IE/Permanent%20TSB/ | 26 Dec 2026 |
+| brands | podravskabankasymbol | Podravska banka symbol | https://enablebanking.com/brands/HR/Podravska%20Banka/ | 26 Dec 2026 |
+| brands | raiffeisenluxembourg | Raiffeisen Luxembourg | https://enablebanking.com/brands/LU/Raiffeisen/ | 26 Dec 2026 |
+| brands | raiffeisensudtirol | Raiffeisen Südtirol | https://enablebanking.com/brands/IT/Cassa%20Raiffeisen%20di%20San%20Martino%20in%20Passiria/ | 26 Dec 2026 |
+| brands | societegeneralesymbol | Société Générale symbol | https://enablebanking.com/brands/FR/Soci%C3%A9t%C3%A9%20G%C3%A9n%C3%A9rale%20Professionnels/ | 26 Dec 2026 |
+| brands | spankkisymbol | S-Pankki symbol | https://enablebanking.com/brands/FI/S-Pankki/ | 26 Dec 2026 |
+| brands | sparebank1symbol | SpareBank 1 symbol | https://enablebanking.com/brands/NO/SpareBank%201%20%C3%98stlandet/ | 26 Dec 2026 |
+| brands | spuerkeesssymbol | Spuerkeess symbol | https://enablebanking.com/brands/LU/Spuerkeess/ | 26 Dec 2026 |
+| brands | swedbanksymbol | Swedbank symbol | https://enablebanking.com/brands/NO/Swedbank/ | 26 Dec 2026 |
+| brands | targobanksymbol | Targobank symbol | https://enablebanking.com/brands/DE/Targobank/ | 26 Dec 2026 |
+| brands | unicajasymbol | Unicaja symbol | https://enablebanking.com/brands/ES/Unicaja%20Banco/ | 26 Dec 2026 |
+| brands | vividsymbol | Vivid symbol | https://enablebanking.com/brands/SE/Vivid%20Money/ | 26 Dec 2026 |
+| brands | volksbankaustria | Volksbank Österreich | https://enablebanking.com/brands/AT/Hypo%20Vorarlberg/ | 26 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |
