@@ -1264,6 +1264,88 @@ Brand and crypto marks are the artwork of their owners. Each comes from the owne
 | brands | unicajasymbol | Unicaja symbol | https://enablebanking.com/brands/ES/Unicaja%20Banco/ | 26 Dec 2026 |
 | brands | vividsymbol | Vivid symbol | https://enablebanking.com/brands/SE/Vivid%20Money/ | 26 Dec 2026 |
 | brands | volksbankaustria | Volksbank Österreich | https://enablebanking.com/brands/AT/Hypo%20Vorarlberg/ | 26 Dec 2026 |
+| brands | aarealbanksymbol | Aareal Bank symbol | https://www.aareal-bank.com/_assets/7d7b36aaa5a5d2443e07f326cb28c816/favicon/apple-touch-icon.png | 26 Dec 2026 |
+| brands | activobanksymbol | ActivoBank symbol | https://www.activobank.pt/pt/PublishingImages/Favicons/favicon-228.png | 26 Dec 2026 |
+| brands | addikobanksymbol | Addiko Bank symbol | https://www.addiko.hr/static/themes/addiko-hr-new-2/images/icons/touch-icon.png | 26 Dec 2026 |
+| brands | airplussymbol | AirPlus symbol | https://airplus.com/Static/favicon.svg | 26 Dec 2026 |
+| brands | aktiasymbol | Aktia symbol | https://www.aktia.fi/favicon.ico | 26 Dec 2026 |
+| brands | bancaalettisymbol | Banca Aletti symbol | https://www.alettibank.it/media/favicon.png | 26 Dec 2026 |
+| brands | bancadiastisymbol | Banca di Asti symbol | https://bancadiasti.it/favicon.ico | 26 Dec 2026 |
+| brands | bancadibolognasymbol | Banca di Bologna symbol | https://www.bancadibologna.it/media/8643/favicon.png?v=3 | 26 Dec 2026 |
+| brands | bancavalsabbinasymbol | Banca Valsabbina symbol | https://www.bancavalsabbina.com/v4ls4bB/themes/bancavalsabbina/assets/toolkit/images/favicon.ico | 26 Dec 2026 |
+| brands | bancoazzoagliosymbol | Banco Azzoaglio symbol | https://www.azzoaglio.it/assets/img/logo.png | 26 Dec 2026 |
+| brands | bancobpmsymbol | Banco BPM symbol | https://www.bancobpm.it/static/images/favicon-196x196.png | 26 Dec 2026 |
+| brands | bancopostasymbol | BancoPosta symbol | https://www.poste.it/apple-touch-icon.png | 26 Dec 2026 |
+| brands | banknorwegiansymbol | Bank Norwegian symbol | https://res.cloudinary.com/banknorwegian/image/upload/w_128,h_128/statics/favicon/favicon.svg | 26 Dec 2026 |
+| brands | beobanksymbol | Beobank symbol | https://cdnii.e-i.com/INGR/sd/beobank_2024/8.131.10/nl/images/std/favicons/android-chrome-256x256.png | 26 Dec 2026 |
+| brands | bjugnsparebanksymbol | Bjugn Sparebank symbol | https://www.bjugn-sparebank.no/-/media/fellesbilder/08-Logoer/favicon-2026/Bjugn-Sparebank-4295.svg | 26 Dec 2026 |
+| brands | bksbanksymbol | BKS Bank symbol | https://www.bks.at/static/site/favicon/favicon-128x128.png | 26 Dec 2026 |
+| brands | bngbanksymbol | BNG Bank symbol | https://www.bngbank.nl/apple-touch-icon.png | 26 Dec 2026 |
+| brands | ccfsymbol | CCF symbol | https://ccf.fr/content/dam/ccf-fr/configurations/favicon/android/f-blue/android-touch-icon.png | 26 Dec 2026 |
+| brands | cecbanksymbol | CEC Bank symbol | https://www.cec.ro/themes/custom/cec/favicons/android-chrome-512x512.png | 26 Dec 2026 |
+| brands | circleksymbol | Circle K symbol | https://www.circlek.com/profiles/custom/ck/themes/circlek/favicon.ico | 26 Dec 2026 |
+| brands | connectpaysymbol | ConnectPay symbol | https://connectpay.com/wp-content/uploads/2023/08/Favicon.svg | 26 Dec 2026 |
+| brands | cooppanksymbol | Coop Pank symbol | https://www.cooppank.ee/favicon.ico?favicon.3sbc5j8kgtes6.ico | 26 Dec 2026 |
+| brands | creandsymbol | Creand symbol | https://creand.ad/favicon.svg | 26 Dec 2026 |
+| brands | danskebanksymbol | Danske Bank symbol | https://danskebank.dk/~/media/Danske%20Bank/favicons/Apple/apple-touch-icon-180x180.png | 26 Dec 2026 |
+| brands | dkbsymbol | DKB symbol | https://www.dkb.de/favicon.ico | 26 Dec 2026 |
+| brands | edekabanksymbol | Edekabank symbol | https://atruvia.scene7.com/is/image/atruvia/favicon-40 | 26 Dec 2026 |
+| brands | eikasymbol | Eika symbol | https://www.eika.no/-/media/fellesbilder/08-Logoer/favicon-2026/Eika-3.svg | 26 Dec 2026 |
+| brands | ekobankensymbol | Ekobanken symbol | https://www.ekobanken.se/-/media/ekobanken/banken/favicon/favicon-196x196.png?rev=0d5fe92da1fd4a5386841dfb991bd6cc&hash=A07B4FE2C5538D8FCFB98815D9B4A68C | 26 Dec 2026 |
+| brands | europabanksymbol | Europabank symbol | https://www.europabank.be/javax.faces.resource/images/touch-icon-ipad-retina.png.xhtml?ln=202612231405 | 26 Dec 2026 |
+| brands | finomsymbol | Finom symbol | https://finom.co/favicon.svg | 26 Dec 2026 |
+| brands | forexsymbol | Forex symbol | https://www.forex.se/globalassets/ikoner/forex-favicon-96px.svg | 26 Dec 2026 |
+| brands | foroyabankisymbol | Føroya Banki symbol | https://www.bankin.fo/-/media/banknordik/images/fb/favicon/icon_196x196.png?rev=45ac91f01b504c8eb90d0a527dc5d200&hash=D24C1AE5F6ECBC7F1DDC676C4AFCC896 | 26 Dec 2026 |
+| brands | grenkebanksymbol | GRENKE Bank symbol | https://www.grenke.de/webfiles/1795606380725/dist/images/legacy/v2/favicons/apple-icon-57x57.ico | 26 Dec 2026 |
+| brands | holvisymbol | Holvi symbol | https://www.holvi.com/wp-content/themes/holvi/dist/favicon/favicon-128x128.png | 26 Dec 2026 |
+| brands | ibmsymbol | IBM symbol | https://www.ibm.com/content/dam/adobe-cms/default-images/icon-512x512.png | 26 Dec 2026 |
+| brands | ikanobanksymbol | Ikano Bank symbol | https://ikanobank.no/-/media/norway/ikanobank-no/graphics/ikano_fav.png | 26 Dec 2026 |
+| brands | imaginsymbol | imagin symbol | https://www.imagin.com/etc.clientlibs/caixa-imagin/clientlibs/clientlib-site/resources/images/favicon.ico | 26 Dec 2026 |
+| brands | indosymbol | Indó symbol | https://www.indo.is/favicon.png | 26 Dec 2026 |
+| brands | junisymbol | Juni symbol | https://app.juni.co/o/icon.svg | 26 Dec 2026 |
+| brands | kdbanksymbol | KD-Bank symbol | https://atruvia.scene7.com/is/content/atruvia/Favicon-2025 | 26 Dec 2026 |
+| brands | kvinesdalsparebanksymbol | Kvinesdal Sparebank symbol | https://www.kvinesdalsparebank.no/-/media/fellesbilder/08-Logoer/favicon-2026/Kvinesdal-Sparebank-3080.svg | 26 Dec 2026 |
+| brands | lanogsparsymbol | Lån & Spar Bank symbol | https://www.lsb.dk/-/media/lsb/images/logo/favicons/android-icon-192x192.jpg?rev=4c8d75591d59483da3329133a13e0c31&hash=A5485114E1BAE8BA1C9C17F993E6F278 | 26 Dec 2026 |
+| brands | lazardsymbol | Lazard symbol | https://www.lazard.com/dist/images/fav/android-chrome-512x512.png | 26 Dec 2026 |
+| brands | lbbwsymbol | LBBW symbol | https://www.lbbw.de/res/favicons/maskable_icon_1024x1024_4304654_m.png | 26 Dec 2026 |
+| brands | lexwaresymbol | Lexware symbol | https://www.lexware.de/favicon.svg | 26 Dec 2026 |
+| brands | lhvsymbol | LHV symbol | https://www.lhv.ee/favicon.ico | 26 Dec 2026 |
+| brands | lunarsymbol | Lunar symbol | https://www.lunar.app/favicon.svg | 26 Dec 2026 |
+| brands | marcardsteinsymbol | Marcard, Stein & Co symbol | https://www.marcard.de/_Resources/Static/Packages/Marcard.MarcardDe/Favicons/favicon.svg?cb=31288132-049b-4dad-a47b-365f769721e5 | 26 Dec 2026 |
+| brands | mbanksymbol | mBank symbol | https://www.mbank.pl/favicon/android-chrome-256x256.png | 26 Dec 2026 |
+| brands | merkurandelskassesymbol | Merkur Andelskasse symbol | https://merkur.dk/Client/dist/android-chrome-192x192.png | 26 Dec 2026 |
+| brands | milleissymbol | Milleis Banque symbol | https://www.milleis.fr/files/favicon_MILLEIS.png | 26 Dec 2026 |
+| brands | monabanqsymbol | Monabanq symbol | https://staticsi.e-i.com/public/shared/INGR_LOGOS_WEB/favicons_web/monabanq_2025/web-app-manifest-512x512.png | 26 Dec 2026 |
+| brands | moneynetsymbol | Moneynet symbol | https://www.moneynet.it/wp-content/uploads/2021/10/favicon.ico | 26 Dec 2026 |
+| brands | morrowbanksymbol | Morrow Bank symbol | https://morrowbank.no/android-chrome-512x512.png | 26 Dec 2026 |
+| brands | mybanksymbol | MyBank symbol | https://mybank.no/favicon.svg | 26 Dec 2026 |
+| brands | nexisymbol | Nexi symbol | https://www.nexi.it/etc.clientlibs/nexinew/clientlibs/clientlib-site/resources/favicons/favicon.ico | 26 Dec 2026 |
+| brands | nordeasymbol | Nordea symbol | https://www.nordea.fi/static/common/img/nordea_pulse.svg | 26 Dec 2026 |
+| brands | novobancosymbol | novobanco symbol | https://www.novobanco.pt/etc.clientlibs/novobancopublicsites/clientlibs/clientlib-resources/resources/icon-192x192.png | 26 Dec 2026 |
+| brands | oberbanksymbol | Oberbank symbol | https://www.oberbank.at/o/oberbank-2024-theme/img/favicon/apple-touch-icon-520x520.png | 26 Dec 2026 |
+| brands | omaspsymbol | Oma Säästöpankki symbol | https://www.omasp.fi/themes/custom/omasp/manifest/icon-512x512.png | 26 Dec 2026 |
+| brands | optimabanksymbol | Optima bank symbol | https://www.optimabank.gr/imgs/favicons/apple-touch-icon.png | 26 Dec 2026 |
+| brands | paretobanksymbol | Pareto Bank symbol | https://paretobank.no/logo.svg | 26 Dec 2026 |
+| brands | pleosymbol | Pleo symbol | https://www.pleo.io/favicon.svg | 26 Dec 2026 |
+| brands | praderbanksymbol | Prader Bank symbol | https://www.praderbank.com/wp-content/uploads/praderbank-favicon.png | 26 Dec 2026 |
+| brands | qontosymbol | Qonto symbol | https://qonto.com/blog/assets/favicon_outline-b63ff594060f66c709d571d22f1c27fb4525dd59791956b8b7e7676fea23d7e7.png | 26 Dec 2026 |
+| brands | remembersymbol | re:member symbol | https://www.remember.no/favicon.ico | 26 Dec 2026 |
+| brands | renta4bancosymbol | Renta 4 Banco symbol | https://www.r4.com/content/dam/rentabanco/r4/logos/favicon_banco_192_new.png | 26 Dec 2026 |
+| brands | risesparekassesymbol | Rise Sparekasse symbol | https://www.sparekassen.dk/-/media/risesparekasse/logo/favicon/196196_rise-sparekasse.png?rev=76e70c1805a141f980903614c5ef90f9&hash=78A8E18CFB706BBD329E86D1398BA1DE | 26 Dec 2026 |
+| brands | sbabsymbol | SBAB symbol | https://www.sbab.se/images/18.113e0059190de94eea113903/1736247064391/favicon.svg | 26 Dec 2026 |
+| brands | shinesymbol | Shine symbol | https://www.shine.fr/icons/icon-512x512.png?v=40dc71f901b30e98cd7f737502be2474 | 26 Dec 2026 |
+| brands | skandiasymbol | Skandia symbol | https://static.skandia.se/external-libs/favicon/1.0.0/android-chrome-512x512.png | 26 Dec 2026 |
+| brands | solutionbanksymbol | Solution Bank symbol | https://solution.bank/wp-content/uploads/2024/06/cropped-Frame-300-192x192.png | 26 Dec 2026 |
+| brands | sparbankensydsymbol | Sparbanken Syd symbol | https://www.sparbankensyd.se/-/media/sparbankensyd/favicon/favicon_196x196.png?rev=fcfe800e8ac140dea0bc1c800fd4812e&hash=DEEB611ED3B9B0FB9932043D96776961 | 26 Dec 2026 |
+| brands | spardabanksymbol | Sparda-Bank symbol | https://www.sparda-bw.de/icons/android-chrome-512x512.png | 26 Dec 2026 |
+| brands | sparebank68nordsymbol | Sparebank 68° Nord symbol | https://www.68nord.no/wp-content/themes/68nord/images/favicon.ico | 26 Dec 2026 |
+| brands | sparekassendanmarksymbol | Sparekassen Danmark symbol | https://www.spard.dk/-/media/sparekassendanmark/logoer/favicons/sparv-196x196px.png?rev=6b7c57fc272141d48951471a215597e2&hash=E1184F1E51B047EC34C1E7A39FE2CC75 | 26 Dec 2026 |
+| brands | strommensparebanksymbol | Strømmen Sparebank symbol | https://www.strommensparebank.no/-/media/fellesbilder/08-Logoer/favicon-2026/Strommen-Sparebank-1310.svg | 26 Dec 2026 |
+| brands | swansymbol | Swan symbol | https://cdn.prod.website-files.com/609a39f33751ff4530c610e2/676937c25b705cda9d695e79_icon-256x256.png | 26 Dec 2026 |
+| brands | unicresymbol | Unicre symbol | https://www.unicre.pt/media/2020/01/cropped-favicon-300x300.png | 26 Dec 2026 |
+| brands | volkswagenbanksymbol | Volkswagen Bank symbol | https://www.vwfs.de/etc.clientlibs/bluelabel/clientlibs/clientlib-site-bluelabel/resources/favicon/favicon.svg | 26 Dec 2026 |
+| brands | weberbanksymbol | Weberbank symbol | https://www.weberbank.de/content/dam/myif/weberbank/work/bilder/icons/apple-touch-icon-180x180px.png | 26 Dec 2026 |
+| brands | ziklobanksymbol | Ziklo Bank symbol | https://www.ziklo.com/favicons/android-chrome-512x512.png | 26 Dec 2026 |
 | crypto | pac | PACcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 0xbtc | 0xBitcoin | cryptocurrency-icons | 5 Dec 2026 |
 | crypto | 1inch | 1inch Network | cryptocurrency-icons | 5 Dec 2026 |
